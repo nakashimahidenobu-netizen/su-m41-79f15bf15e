@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SpeakUp 講師ノート</title>
+<meta name="claude:search" content="SpeakUp 講師ノート：受講生から届いた記録を貼り付けて、受講生ごとに整理し、返信の準備をするページ">
+<meta name="theme-color" content="#06101f">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="講師ノート"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{--bg:#06101f;--card:#0d1728;--card2:#111d32;--line:#20304a;--ink:#eef6ff;--sub:#93a5bd;--soft:#c8dcf2;--ac:#22d3ee;--ac2:#0f2238;--ok:#34d399;--warn:#f87171;--gold:#fbbf24;--grad:linear-gradient(90deg,#2dd4bf,#38bdf8,#3b82f6);--r:16px;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;line-height:1.65;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:14px 14px 96px}
+header.top{display:flex;align-items:center;gap:10px;margin:4px 0 12px}
+header.top .logo{width:38px;height:38px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-weight:800;color:#06101f}
+header.top h1{font-size:18px;margin:0;line-height:1.2}
+header.top .s{font-size:12px;color:var(--sub)}
+h2{font-size:17px;margin:18px 0 8px}
+h3{font-size:15px;margin:14px 0 6px;color:var(--soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:10px 0}
+.card.hi{border-color:#1d6b80;background:linear-gradient(180deg,#0e2236,#0d1728)}
+details.card>summary{cursor:pointer;font-weight:700;list-style:none}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::before{content:"▸ ";color:var(--ac)}
+details.card[open]>summary::before{content:"▾ "}
+.sub{color:var(--sub);font-size:13px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{appearance:none;border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:14px;font-weight:700;cursor:pointer;min-height:44px}
+.btn.pri{background:var(--grad);color:#04111f;border:0}
+.btn.sm{padding:6px 10px;min-height:34px;font-size:13px}
+.btn.del{color:var(--warn);border-color:#4a2330}
+.btn:disabled{opacity:.45}
+label.f{display:block;font-size:13px;color:var(--soft);margin:10px 0 4px;font-weight:700}
+input[type=text],input[type=search],textarea,select{width:100%;background:#081325;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;font-family:inherit}
+textarea{resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{border:1px solid var(--line);background:var(--card2);color:var(--soft);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer}
+.chip.on{background:var(--ac2);border-color:var(--ac);color:var(--ink)}
+.pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700;background:var(--ac2);color:var(--ac);margin-left:4px}
+.pill.w{background:#3a1720;color:#fda4af}
+.pill.g{background:#0f2e25;color:var(--ok)}
+.pill.y{background:#3a2c0b;color:var(--gold)}
+.stu{display:flex;align-items:center;gap:12px;cursor:pointer}
+.stu .av{width:42px;height:42px;border-radius:50%;background:var(--ac2);border:1px solid var(--ac);display:grid;place-items:center;font-weight:800;color:var(--ac);flex:none}
+.stu .m{flex:1;min-width:0}
+.stu .n{font-weight:800}
+.dots{display:flex;gap:2px;margin-top:6px;overflow:hidden;max-width:300px}
+.dots i{flex:1 1 0;min-width:2px;max-width:8px;height:7px;border-radius:2px;background:#1a2840}
+.dots i.on{background:var(--ac)}
+.stat{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stat div{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.stat b{display:block;font-size:20px;color:var(--ac)}
+.stat span{font-size:11px;color:var(--sub)}
+.ent{border-left:3px solid var(--ac);padding:4px 0 4px 12px;margin:12px 0}
+.ent .d{font-weight:800;font-size:14px}
+.it{margin:4px 0;font-size:14px}
+.it .k{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
+.k.vision{background:#0f2a44;color:#7dd3fc}.k.thanks{background:#3a2c0b;color:var(--gold)}.k.praise{background:#3b1838;color:#f9a8d4}.k.idea{background:#0f2e25;color:#6ee7b7}.k.did{background:#1b2540;color:#a5b4fc}.k.review{background:#2a2233;color:#d8b4fe}.k.mem{background:#0f2e2e;color:#5eead4}
+.v{white-space:pre-wrap;word-break:break-word}
+pre.box{white-space:pre-wrap;word-break:break-word;background:#081325;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;max-height:280px;overflow:auto;margin:8px 0 0;font-family:inherit}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:rgba(6,16,31,.96);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:5}
+.tabs button{flex:1;max-width:180px;background:none;border:0;color:var(--sub);font-size:12px;font-weight:700;padding:6px 0;cursor:pointer;font-family:inherit}
+.tabs button b{display:block;font-size:19px;line-height:1.2}
+.tabs button.on{color:var(--ac)}
+.note{font-size:12px;color:var(--sub);border:1px dashed var(--line);border-radius:12px;padding:8px 10px;margin:10px 0}
+.flash{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#0e2a3d;border:1px solid var(--ac);color:var(--ink);padding:9px 16px;border-radius:12px;font-size:14px;z-index:9;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}
+.flash.on{opacity:1}
+.empty{text-align:center;color:var(--sub);padding:18px 6px}
+.goal{margin:4px 0;font-size:14px}.goal b{color:var(--soft);font-size:12px;display:block}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14px}
+.chk input{width:20px;height:20px;margin-top:2px;flex:none}
+@media (max-width:420px){.stat{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<nav class="tabs" id="tabs"></nav>
+<div class="flash" id="flash"></div>
+<script>
+/* SpeakUp 講師ノート v1
+   受講生がアプリの「AIに渡す」で書き出し、LINEなどで送ってきた文章を、講師が貼り付けて整理するページ。
+   データはこの端末のブラウザの中だけに保存し、どこにも送信しない。 */
+const NS='coach_',KEY=NS+'v1';
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
+let DB=store.get(KEY,null)||{students:{},order:[],settings:{remindDays:7}};
+const save=()=>store.set(KEY,DB);
+const S={tab:'home',stu:null,filter:'all',q:'',draft:''};
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const T=()=>ymd(new Date());
+const LD=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const addD=(s,n)=>{const d=LD(s);d.setDate(d.getDate()+n);return ymd(d)};
+const diffD=(a,b)=>Math.round((LD(b)-LD(a))/864e5);
+const WN='日月火水木金土';
+const md=s=>{const d=LD(s);return (d.getMonth()+1)+'/'+d.getDate()+'('+WN[d.getDay()]+')'};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>'s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+function flash(m){const f=document.getElementById('flash');f.textContent=m;f.classList.add('on');clearTimeout(flash.t);flash.t=setTimeout(()=>f.classList.remove('on'),2200)}
+function copyText(t){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>flash('コピーしました'),()=>fallbackCopy(t))}else fallbackCopy(t)}
+function fallbackCopy(t){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');flash('コピーしました')}catch(e){flash('コピーできませんでした')}a.remove()}
+
+/* ---- 項目の種類（受講生アプリの書き出しの見出しに合わせる） ---- */
+const FIELDS=[
+ ['今日のビジョン','vision','ビジョン'],['今日やること','vision','やること'],
+ ['今日やったこと','did','やったこと'],
+ ['今日のありがとう（感謝の一言）','thanks','感謝'],
+ ['自分を褒める言葉','praise','自分褒め'],
+ ['思いついたこと・ひらめき','idea','ひらめき'],
+ ['振り返って良かった点','review','良かった点'],
+ ['振り返って悪かった点（次に活かすこと）','review','次に活かす'],
+ ['記憶術を使った感想','mem','記憶術・感想'],['記憶術をどう活用したか','mem','記憶術・活用'],['記憶術で自分がどう成長したか','mem','記憶術・成長']];
+const CATS=[['all','すべて'],['vision','ビジョン'],['thanks','感謝'],['praise','自分褒め'],['idea','ひらめき'],['did','やったこと'],['review','ふりかえり'],['mem','記憶術']];
+
+/* ---- 貼り付けた文章を読み取る ---- */
+function parse(raw){
+ const txt=String(raw||'').replace(/\r\n?/g,'\n');
+ const L=txt.split('\n');
+ const r={date:null,day:null,coachMsg:false,dream:null,dreamEn:null,dreamMem:null,goals:[],entries:[],eng:[],period:null,warn:[]};
+ if(/講師・伴走者の方へ/.test(txt))r.coachMsg=true;
+ const h=txt.match(/【SpeakUp コンテキスト】\s*(\d{4})-(\d{2})-(\d{2})(?:（Day(\d+)）)?/);
+ if(h){r.date=h[1]+'-'+h[2]+'-'+h[3];r.day=h[4]?+h[4]:null}else r.warn.push('「【SpeakUp コンテキスト】」の行が見つかりません。受け取った日を基準にします。');
+ const base=r.date||T(),by=+base.slice(0,4),bm=+base.slice(5,7);
+ const toDate=(m,d)=>{let y=by;if(m>bm)y--;return y+'-'+pad(m)+'-'+pad(d)};
+ let sec=null,secName='',buf=[],cur=null,last=null;
+ const flushSec=()=>{const body=buf.join('\n').trim();
+  if(sec==='dream'){const ls=body.split('\n').filter(Boolean);if(ls[0]&&ls[0]!=='（未記入）')r.dream=ls[0];if(ls[1])r.dreamEn=ls.slice(1).join(' ')}
+  else if(sec==='dreamMem'){if(body)r.dreamMem=body}
+  else if(sec==='goal'){if(body&&body!=='（未記入）')r.goals.push([secName,body])}
+  else if(sec==='eng'){body.split('\n').forEach(l=>{l=l.replace(/^・\s*/,'').trim();if(l&&l!=='（まだありません）')r.eng.push(l)})}
+  buf=[]};
+ for(let i=0;i<L.length;i++){
+  const line=L[i],t=line.trim();
+  if(/^■/.test(t)){flushSec();cur=null;last=null;const n=t.slice(1);secName=n;
+   if(n==='夢')sec='dream';else if(/^この夢を/.test(n))sec='dreamMem';
+   else if(/^日々の記録/.test(n)){sec='daily';const pm=n.match(/（(.*?)・古い順）/);if(pm)r.period=pm[1]}
+   else if(n==='自分の英文')sec='eng';
+   else if(/^(3年ビジョン|年の目標|100日プロジェクト|今月の目標|今週の目標)/.test(n))sec='goal';
+   else sec='other';
+   continue}
+  if(sec==='daily'){
+   const e=t.match(/^\[(\d{1,2})\/(\d{1,2})(?:\(.\))?(?:・Day(\d+))?\]$/);
+   if(e){cur={date:toDate(+e[1],+e[2]),day:e[3]?+e[3]:null,items:[]};r.entries.push(cur);last=null;continue}
+   if(!t||/^（この期間の記録はまだありません）$/.test(t))continue;
+   const f=FIELDS.find(x=>t.indexOf(x[0]+'：')===0);
+   if(f&&cur){last={label:f[0],cat:f[1],short:f[2],text:t.slice(f[0].length+1)};cur.items.push(last);continue}
+   if(last){last.text+='\n'+t;continue}
+   if(cur){last={label:'メモ',cat:'did',short:'メモ',text:t};cur.items.push(last)}
+   continue}
+  if(sec)buf.push(line)}
+ flushSec();
+ r.entries=r.entries.filter(e=>e.items.length);
+ if(!r.entries.length&&!r.dream&&!r.goals.length)r.warn.push('記録として読み取れる部分がありませんでした。アプリの「AIに渡す」から書き出した文章か、確かめてください。');
+ return r}
+
+/* ---- 保存（同じ日の記録は新しい内容で上書き） ---- */
+function ingest(sid,r,raw){
+ const s=DB.students[sid];const got=T();let add=0,upd=0,same=0;
+ r.entries.forEach(e=>{const sig=JSON.stringify(e.items.map(x=>[x.label,x.text]));const old=s.entries[e.date];
+  if(!old){add++;s.entries[e.date]={day:e.day,items:e.items,got,sig}}
+  else if(old.sig!==sig){upd++;s.entries[e.date]={day:e.day||old.day,items:e.items,got,sig}}
+  else same++});
+ if(r.dream)s.dream={ja:r.dream,en:r.dreamEn||'',mem:r.dreamMem||'',at:r.date||got};
+ if(r.goals.length)s.goals={list:r.goals,at:r.date||got};
+ if(r.eng.length)s.eng=r.eng;
+ s.receipts.unshift({id:uid(),got,sent:r.date||got,day:r.day,period:r.period,count:r.entries.length,add,upd,replied:false,reply:'',raw:String(raw).slice(0,20000)});
+ s.lastGot=got;if(r.day)s.lastDay=r.day;
+ save();return{add,upd,same}}
+
+/* ---- 数字のまとめ ---- */
+function stats(s){const ks=Object.keys(s.entries).sort(),t=T();let c={thanks:0,praise:0,idea:0};
+ ks.forEach(k=>s.entries[k].items.forEach(x=>{if(c[x.cat]!=null)c[x.cat]++}));
+ const last30=ks.filter(k=>diffD(k,t)<30&&diffD(k,t)>=0).length;
+ const unr=s.receipts.filter(x=>!x.replied).length;
+ const since=s.lastGot?diffD(s.lastGot,t):null;
+ return{days:ks.length,last30,unr,since,first:ks[0],last:ks[ks.length-1],...c}}
+function dots(s,n){const t=T();let h='<div class="dots" title="直近'+n+'日（右がきょう）">';for(let i=n-1;i>=0;i--){const k=addD(t,-i);h+='<i class="'+(s.entries[k]?'on':'')+'"></i>'}return h+'</div>'}
+
+/* ---- 画面 ---- */
+function nav(){const t=[['home','👥','受講生'],['in','📥','受け取る'],['set','⚙️','設定・保存']];
+ document.getElementById('tabs').innerHTML=t.map(x=>'<button class="'+((S.tab===x[0]||(S.tab==='stu'&&x[0]==='home'))?'on':'')+'" onclick="go(\''+x[0]+'\')"><b>'+x[1]+'</b>'+x[2]+'</button>').join('')}
+function go(t,sid){S.tab=t;if(sid)S.stu=sid;if(t!=='stu'){S.filter='all';S.q=''}render();scrollTo(0,0)}
+function render(){const a=document.getElementById('app');
+ a.innerHTML='<header class="top"><div class="logo">SU</div><div><h1>SpeakUp 講師ノート</h1><div class="s">受講生から届いた記録を、受講生ごとに整理します</div></div></header>'+(S.tab==='in'?vIn():S.tab==='stu'?vStu():S.tab==='set'?vSet():vHome());nav()}
+function nameOf(s){return s.name||'（名前なし）'}
+function vHome(){const ids=DB.order.filter(id=>DB.students[id]);const rd=DB.settings.remindDays||7;
+ let h=installCard()+backupRemind();
+ if(!ids.length)return h+'<div class="card hi"><b>はじめに</b><ol class="sub" style="padding-left:18px;margin:6px 0"><li>受講生に、アプリの「📤 AIに渡す」で依頼文を「講師（伴走者）に見せる」にして、LINEで送ってもらいます。</li><li>届いた文章を長押しでコピーし、下の「📥 受け取る」に貼り付けます。</li><li>受講生ごとに、夢・目標・日々の記録がたまっていきます。</li></ol><div class="row"><button class="btn pri" onclick="go(\'in\')">記録を受け取る</button></div></div>'+privacyNote();
+ const rows=ids.map(id=>{const s=DB.students[id],st=stats(s);return{id,s,st}});
+ const unr=rows.reduce((a,x)=>a+x.st.unr,0),quiet=rows.filter(x=>x.st.since!=null&&x.st.since>=rd);
+ h+='<div class="stat"><div><b>'+ids.length+'</b><span>受講生</span></div><div><b>'+unr+'</b><span>未返信</span></div><div><b>'+quiet.length+'</b><span>'+rd+'日以上届いていない</span></div><div><b>'+rows.reduce((a,x)=>a+x.st.days,0)+'</b><span>記録日数の合計</span></div></div>';
+ const q=(S.q||'').trim();
+ h+='<input type="search" placeholder="名前で探す" value="'+esc(q)+'" oninput="S.q=this.value;document.getElementById(\'slist\').innerHTML=stuList()" style="margin-top:12px">';
+ h+='<div id="slist">'+stuList()+'</div>';
+ h+='<div class="row" style="margin-top:6px"><button class="btn pri" onclick="go(\'in\')">📥 記録を受け取る</button></div>';
+ return h}
+function stuList(){const rd=DB.settings.remindDays||7,q=(S.q||'').trim().toLowerCase();
+ const rows=DB.order.filter(id=>DB.students[id]).map(id=>({id,s:DB.students[id],st:stats(DB.students[id])})).filter(x=>!q||nameOf(x.s).toLowerCase().includes(q));
+ rows.sort((a,b)=>(b.st.unr>0)-(a.st.unr>0)||((b.s.lastGot||'')>(a.s.lastGot||'')?1:-1));
+ if(!rows.length)return '<div class="empty">見つかりません</div>';
+ return rows.map(({id,s,st})=>'<div class="card stu" onclick="go(\'stu\',\''+id+'\')"><div class="av">'+esc(nameOf(s).slice(0,1))+'</div><div class="m"><div class="n">'+esc(nameOf(s))+(st.unr?'<span class="pill w">未返信 '+st.unr+'</span>':'')+(st.since!=null&&st.since>=rd?'<span class="pill y">'+st.since+'日 届いていない</span>':'')+'</div><div class="sub">'+(s.lastGot?'最終受信 '+md(s.lastGot):'まだ受け取っていません')+(s.lastDay?' ・ Day'+s.lastDay:'')+' ・ 記録 '+st.days+'日</div>'+dots(s,30)+'</div></div>').join('')}
+function privacyNote(){return '<div class="note">🔒 このページは、貼り付けた記録をこの端末のブラウザの中だけに保存します。どこにも送信しません。受講生の名前は、ニックネームやイニシャルで十分です。ご家族や職場など、ほかの人の名前が書かれていても、ここではそのまま保存されます。不要な記録は、受講生の画面からいつでも消せます。</div>'}
+
+function vIn(){const ids=DB.order.filter(id=>DB.students[id]);const sel=S.inStu||(S.stu&&DB.students[S.stu]?S.stu:(ids[0]||'_new'));
+ let h='<h2>📥 記録を受け取る</h2><div class="card"><label class="f">① 届いた文章を貼り付ける</label><textarea id="raw" rows="8" placeholder="受講生からLINEで届いた「【SpeakUp コンテキスト】…」の文章を、そのまま貼り付けてください" oninput="S.draft=this.value;preview()">'+esc(S.draft||'')+'</textarea><div class="row" style="margin-top:6px"><button class="btn sm" onclick="pasteClip()">クリップボードから貼り付け</button><button class="btn sm" onclick="S.draft=\'\';document.getElementById(\'raw\').value=\'\';preview()">消す</button></div>';
+ h+='<label class="f">② 誰の記録か選ぶ</label><select id="who" onchange="S.inStu=this.value;document.getElementById(\'nw\').style.display=this.value===\'_new\'?\'block\':\'none\'">'+ids.map(id=>'<option value="'+id+'"'+(sel===id?' selected':'')+'>'+esc(nameOf(DB.students[id]))+'</option>').join('')+'<option value="_new"'+(sel==='_new'?' selected':'')+'>＋ 新しい受講生を追加</option></select>';
+ h+='<div id="nw" style="display:'+(sel==='_new'?'block':'none')+'"><input type="text" id="nname" placeholder="ニックネームまたはイニシャル（例：Aさん、ゆき）" style="margin-top:6px"></div>';
+ h+='<label class="f">③ 読み取り結果を確かめて保存</label><div id="pv"></div><div class="row" style="margin-top:8px"><button class="btn pri" id="savebtn" onclick="doIngest()" disabled>保存する</button></div></div>'+privacyNote();
+ setTimeout(preview,0);return h}
+function pasteClip(){if(!navigator.clipboard||!navigator.clipboard.readText)return flash('この画面では読み取れません。長押しで貼り付けてください');navigator.clipboard.readText().then(t=>{S.draft=t;document.getElementById('raw').value=t;preview()},()=>flash('読み取れませんでした。長押しで貼り付けてください'))}
+function preview(){const el=document.getElementById('pv'),b=document.getElementById('savebtn');if(!el)return;const raw=(document.getElementById('raw')||{}).value||'';
+ if(!raw.trim()){el.innerHTML='<div class="sub">貼り付けると、ここに読み取り結果が出ます。</div>';b.disabled=true;return}
+ const r=parse(raw);const cnt={};r.entries.forEach(e=>e.items.forEach(x=>cnt[x.short]=(cnt[x.short]||0)+1));
+ let h='<div class="card" style="margin:0;background:var(--card2)">';
+ h+='<div><b>送られた日</b>：'+(r.date?md(r.date)+(r.day?' ・ Day'+r.day:''):'不明')+(r.coachMsg?'<span class="pill g">講師あて</span>':'')+'</div>';
+ if(r.period)h+='<div class="sub">期間：'+esc(r.period)+'</div>';
+ h+='<div><b>日々の記録</b>：'+r.entries.length+'日分'+(r.entries.length?'（'+md(r.entries[0].date)+'〜'+md(r.entries[r.entries.length-1].date)+'）':'')+'</div>';
+ if(Object.keys(cnt).length)h+='<div class="sub">'+Object.entries(cnt).map(x=>esc(x[0])+' '+x[1]).join(' ・ ')+'</div>';
+ h+='<div><b>夢</b>：'+(r.dream?esc(r.dream):'なし')+'</div><div><b>目標</b>：'+(r.goals.length?r.goals.length+'件':'なし')+'</div>';
+ r.warn.forEach(w=>h+='<div class="sub" style="color:var(--warn)">⚠ '+esc(w)+'</div>');
+ el.innerHTML=h+'</div>';b.disabled=!(r.entries.length||r.dream||r.goals.length)}
+function doIngest(){const raw=document.getElementById('raw').value,r=parse(raw);let sid=document.getElementById('who').value;
+ if(sid==='_new'){const n=document.getElementById('nname').value.trim();if(!n)return flash('受講生の呼び名を入れてください');sid=uid();DB.students[sid]={name:n,created:T(),entries:{},receipts:[],memo:''};DB.order.push(sid)}
+ const x=ingest(sid,r,raw);S.draft='';S.inStu=sid;flash('保存しました：新しい日 '+x.add+'・更新 '+x.upd+'・同じ '+x.same);go('stu',sid)}
+
+function vStu(){const s=DB.students[S.stu];if(!s)return vHome();const st=stats(s),sid=S.stu;
+ let h='<div class="row" style="justify-content:space-between"><button class="btn sm" onclick="go(\'home\')">← 一覧</button><button class="btn sm" onclick="S.inStu=\''+sid+'\';go(\'in\')">📥 この人の記録を受け取る</button></div>';
+ h+='<div class="card hi stu" style="cursor:default"><div class="av">'+esc(nameOf(s).slice(0,1))+'</div><div class="m"><div class="n" style="font-size:18px">'+esc(nameOf(s))+'</div><div class="sub">'+(s.lastGot?'最終受信 '+md(s.lastGot):'')+(s.lastDay?' ・ Day'+s.lastDay:'')+(st.first?' ・ 記録 '+md(st.first)+'〜':'')+'</div>'+dots(s,30)+'</div></div>';
+ h+='<div class="stat"><div><b>'+st.days+'</b><span>記録した日</span></div><div><b>'+st.thanks+'</b><span>感謝</span></div><div><b>'+st.praise+'</b><span>自分褒め</span></div><div><b>'+st.idea+'</b><span>ひらめき</span></div></div>';
+ if(s.dream)h+='<div class="card"><h3 style="margin-top:0">★ 夢</h3><div>'+esc(s.dream.ja)+'</div>'+(s.dream.en?'<div class="sub" lang="en">'+esc(s.dream.en)+'</div>':'')+(s.dream.mem?'<div class="sub" style="margin-top:6px">🧠 記憶術：'+esc(s.dream.mem)+'</div>':'')+'<div class="sub" style="text-align:right">'+md(s.dream.at)+' 時点</div></div>';
+ if(s.goals&&s.goals.list.length)h+='<details class="card"><summary>🎯 目標（'+md(s.goals.at)+' 時点）</summary>'+s.goals.list.map(g=>'<div class="goal"><b>'+esc(g[0])+'</b><span class="v">'+esc(g[1])+'</span></div>').join('')+'</details>';
+ // 受信と返信
+ const rc=s.receipts;
+ h+='<details class="card"'+(st.unr?' open':'')+'><summary>✉️ 受け取った記録と返信（未返信 '+st.unr+'）</summary>';
+ h+=rc.length?rc.map(x=>'<div class="card" style="background:var(--card2)"><div class="row" style="justify-content:space-between"><div><b>'+md(x.got)+' 受信</b>'+(x.day?'<span class="sub"> ・ Day'+x.day+'</span>':'')+(x.replied?'<span class="pill g">返信済み</span>':'<span class="pill w">未返信</span>')+'</div><span class="sub">'+x.count+'日分（新 '+x.add+'・更新 '+x.upd+'）</span></div>'
+  +'<label class="f">返信メモ（自分用）</label><textarea rows="2" placeholder="送った返信の要点や、次回見ること" oninput="setReply(\''+sid+'\',\''+x.id+'\',this.value)">'+esc(x.reply)+'</textarea>'
+  +'<div class="row" style="margin-top:6px"><button class="btn sm" onclick="toggleReplied(\''+sid+'\',\''+x.id+'\')">'+(x.replied?'未返信に戻す':'返信済みにする')+'</button><button class="btn sm" onclick="aiPrompt(\''+sid+'\',\''+x.id+'\')">🤖 返信の下書きをAIに頼む文をコピー</button><button class="btn sm" onclick="showRaw(this,\''+sid+'\',\''+x.id+'\')">原文を見る</button></div><pre class="box" style="display:none"></pre></div>').join(''):'<div class="sub">まだありません</div>';
+ h+='</details>';
+ // 日々の記録
+ h+='<h2>📖 日々の記録</h2><div class="chips">'+CATS.map(c=>'<span class="chip'+(S.filter===c[0]?' on':'')+'" onclick="S.filter=\''+c[0]+'\';document.getElementById(\'tl\').innerHTML=tlHtml();document.querySelectorAll(\'.chip\').forEach(e=>e.classList.toggle(\'on\',e.dataset.c===S.filter))" data-c="'+c[0]+'">'+c[1]+'</span>').join('')+'</div>';
+ h+='<input type="search" placeholder="言葉で探す（例：家族、英文）" value="'+esc(S.q)+'" oninput="S.q=this.value;document.getElementById(\'tl\').innerHTML=tlHtml()">';
+ h+='<div id="tl">'+tlHtml()+'</div>';
+ if(s.eng&&s.eng.length)h+='<details class="card"><summary>🗣 自分の英文（'+s.eng.length+'）</summary>'+s.eng.map(e=>'<div class="it v">・'+esc(e)+'</div>').join('')+'</details>';
+ h+='<details class="card"><summary>📝 講師メモ（この人について）</summary><textarea rows="4" placeholder="面談で話したこと、気をつけたいこと など" oninput="DB.students[\''+sid+'\'].memo=this.value;save()">'+esc(s.memo||'')+'</textarea></details>';
+ h+='<details class="card"><summary>⚙️ この受講生の設定</summary><label class="f">呼び名</label><input type="text" value="'+esc(s.name)+'" onchange="DB.students[\''+sid+'\'].name=this.value.trim()||DB.students[\''+sid+'\'].name;save()"><div class="row" style="margin-top:10px"><button class="btn sm" onclick="exportStu(\''+sid+'\')">この人の記録を文章でコピー</button><button class="btn sm del" onclick="delStu(\''+sid+'\')">この受講生の記録をすべて消す</button></div></details>';
+ return h}
+function tlHtml(){const s=DB.students[S.stu];if(!s)return '';const q=(S.q||'').trim().toLowerCase(),f=S.filter;
+ const ks=Object.keys(s.entries).sort().reverse();let n=0,h='';
+ ks.forEach(k=>{const e=s.entries[k];const its=e.items.filter(x=>(f==='all'||x.cat===f)&&(!q||(x.text+x.label).toLowerCase().includes(q)));if(!its.length)return;n++;
+  h+='<div class="ent"><div class="d">'+md(k)+(e.day?' <span class="sub">Day'+e.day+'</span>':'')+'</div>'+its.map(x=>'<div class="it"><span class="k '+x.cat+'">'+esc(x.short)+'</span><span class="v">'+hl(x.text,q)+'</span></div>').join('')+'</div>'});
+ return n?h:'<div class="empty">'+(ks.length?'この条件の記録はありません':'まだ記録がありません')+'</div>'}
+function hl(t,q){const e=esc(t);if(!q)return e;const i=e.toLowerCase().indexOf(esc(q));return i<0?e:e.slice(0,i)+'<mark>'+e.slice(i,i+esc(q).length)+'</mark>'+e.slice(i+esc(q).length)}
+function rec(sid,rid){return DB.students[sid].receipts.find(x=>x.id===rid)}
+function setReply(sid,rid,v){rec(sid,rid).reply=v;save()}
+function toggleReplied(sid,rid){const r=rec(sid,rid);r.replied=!r.replied;r.repliedAt=r.replied?T():null;save();render()}
+function showRaw(btn,sid,rid){const p=btn.closest('.card').querySelector('pre.box');if(p.style.display==='none'){p.textContent=rec(sid,rid).raw;p.style.display='block';btn.textContent='原文を閉じる'}else{p.style.display='none';btn.textContent='原文を見る'}}
+function stuText(s,from){const ks=Object.keys(s.entries).sort().filter(k=>!from||k>=from);const L=[];
+ if(s.dream)L.push('■夢',s.dream.ja,s.dream.en||'');if(s.dream&&s.dream.mem)L.push('（記憶術）'+s.dream.mem);
+ if(s.goals)s.goals.list.forEach(g=>L.push('','■'+g[0],g[1]));
+ L.push('','■日々の記録（古い順）');ks.forEach(k=>{const e=s.entries[k];L.push('','['+md(k)+(e.day?'・Day'+e.day:'')+']',...e.items.map(x=>x.label+'：'+x.text))});
+ return L.join('\n')}
+function aiPrompt(sid,rid){const s=DB.students[sid],r=rec(sid,rid);
+ // 今回届いた期間＋その前の2週間を文脈として渡す
+ const ks=Object.keys(s.entries).sort();const from=ks.length?addD(ks.filter(k=>s.entries[k].got===r.got)[0]||ks[ks.length-1],-14):null;
+ const t=['あなたは、記憶術と英語で「夢を言葉にし、行動につなげる」講座の講師アシスタントです。以下は受講生（'+nameOf(s)+'）が、自分で内容を選んで講師に共有してくれた記録です。講師がLINEで返信するための下書きを手伝ってください。',
+ '',
+ '① 具体的にほめたい点を2つ（記録の言葉を引用して）',
+ '② 感謝・自分褒め・ひらめきから見える、この人らしさ（1〜2行）',
+ '③ 夢に近づく、5分でできる次の一歩の提案を1つ',
+ '④ そのまま送れるLINE返信の下書き（150〜250字、あたたかく、上から目線にしない）',
+ '',
+ '注意：記録にないことは推測で決めつけない。健康・お金・法律・家族の問題などは判断や助言をせず、話を聞く姿勢にとどめる。ほかの人の名前は返信に書かない。',
+ '',
+ '――――――――――','',stuText(s,from)].join('\n');
+ copyText(t);flash('コピーしました。ChatGPTやClaudeに貼り付けてください')}
+function exportStu(sid){copyText('【'+nameOf(DB.students[sid])+' の記録】\n'+stuText(DB.students[sid]))}
+function delStu(sid){if(!confirm(nameOf(DB.students[sid])+' さんの記録をすべて消します。元に戻せません。よろしいですか？'))return;delete DB.students[sid];DB.order=DB.order.filter(x=>x!==sid);save();flash('消しました');go('home')}
+
+function vSet(){const n=DB.order.filter(id=>DB.students[id]).length,sz=(localStorage.getItem(KEY)||'').length;
+ return '<h2>⚙️ 設定・保存</h2><div class="card"><label class="f">「しばらく届いていない」と知らせる日数</label><select onchange="DB.settings.remindDays=+this.value;save();flash(\'保存しました\')">'+[5,7,10,14].map(d=>'<option value="'+d+'"'+((DB.settings.remindDays||7)===d?' selected':'')+'>'+d+'日</option>').join('')+'</select></div>'
+ +'<div class="card"><b>バックアップ</b><div class="sub" style="margin:4px 0 8px">受講生 '+n+'人・約'+Math.ceil(sz/1024)+'KB。ブラウザのデータを消すと、記録も消えます。週に1回、ファイルに書き出してください。</div><div class="row"><button class="btn pri" onclick="doBackup()">ファイルに書き出す</button><label class="btn" style="display:inline-flex;align-items:center">ファイルから戻す<input type="file" accept=".json,application/json" style="display:none" onchange="doRestore(this)"></label></div><div class="sub" id="rsmsg" style="margin-top:6px">'+(DB.lastBackup?'前回の書き出し：'+md(DB.lastBackup):'まだ書き出していません')+'</div></div>'
+ +privacyNote()+'<div class="sub" style="text-align:center;margin-top:16px">SpeakUp 講師ノート v1.1（アプリ版） ・ 受講生アプリ v48以降の書き出しに対応</div>'}
+function doBackup(){DB.lastBackup=T();DB.bkLater=null;save();const data=JSON.stringify({format:'SpeakUp-coach-backup',schema:1,exportedAt:new Date().toISOString(),db:DB},null,2);
+ try{const url=URL.createObjectURL(new Blob([data],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='SpeakUp_講師ノート_'+T()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);flash('書き出しました')}catch(e){copyText(data)}render()}
+function doRestore(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(d.format!=='SpeakUp-coach-backup'||!d.db||!d.db.students)throw Error('講師ノートのバックアップではありません');
+ let add=0,mer=0;for(const[id,s]of Object.entries(d.db.students)){const cur=DB.students[id];if(!cur){DB.students[id]=s;if(!DB.order.includes(id))DB.order.push(id);add++;continue}
+  for(const[k,e]of Object.entries(s.entries||{}))if(!cur.entries[k]||(e.got||'')>(cur.entries[k].got||''))cur.entries[k]=e;
+  const have=new Set(cur.receipts.map(x=>x.id));(s.receipts||[]).forEach(x=>{if(!have.has(x.id))cur.receipts.push(x)});cur.receipts.sort((a,b)=>(b.got||'').localeCompare(a.got||''));
+  if(!cur.dream&&s.dream)cur.dream=s.dream;if(!cur.goals&&s.goals)cur.goals=s.goals;if(!cur.memo&&s.memo)cur.memo=s.memo;mer++}
+ save();flash('戻しました：追加 '+add+'人・合わせた '+mer+'人');render()}catch(e){document.getElementById('rsmsg').textContent='失敗：'+e.message}};r.readAsText(f)}
+
+/* ---- アプリとしてホーム画面に置く ---- */
+const PWA={standalone:(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true,prompt:null};
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persisted().then(p=>p||navigator.storage.persist()).catch(()=>{})}catch(e){}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();PWA.prompt=e;if(S.tab==='home')render()});
+addEventListener('appinstalled',()=>{PWA.standalone=true;DB.installHide=true;save();flash('ホーム画面に追加しました');render()});
+const isIOS=()=>/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function doInstall(){if(!PWA.prompt)return;PWA.prompt.prompt();PWA.prompt.userChoice.finally(()=>{PWA.prompt=null;render()})}
+function installCard(){if(PWA.standalone||DB.installHide||!/^https?:$/.test(location.protocol))return '';
+ let h='<div class="card hi"><b>📱 ホーム画面に置くと、アプリとして開けます</b><div class="sub" style="margin-top:4px">';
+ h+=isIOS()?'Safariの下にある共有ボタン（□に↑）→「ホーム画面に追加」→「追加」の順に押してください。':PWA.prompt?'下のボタンを押すと、ホーム画面に「講師」のアイコンが置かれます。':'ブラウザのメニュー（︙）→「ホーム画面に追加」または「アプリをインストール」を押してください。';
+ h+='</div><div class="row" style="margin-top:8px">'+(PWA.prompt?'<button class="btn pri" onclick="doInstall()">ホーム画面に追加する</button>':'')+'<button class="btn sm" onclick="DB.installHide=true;save();render()">あとで</button></div></div>';return h}
+function backupRemind(){const n=DB.order.filter(id=>DB.students[id]).length;if(!n)return '';const t=T(),base=DB.lastBackup||DB.firstUse||t;
+ if(diffD(base,t)<7||(DB.bkLater&&diffD(DB.bkLater,t)<1))return '';
+ return '<div class="card" style="border-color:#5a4410"><b>💾 バックアップの時期です</b><div class="sub" style="margin-top:4px">'+(DB.lastBackup?'前回の書き出しから'+diffD(DB.lastBackup,t)+'日たちました。':'まだ一度も書き出していません。')+'スマホを替えたり、ブラウザのデータを消したりすると、記録も消えます。</div><div class="row" style="margin-top:8px"><button class="btn pri" onclick="doBackup()">ファイルに書き出す</button><button class="btn sm" onclick="DB.bkLater=T();save();render()">今日はあとで</button></div></div>'}
+if(!DB.firstUse){DB.firstUse=T();save()}
+addEventListener('storage',e=>{if(e.key===KEY){DB=store.get(KEY,DB);render()}});
+render();
+</script>
+</body>
+</html>
