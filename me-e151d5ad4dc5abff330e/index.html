@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>SpeakUp Memory OS v58</title>
+<title>SpeakUp Memory OS v59</title>
 <style>:root{--bg:#06101f;--card:#0d1728;--card2:#111d32;--line:#20304a;--ink:#eef6ff;--sub:#93a5bd;--soft:#c8dcf2;--ac:#22d3ee;--ac2:#0f2238;--sun:#38bdf8;--sun2:#0f2a44;--ok:#34d399;--warn:#f87171;--teal:#0fa088;--grad:linear-gradient(90deg,#2dd4bf,#38bdf8,#3b82f6);--r:16px;color-scheme:dark}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{font-size:17px}
@@ -304,6 +304,7 @@ function vToday(){const t=T(),n=curDay(),w=weekN(t),p=projOfDay(n),rest=!isWork(
  const g=goalOf('W:'+w);
  if(g)h+='<div class="sub" style="margin-top:8px">今週の目標：'+esc(g)+'</div>';
  h+=dayGoal(t)+'</div>';
+ h+=pkCard();
  h+='<div class="row"><button class="btn pri" style="flex:1" onclick="go(\'practice\')">🗣 英語を練習する</button><button class="btn pri" style="flex:1" onclick="go(\'note\')">📓 ノートを書く</button></div>';
  h+='<div class="row" style="margin-top:8px"><button class="btn" style="flex:1" onclick="goalAt(\''+t+'\')">🧭 目標の流れを見る</button></div>';
  return h}
@@ -393,9 +394,9 @@ function queue(kind){const t=T(),lim=(kind==='recall'?settings().dailyReview:5)+
  const fresh=pool.filter(o=>!o.s).sort((a,b)=>b.x.day-a.x.day||a.x.no-b.x.no);
  return due.concat(fresh).slice(0,rest).map(o=>o.x.id)}
 function pm(m){S.pm=m;S.rq=null;S.tq=null;S.show=false;S.tshow=false;if(m==='speak'&&!S.sp.ja&&S.sp.topic==='dream')S.sp.ja=dream().ja;render()}
-function vPractice(){const modes=[['learn','今日の英文'],['review','復習'],['talk','会話'],['speak','話す']];
+function vPractice(){const modes=[['learn','今日の英文'],['y1','基礎10文'],['pk','場所法3文'],['review','復習'],['talk','会話'],['speak','話す']];
  let h=chipsRow(modes,S.pm,'pm');
- if(S.pm==='learn')h+=pLearn();else if(S.pm==='review')h+=pReview();else if(S.pm==='talk')h+=pTalk();else h+=pSpeak();
+ if(S.pm==='learn')h+=pLearn();else if(S.pm==='y1')h+=vY1();else if(S.pm==='pk')h+=vPK();else if(S.pm==='review')h+=pReview();else if(S.pm==='talk')h+=pTalk();else h+=pSpeak();
  return h}
 function pLearn(){const cd=curDay();if(S.pday==null||S.pday>cd)S.pday=cd;const n=S.pday,items=itemsOfDay(n);
  let h='<div class="card"><div class="row sp"><button class="btn sm" onclick="S.pday=Math.max(1,S.pday-1);render()">◀</button><b>Day'+n+' ・ '+mdw(dateOfDay(n))+'</b><button class="btn sm" onclick="S.pday=Math.min(curDay(),S.pday+1);render()" '+(n>=cd?'disabled style="opacity:.4"':'')+'>▶</button></div><div class="sub" style="text-align:center">声に出して → 言えたら「言えた」</div></div>';
@@ -493,6 +494,7 @@ function legacyView(){let h='';const jn=store.get('su30_journal',{}),ks=Object.k
 function vOther(){const dr=dream();const cs=custom();
  let h='<h2>その他</h2>';
  h+='<details class="card" open><summary>★ 私の夢を書きかえる</summary><label class="f">夢（日本語）</label>'+ta('ed1','dream','','ja',dr.ja,'',3)+'<label class="f">夢（英語）</label>'+ta('ed2','dream','','en',dr.en,'',3)+'<label class="f">🧠 記憶術メモ：この夢を、記憶術でどう覚え、行動につなげるか</label>'+ta('ed3','dream','','mem',D.dream.mem,'例：夢の言葉を、毎朝の散歩道（場所法）に置いて、歩きながら思い出す',3)+'<div class="sub" style="margin-top:6px">入力すると自動で保存され、毎日の最初に表示されます。'+(D.dream.set?'':'（いまは仮の文です）')+'</div></details>';
+ h+='<details class="card"><summary>📚 基礎英文を読み込む（1年目1,000文）</summary><div class="sub" style="margin:6px 0">Driveの「1年目基礎英文1000」のJSONを選びます。'+(Y1?'<b>いま入っている：'+Y1.days.reduce((a,d)=>a+d.items.length,0)+'文</b>':'まだ入っていません。')+'</div><input type="file" accept=".json,application/json" onchange="y1import(this)"></details>';
  h+='<details class="card"><summary>🔎 英文を探す</summary><input type="text" id="sq" placeholder="日本語・英語・Day42 などで検索" oninput="listSentences()"><div id="slist" style="margin-top:8px"></div></details>';
  h+='<details class="card"><summary>➕ 自分の英文を足す</summary><label class="f">種類</label><select id="ccat"><option value="VISION">ビジョン</option><option value="BUSINESS／文化">志賀島・壱岐</option><option value="DAILY LIFE">日常会話</option></select><label class="f">日本語</label><input type="text" id="cja"><label class="f">英語</label><input type="text" id="cen"><label class="f">場所（任意）</label><input type="text" id="cloc"><label class="f">会話の相手の英語・日本語（任意）</label><input type="text" id="cpe"><input type="text" id="cpj"><label class="f">Day</label><input type="number" id="cday" value="'+curDay()+'"><div class="row" style="margin-top:8px"><button class="btn pri" onclick="addCustom()">追加</button></div>'+cs.map(c=>'<div class="chk"><div style="flex:1"><div>'+esc(c.ja)+'</div><div class="en">'+esc(c.en)+'</div></div><button class="btn sm" onclick="delCustom(\''+c.id+'\')">削除</button></div>').join('')+'</details>';
  h+=ctxCard();h+=voiceCard();
@@ -504,6 +506,42 @@ function vOther(){const dr=dream();const cs=custom();
 /* ================= 描画 ================= */
 function header(){const n=curDay();return '<header><div class="in">'+(window.LOGO||'')+'<div class="tt"><b>SpeakUp</b><small>夢 → 目標 → 毎日 → 英語</small></div><span class="day">'+(isWork(T())?'Day '+n:'休息日')+'</span></div></header>'}
 function nav(){const t=[['today','🏠','今日'],['goals','🧭','目標'],['note','📓','ノート'],['practice','🗣','練習'],['other','☰','その他']];return '<nav class="tabs"><div>'+t.map(x=>'<button class="'+(S.tab===x[0]?'on':'')+'" onclick="go(\''+x[0]+'\')"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div></nav>'}
+
+/* ===== 基礎英文10文（1年目）・場所法3文 ===== */
+let Y1=null;
+function y1load(){try{const r=localStorage.getItem(NS+'su60_y1plan');if(r){Y1=JSON.parse(r);return}}catch(e){}
+ fetch('y1.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&j.days){Y1=j;render()}}).catch(()=>{})}
+function y1import(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);if(!j.days||!j.days.length)throw Error('基礎英文の形式ではありません');localStorage.setItem(NS+'su60_y1plan',JSON.stringify(j));Y1=j;flash('基礎英文 '+j.days.reduce((a,d)=>a+d.items.length,0)+'文を読み込みました');render()}catch(e){flash('失敗：'+e.message)}};r.readAsText(f)}
+const y1ptr=()=>Object.assign({day:1,round:1},store.get('su31_y1ptr',{}));
+function y1set(o){store.set('su31_y1ptr',Object.assign(y1ptr(),o));render()}
+function y1r(v){y1set({round:+v})}
+function y1done(){const m=store.get('su31_y1done',{}),t=T(),p=y1ptr();if(m[t]){delete m[t];store.set('su31_y1done',m);return render()}m[t]={day:p.day,round:p.round};store.set('su31_y1done',m);if(p.day<100)y1set({day:p.day+1});else y1set({day:1,round:Math.min(3,p.round+1)});flash('今日の10文を終えました。次は Day'+(p.day<100?p.day+1:1))}
+const picks=()=>store.get('su31_y1pick',[]);
+const picksOn=d=>picks().filter(p=>p.date===d);
+function pkToggle(ref){const[dn,ix]=ref.split(':').map(Number),it=Y1.days[dn-1].items[ix],t=T(),a=picks(),k=a.findIndex(p=>p.date===t&&p.ref===ref);
+ if(k>=0)a.splice(k,1);else{if(a.filter(p=>p.date===t).length>=3)return flash('今日の場所法は3文までです。先に1つ外してください');a.push({id:'P'+Date.now(),date:t,ref,ja:it.ja,en:it.en,loc:''})}
+ store.set('su31_y1pick',a);render()}
+function pkAdd(){const g=id=>document.getElementById(id).value.trim(),ja=g('pkja'),en=g('pken'),loc=g('pkloc'),t=T(),a=picks();if(!ja||!en)return flash('日本語と英語を入れてください');if(a.filter(p=>p.date===t).length>=3)return flash('今日の場所法は3文までです');a.push({id:'P'+Date.now(),date:t,ref:'',ja,en,loc});store.set('su31_y1pick',a);render()}
+function pkLoc(id,v){const a=picks(),p=a.find(x=>x.id===id);if(p){p.loc=v.trim();store.set('su31_y1pick',a)}}
+function pkDel(id){store.set('su31_y1pick',picks().filter(p=>p.id!==id));render()}
+function pkItem(p,big){return '<div class="card" style="'+(big?'border-color:var(--sun)':'')+'"><div class="sub">📍 場所法</div><div style="font-size:1.1rem;font-weight:700;margin:6px 0">'+esc(p.ja)+'</div><div class="en" style="font-size:1.2rem">'+esc(p.en)+'</div><label class="f">貼った場所（例：玄関のドア）</label><input type="text" value="'+esc(p.loc||'')+'" onchange="pkLoc(\''+p.id+'\',this.value)" placeholder="どこに貼ったか"><div class="row" style="margin-top:8px">'+spk(p.en)+spkSlow(p.en)+'<button class="btn sm" onclick="pkDel(\''+p.id+'\')">外す</button></div></div>'}
+function pkCard(){const a=picksOn(T());let h='<div class="card" style="border-color:var(--sun)"><div class="row sp"><h3 style="margin:0">📍 今日の場所法3文</h3><span class="sub">'+a.length+' / 3</span></div>';
+ if(!a.length)h+='<div class="sub" style="margin-top:6px">まだ選んでいません。基礎10文から、覚えたい3文を選びます。</div>';
+ a.forEach(p=>{h+='<div style="margin-top:8px"><div class="en" style="font-size:1.1rem">'+esc(p.en)+'</div><div class="sub">'+esc(p.ja)+(p.loc?' ・ 📍'+esc(p.loc):'')+'</div></div>'});
+ h+='<div class="row" style="margin-top:8px"><button class="btn sm" onclick="S.pm=\'y1\';go(\'practice\')">基礎10文で選ぶ</button><button class="btn sm" onclick="S.pm=\'pk\';go(\'practice\')">場所法を開く</button></div></div>';return h}
+function vY1(){if(!Y1)return '<div class="card"><b>基礎英文がまだ入っていません</b><div class="sub" style="margin-top:6px">「その他」→「基礎英文を読み込む」で、Driveの「1年目基礎英文1000」のファイルを選んでください。</div><button class="btn pri" style="margin-top:8px" onclick="go(\'other\')">その他を開く</button></div>';
+ const p=y1ptr(),n=Math.min(100,Math.max(1,p.day)),d=Y1.days[n-1],t=T(),dn=!!(store.get('su31_y1done',{})[t]),pk=picksOn(t);
+ let h=chipsRow([[1,'1周目'],[2,'2周目'],[3,'3周目']],p.round,'y1r');
+ h+='<div class="card"><div class="row sp"><button class="btn sm" onclick="y1set({day:Math.max(1,y1ptr().day-1)})">◀</button><b>基礎10文 Day'+n+' / 100（'+p.round+'周目）</b><button class="btn sm" onclick="y1set({day:Math.min(100,y1ptr().day+1)})">▶</button></div><div class="sub" style="text-align:center">'+esc(d.scenes.join(' ・ '))+'</div><div class="sub" style="text-align:center;margin-top:4px">☆を押して、場所法に貼る3文を選びます（今日 '+pk.length+' / 3）</div></div>';
+ d.items.forEach((x,i)=>{const ref=n+':'+i,on=pk.some(q=>q.ref===ref);
+  h+='<div class="card"><div class="sub">'+(i+1)+' / 10 ・ '+esc(x.src)+'</div><div style="font-size:1.1rem;font-weight:700;margin:6px 0">'+esc(x.ja)+'</div><div class="en" style="font-size:1.15rem">'+esc(x.en)+'</div><div class="row" style="margin-top:8px">'+spk(x.en)+spkSlow(x.en)+'<button class="btn sm '+(on?'on':'')+'" onclick="pkToggle(\''+ref+'\')">'+(on?'★ 場所法に選んだ':'☆ 場所法に選ぶ')+'</button></div></div>'});
+ h+='<div class="row"><button class="btn pri '+(dn?'on':'')+'" style="flex:1" onclick="y1done()">'+(dn?'✓ 今日の10文を終えた（取り消す）':'今日の10文を終えた → 次の日へ')+'</button></div>';return h}
+function vPK(){const t=T(),a=picksOn(t);let h='<div class="card"><div class="row sp"><h3 style="margin:0">📍 今日の場所法3文</h3><span class="sub">'+mdw(t)+' ・ '+a.length+' / 3</span></div><div class="sub" style="margin-top:6px">基礎10文から選ぶか、下で自由に足せます。覚えたら貼った場所を書いておきます。</div></div>';
+ if(!a.length)h+='<div class="card sub">まだ選んでいません。</div>';a.forEach(p=>h+=pkItem(p,true));
+ h+='<details class="card"><summary>➕ 自由に足す（ビジョン・ビジネスの文もOK）</summary><label class="f">日本語</label><input type="text" id="pkja"><label class="f">英語</label><input type="text" id="pken"><label class="f">場所（任意）</label><input type="text" id="pkloc"><button class="btn pri" style="margin-top:8px" onclick="pkAdd()">今日の場所法に入れる</button></details>';
+ const all=picks().filter(p=>p.date!==t),ds=[...new Set(all.map(p=>p.date))].sort().reverse().slice(0,30);
+ if(ds.length){h+='<details class="card"><summary>これまでの場所法（'+all.length+'文）</summary>';ds.forEach(dd=>{h+='<div class="sub" style="margin-top:8px"><b>'+esc(mdw(dd))+'</b></div>';all.filter(p=>p.date===dd).forEach(p=>{h+='<div style="margin:4px 0"><div class="en">'+esc(p.en)+'</div><div class="sub">'+esc(p.ja)+(p.loc?' ・ 📍'+esc(p.loc):'')+'</div></div>'})});h+='</details>'}
+ return h}
 function render(){const y=window.scrollY;if(rec){try{rec.stop()}catch(e){}rec=null}
  const body={today:vToday,goals:vGoals,note:vNote,practice:vPractice,other:vOther}[S.tab]();
  document.getElementById('app').innerHTML=header()+'<div class="wrap">'+body+'</div>'+nav();
@@ -511,7 +549,7 @@ function render(){const y=window.scrollY;if(rec){try{rec.stop()}catch(e){}rec=nu
  window.scrollTo(0,y)}
 function go(t){S.tab=t;if(t==='goals'&&!S.sel.p)initSel();if(t==='note'&&!S.noteDate)S.noteDate=T();render();scrollTo(0,0)}
 window.addEventListener('pagehide',persist);
-initSel();render();
+y1load();initSel();render();
 if(!D.seen[T()])showDream();
 
 </script><script>if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
