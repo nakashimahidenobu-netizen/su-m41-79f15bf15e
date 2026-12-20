@@ -181,12 +181,12 @@ function listen(lang,onText,btn){const SR=window.SpeechRecognition||window.webki
  if(rec){try{rec.stop()}catch(e){}rec=null;document.querySelectorAll('.listening').forEach(b=>b.classList.remove('listening'));return}
  const r=new SR();r.lang=lang;r.interimResults=false;r.continuous=false;rec=r;if(btn){btn.classList.add('listening');btn.textContent='■ 聞いています…'}
  r.onresult=e=>{let t='';for(const x of e.results)t+=x[0].transcript;onText(t)};
- r.onerror=e=>flash('音声入力できませんでした（'+e.error+'）');
+ r.onerror=e=>flash(/not-allowed|service-not-allowed|audio-capture/.test(e.error)?'この画面ではマイクが使えません。入力欄を押して、キーボードの🎤（マイク）ボタンで話してください':e.error==='no-speech'?'声が聞き取れませんでした。もう一度押して話してください':'音声入力できませんでした（'+e.error+'）。キーボードの🎤もお使いいただけます');
  r.onend=()=>{rec=null;if(btn){btn.classList.remove('listening');btn.textContent=btn.dataset.lbl||'🎤'}};
  try{r.start()}catch(e){rec=null;flash('音声入力を開始できません')}}
 function mic(btn,id,lang){const ta=document.getElementById(id);listen(lang||'ja-JP',t=>{ta.value=(ta.value?ta.value.replace(/\s*$/,'')+'\n':'')+t;ta.dispatchEvent(new Event('input',{bubbles:true}))},btn)}
 function sayTry(btn,id){const x=allItems().find(i=>i.id===id);if(!x)return;listen('en-US',t=>{const sc=match(x.en,t);S.said[id]={t,sc};const box=document.getElementById('said-'+id);if(box)box.innerHTML='あなた：'+esc(t)+'<br>一致 '+sc+'%（発音の採点ではなく、聞き取れた言葉の一致度です）'},btn)}
-let ft=null;function flash(m){let el=document.getElementById('flash');if(!el){el=document.createElement('div');el.id='flash';el.className='flash';document.body.appendChild(el)}el.textContent=m;el.classList.add('show');clearTimeout(ft);ft=setTimeout(()=>el.classList.remove('show'),1600)}
+let ft=null;function flash(m){let el=document.getElementById('flash');if(!el){el=document.createElement('div');el.id='flash';el.className='flash';document.body.appendChild(el)}el.textContent=m;el.classList.add('show');clearTimeout(ft);ft=setTimeout(()=>el.classList.remove('show'),Math.max(1600,String(m).length*110))}
 /* ---- 入力の自動保存 ---- */
 let sf=null;const savedNote=()=>{clearTimeout(sf);sf=setTimeout(()=>flash('保存しました ✓'),500)};
 document.addEventListener('input',e=>{const t=e.target,k=t.dataset&&t.dataset.sv;if(!k)return;const key=t.dataset.key,f=t.dataset.f;
