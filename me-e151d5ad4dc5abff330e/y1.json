@@ -1,0 +1,7926 @@
+{
+ "app": "speakup-personal",
+ "plan": "year1-basic-v0.1",
+ "note": "1年目 基礎英文1,000文（S256＋瞬間英作文）。1日10文×100日を3周。私用・非公開",
+ "rounds": 3,
+ "days": [
+  {
+   "day": 1,
+   "scenes": [
+    "再会のあいさつ・近況"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 35,
+     "ja": "久しぶりだね。",
+     "en": "It's been a while.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 36,
+     "ja": "ずいぶんお久しぶりですね。",
+     "en": "It's been too long.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 37,
+     "ja": "お久しぶりですね。",
+     "en": "I haven't seen you for a long time.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 38,
+     "ja": "元気だったよ。",
+     "en": "I've been doing OK.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 39,
+     "ja": "何とかやってるよ。",
+     "en": "I'm doing OK.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 40,
+     "ja": "また会えてうれしいよ。",
+     "en": "It's nice to see you again.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 41,
+     "ja": "会えてうれしい。",
+     "en": "I'm happy to see you.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 42,
+     "ja": "意外なところでお会いしましたね！",
+     "en": "Fancy meeting you here!",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 43,
+     "ja": "ご家族は元気？",
+     "en": "How's your family doing?",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 45,
+     "ja": "どうしてた？",
+     "en": "Where have you been all this time?",
+     "scene": "再会のあいさつ・近況"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 2,
+   "scenes": [
+    "再会のあいさつ・近況"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 46,
+     "ja": "最近何してたの？",
+     "en": "What have you been up to lately?",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 47,
+     "ja": "大丈夫なの？",
+     "en": "Are they all right?",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 48,
+     "ja": "仲よくやってるかな？",
+     "en": "Have they been getting along all right?",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 49,
+     "ja": "もう一度お名前をお聞きしてもよろしいですか？",
+     "en": "May I have your name again, please?",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 50,
+     "ja": "最後に会ったのいつだっけ？",
+     "en": "When did we last see each other?",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 51,
+     "ja": "昔と全然変わらないね。",
+     "en": "You haven't changed a bit.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 52,
+     "ja": "相変わらずだよ。",
+     "en": "Same old, same old.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 53,
+     "ja": "いつも通りです。",
+     "en": "Same as usual.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 54,
+     "ja": "転職したんだ。",
+     "en": "I have a new job now.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 55,
+     "ja": "1年間勉強して、ついに試験に受かったよ。",
+     "en": "I studied for one year and finally made the test.",
+     "scene": "再会のあいさつ・近況"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 3,
+   "scenes": [
+    "再会のあいさつ・近況",
+    "自己紹介・出身・仕事・趣味"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 56,
+     "ja": "ケイ子と結婚したよ。",
+     "en": "I got married with Keiko.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 57,
+     "ja": "彼女と別れたんだ。",
+     "en": "I broke up with my girlfriend.",
+     "scene": "再会のあいさつ・近況"
+    },
+    {
+     "src": "S256",
+     "ref": 58,
+     "ja": "私は山本幸子です。",
+     "en": "I'm Sachiko Yamamoto.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 59,
+     "ja": "サチと呼んでください。",
+     "en": "Please call me Sachi.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 61,
+     "ja": "どう呼べばいいですか？",
+     "en": "What should I call you?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 62,
+     "ja": "素敵なお名前ですね。",
+     "en": "That's a nice name.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 63,
+     "ja": "お名前はどう発音しますか？",
+     "en": "How do you pronounce your name?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 64,
+     "ja": "お名前はどう綴りますか？",
+     "en": "How do you spell your name?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 65,
+     "ja": "東京に住んでいます。",
+     "en": "I live in Tokyo.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 66,
+     "ja": "また、すぐね。",
+     "en": "See you soon.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 4,
+   "scenes": [
+    "自己紹介・出身・仕事・趣味"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 67,
+     "ja": "最寄り駅は渋谷です。",
+     "en": "The nearest station is Shibuya.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 68,
+     "ja": "両親と住んでいます。",
+     "en": "I live with my parents.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 69,
+     "ja": "アパートに住んでいます。",
+     "en": "I live in an apartment.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 70,
+     "ja": "出身はどこですか？",
+     "en": "Where are you from?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 71,
+     "ja": "どの州ですか？",
+     "en": "Which state?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 72,
+     "ja": "日本出身です。",
+     "en": "I'm from Japan.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 73,
+     "ja": "日本は初めてですか？",
+     "en": "Is it your first time to visit Japan?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 74,
+     "ja": "日本に行ったことはありますか？",
+     "en": "Have you ever been to Japan?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 75,
+     "ja": "お仕事は何をされていますか？",
+     "en": "What do you do for a living?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 76,
+     "ja": "教師です。",
+     "en": "I'm a teacher.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 5,
+   "scenes": [
+    "自己紹介・出身・仕事・趣味"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 78,
+     "ja": "市役所で働いています。",
+     "en": "I work at the city hall.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 79,
+     "ja": "公務員です。",
+     "en": "I'm a public worker.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 80,
+     "ja": "マーケティングの仕事をしています。",
+     "en": "I'm in marketing.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 81,
+     "ja": "自営業です。",
+     "en": "I'm running my own business.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 82,
+     "ja": "軽く飲みに行きませんか？",
+     "en": "How about a couple of drinks?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 83,
+     "ja": "英語がお上手ですね。",
+     "en": "Your English is good.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 84,
+     "ja": "私の英語、どうですか？",
+     "en": "How's my English?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 85,
+     "ja": "おいくつですか？",
+     "en": "How old are you?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 86,
+     "ja": "あとでね。",
+     "en": "See you later.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 87,
+     "ja": "前に会ったこと、あったっけ？",
+     "en": "Have I seen you before?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 6,
+   "scenes": [
+    "自己紹介・出身・仕事・趣味"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 88,
+     "ja": "フェイスブックやってる？",
+     "en": "Are you on Facebook?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 89,
+     "ja": "電話番号、教えて。",
+     "en": "Can I have your phone number?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 90,
+     "ja": "ちょっと待って。書かせて。",
+     "en": "Hold on. Let me write that down.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 91,
+     "ja": "ここにはどのくらい滞在していますか？",
+     "en": "How long have you been here?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 92,
+     "ja": "ここにはいつまでいますか？",
+     "en": "How long will you be here?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 93,
+     "ja": "あとどのくらい？",
+     "en": "How much longer?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 94,
+     "ja": "暇なときは何してるの？",
+     "en": "What do you do in your free time?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 95,
+     "ja": "ジャズにはまってるんだ。",
+     "en": "I'm into jazz.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 96,
+     "ja": "ギターが得意です。",
+     "en": "I'm good at playing the guitar.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 97,
+     "ja": "じゃあね。",
+     "en": "See you.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 7,
+   "scenes": [
+    "自己紹介・出身・仕事・趣味",
+    "別れのあいさつ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 98,
+     "ja": "私、何歳に見える？",
+     "en": "How old do you think I am?",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 99,
+     "ja": "昔、オーストラリアに住んでいました。",
+     "en": "I used to live in Australia.",
+     "scene": "自己紹介・出身・仕事・趣味"
+    },
+    {
+     "src": "S256",
+     "ref": 100,
+     "ja": "じゃあ。",
+     "en": "See ya.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 101,
+     "ja": "じゃあ、そのとき。",
+     "en": "See you then.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 102,
+     "ja": "じゃあ、明日11時にここで。",
+     "en": "See you here tomorrow at 11.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 103,
+     "ja": "気をつけてね。",
+     "en": "Take care.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 104,
+     "ja": "電話して。",
+     "en": "Call me.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 105,
+     "ja": "メールするね。",
+     "en": "I'll text you.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 106,
+     "ja": "連絡取り合おうね。",
+     "en": "Keep in touch.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 107,
+     "ja": "じゃあ行くわ。",
+     "en": "I'm off.",
+     "scene": "別れのあいさつ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 8,
+   "scenes": [
+    "別れのあいさつ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 108,
+     "ja": "行かなきゃ。",
+     "en": "I gotta go.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 109,
+     "ja": "ええと、そろそろ失礼します。",
+     "en": "Well, I think I should be going now.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 110,
+     "ja": "頑張ってね。",
+     "en": "Good luck.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 111,
+     "ja": "楽しんでね！",
+     "en": "Have fun!",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 112,
+     "ja": "楽しい週末を！",
+     "en": "Have a good weekend!",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 113,
+     "ja": "よい旅を！",
+     "en": "Have a nice trip!",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 114,
+     "ja": "あいつによろしく言っといて。",
+     "en": "Say hi to him.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 115,
+     "ja": "お話できてよかったです。",
+     "en": "Nice talking with you.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 116,
+     "ja": "お会いできてよかったです。",
+     "en": "It was nice meeting you.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 117,
+     "ja": "また会えてよかったよ。",
+     "en": "It was nice to see you.",
+     "scene": "別れのあいさつ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 9,
+   "scenes": [
+    "別れのあいさつ",
+    "天気"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 118,
+     "ja": "お会いできてうれしかったです。",
+     "en": "It was a pleasure to meet you.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 119,
+     "ja": "とても楽しかったです。",
+     "en": "I had a great time.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 120,
+     "ja": "また会いたいです。",
+     "en": "Hope to see you again.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 121,
+     "ja": "おやすみ。",
+     "en": "Good night.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 122,
+     "ja": "おやすみ（いい夢見てね）。",
+     "en": "Sweet dreams.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 123,
+     "ja": "寝なきゃ。",
+     "en": "I have to go to bed.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 124,
+     "ja": "ゆっくりおやすみなさい。",
+     "en": "Have a good night's sleep.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 125,
+     "ja": "おやすみー。",
+     "en": "Nighty-night.",
+     "scene": "別れのあいさつ"
+    },
+    {
+     "src": "S256",
+     "ref": 126,
+     "ja": "天気はどう？",
+     "en": "What's the weather like?",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 127,
+     "ja": "そっちの天気はどう？",
+     "en": "How is the weather there?",
+     "scene": "天気"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 10,
+   "scenes": [
+    "天気"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 128,
+     "ja": "いい天気だね。",
+     "en": "It's fine.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 129,
+     "ja": "晴れだよ。",
+     "en": "It's sunny.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 130,
+     "ja": "外はきれいな天気だね。",
+     "en": "It's beautiful out.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 131,
+     "ja": "天気に恵まれてるね。",
+     "en": "We're having great weather.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 132,
+     "ja": "雨だよ。",
+     "en": "It's rainy.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 134,
+     "ja": "雪だよ。",
+     "en": "It's snowing.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 135,
+     "ja": "風が強いね。",
+     "en": "It's windy.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 136,
+     "ja": "この天気、信じられる？",
+     "en": "Can you believe this weather?",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 137,
+     "ja": "雨になりそうだね。",
+     "en": "It'll be raining.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 138,
+     "ja": "雨が降りそうだよ。",
+     "en": "It's gonna rain.",
+     "scene": "天気"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 11,
+   "scenes": [
+    "天気",
+    "ほめる・励ます"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 139,
+     "ja": "雨が降り出したよ。",
+     "en": "It started to rain.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 140,
+     "ja": "一日中雨だよ。",
+     "en": "It's been raining all day.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 141,
+     "ja": "すぐに晴れると思うよ。",
+     "en": "I'm sure it'll clear up soon.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 142,
+     "ja": "傘を持っていったほうがいいよ。",
+     "en": "You'd better take your umbrella with you.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 143,
+     "ja": "蒸し暑いね。",
+     "en": "It's muggy.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 144,
+     "ja": "どんどん暖かくなるね。",
+     "en": "It's getting warmer and warmer, isn't it?",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 145,
+     "ja": "もうすぐ春だね。",
+     "en": "Spring is just around the corner.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 146,
+     "ja": "梅雨に入ったね。",
+     "en": "The rainy season has just set in.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 147,
+     "ja": "今朝は肌寒いね。",
+     "en": "It's chilly this morning.",
+     "scene": "天気"
+    },
+    {
+     "src": "S256",
+     "ref": 148,
+     "ja": "よくやった！",
+     "en": "Good job!",
+     "scene": "ほめる・励ます"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 12,
+   "scenes": [
+    "ほめる・励ます"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 149,
+     "ja": "その調子！",
+     "en": "Good going!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 150,
+     "ja": "やったね。",
+     "en": "You did it.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 151,
+     "ja": "よくやったね！",
+     "en": "Well done!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 152,
+     "ja": "おめでとう！",
+     "en": "Congratulations!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 153,
+     "ja": "その調子で頑張って！",
+     "en": "Keep it up!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 154,
+     "ja": "すばらしい！",
+     "en": "Excellent! / Fantastic! / Great!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 155,
+     "ja": "感心したよ。",
+     "en": "I'm impressed.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 156,
+     "ja": "本当にいいね！",
+     "en": "Really nice!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 157,
+     "ja": "賢いね。",
+     "en": "Clever.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 158,
+     "ja": "頭いいね。",
+     "en": "Smart.",
+     "scene": "ほめる・励ます"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 13,
+   "scenes": [
+    "ほめる・励ます"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 159,
+     "ja": "上達してるね。",
+     "en": "Getting better.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 160,
+     "ja": "おもしろいね。",
+     "en": "You're so funny.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 161,
+     "ja": "なんて素敵な笑顔！",
+     "en": "What a beautiful smile!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 162,
+     "ja": "そのシャツいいね。",
+     "en": "I like your shirt.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 163,
+     "ja": "赤が似合うね。",
+     "en": "You look great in red.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 164,
+     "ja": "ファッションのセンスがいいね。",
+     "en": "You have great taste in fashion.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 165,
+     "ja": "料理が上手だね！",
+     "en": "You're such a good cook!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 166,
+     "ja": "素敵な家ですね！",
+     "en": "What a nice house!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 167,
+     "ja": "元気出して！",
+     "en": "Cheer up!",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 168,
+     "ja": "前向きに考えて。",
+     "en": "Think positive.",
+     "scene": "ほめる・励ます"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 14,
+   "scenes": [
+    "ほめる・励ます",
+    "あいづち・聞き返し"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 169,
+     "ja": "自信を持って。",
+     "en": "Be confident.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 170,
+     "ja": "気の持ちようだよ。",
+     "en": "It's all in your head.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 171,
+     "ja": "君ならできるよ。",
+     "en": "You can do it.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 172,
+     "ja": "いつも味方だよ。",
+     "en": "I'm always there for you.",
+     "scene": "ほめる・励ます"
+    },
+    {
+     "src": "S256",
+     "ref": 173,
+     "ja": "ごめんなさい。",
+     "en": "I'm sorry.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 174,
+     "ja": "それは残念だね。",
+     "en": "That's too bad.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 175,
+     "ja": "それが人生さ。",
+     "en": "That's life.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 176,
+     "ja": "よくあることだよ。",
+     "en": "It happens.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 177,
+     "ja": "うん。",
+     "en": "Yeah. / Yep.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 178,
+     "ja": "もちろん。",
+     "en": "Sure.",
+     "scene": "あいづち・聞き返し"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 15,
+   "scenes": [
+    "あいづち・聞き返し"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 179,
+     "ja": "うんうん。",
+     "en": "Uh-huh.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 180,
+     "ja": "なるほど。",
+     "en": "I see.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 181,
+     "ja": "えーと。",
+     "en": "Let's see.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 182,
+     "ja": "その通り。",
+     "en": "Absolutely.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 184,
+     "ja": "ちょっと違うかな。",
+     "en": "Not exactly.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 185,
+     "ja": "たぶんね。",
+     "en": "Maybe.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 186,
+     "ja": "そうかもしれない。",
+     "en": "It might be.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 187,
+     "ja": "だからだよ。",
+     "en": "That's why.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 188,
+     "ja": "なるほど、納得だ。",
+     "en": "That makes sense.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 189,
+     "ja": "冗談だよ。",
+     "en": "Just kidding.",
+     "scene": "あいづち・聞き返し"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 16,
+   "scenes": [
+    "あいづち・聞き返し"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 190,
+     "ja": "冗談でしょ。",
+     "en": "No kidding.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 191,
+     "ja": "そうなの？",
+     "en": "Did you?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 192,
+     "ja": "ねえ、聞いて。",
+     "en": "Guess what?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 193,
+     "ja": "続けて。",
+     "en": "Go on.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 194,
+     "ja": "まあまあだね。",
+     "en": "So-so.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 195,
+     "ja": "君らしいね！",
+     "en": "It's so you!",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 196,
+     "ja": "そうは思わないな。",
+     "en": "I don't think so.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 197,
+     "ja": "問題ないよ。",
+     "en": "No problem.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 198,
+     "ja": "大丈夫だよ。",
+     "en": "No sweat.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 199,
+     "ja": "心配ないよ。",
+     "en": "No worries.",
+     "scene": "あいづち・聞き返し"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 17,
+   "scenes": [
+    "あいづち・聞き返し"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 201,
+     "ja": "気にしないで。",
+     "en": "Never mind.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 202,
+     "ja": "わざわざいいよ。",
+     "en": "Don't bother.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 203,
+     "ja": "もちろん！",
+     "en": "You bet!",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 204,
+     "ja": "わかったよ。",
+     "en": "I got it.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 205,
+     "ja": "今行くよ。",
+     "en": "I'm coming.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 206,
+     "ja": "すぐに行きます。",
+     "en": "Right away.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 207,
+     "ja": "やってみるよ。",
+     "en": "I'll try.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 208,
+     "ja": "それはいいね。",
+     "en": "That would be nice.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 210,
+     "ja": "そうでもないよ。",
+     "en": "Not really.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 211,
+     "ja": "場合によるね。",
+     "en": "It depends.",
+     "scene": "あいづち・聞き返し"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 18,
+   "scenes": [
+    "あいづち・聞き返し"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 212,
+     "ja": "まだ決めていないんだ。",
+     "en": "I haven't decided yet.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 213,
+     "ja": "わからないな。",
+     "en": "I have no idea.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 214,
+     "ja": "よくわからない。",
+     "en": "I'm not sure.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 215,
+     "ja": "だから何？",
+     "en": "So what?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 216,
+     "ja": "え？",
+     "en": "Sorry?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 217,
+     "ja": "何ですか？",
+     "en": "Pardon?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 218,
+     "ja": "もう一度おっしゃってください。",
+     "en": "I beg your pardon?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 219,
+     "ja": "もう一度言ってもらえますか？",
+     "en": "Could you say that again?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 220,
+     "ja": "何て言いました？",
+     "en": "What did you say?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 221,
+     "ja": "もう一度お願いします。",
+     "en": "How's that again?",
+     "scene": "あいづち・聞き返し"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 19,
+   "scenes": [
+    "あいづち・聞き返し"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 222,
+     "ja": "何？",
+     "en": "What?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 223,
+     "ja": "もう一回言って？",
+     "en": "Say that again?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 224,
+     "ja": "もう少し大きな声でお願いします。",
+     "en": "Speak up, please.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 225,
+     "ja": "それはどういう意味ですか？",
+     "en": "What does it mean?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 226,
+     "ja": "どういう意味？",
+     "en": "What do you mean?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 227,
+     "ja": "もう少しゆっくり話してもらえますか？",
+     "en": "Could you speak more slowly, please?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 228,
+     "ja": "それはどう綴りますか？",
+     "en": "How do you spell that?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 229,
+     "ja": "全力でやればよかった。",
+     "en": "I should've done my best.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 230,
+     "ja": "声が聞こえません。",
+     "en": "I can't hear your voice.",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 231,
+     "ja": "雑音があります。",
+     "en": "There is some noise.",
+     "scene": "あいづち・聞き返し"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 20,
+   "scenes": [
+    "あいづち・聞き返し",
+    "質問・お願い"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 232,
+     "ja": "その部分をもう一度読んでもらえますか？",
+     "en": "Can you read that part again, please?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 233,
+     "ja": "何ページですか？",
+     "en": "Which page are you on?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 234,
+     "ja": "この英語は合っていますか？",
+     "en": "Is this English correct?",
+     "scene": "あいづち・聞き返し"
+    },
+    {
+     "src": "S256",
+     "ref": 235,
+     "ja": "あなたはどう？",
+     "en": "How about you?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 236,
+     "ja": "どう思う？",
+     "en": "What do you think?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 237,
+     "ja": "何があったの？",
+     "en": "What happened?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 238,
+     "ja": "どうしたの？",
+     "en": "What's going on?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 239,
+     "ja": "大丈夫？",
+     "en": "Are you all right?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 240,
+     "ja": "どうしたの？",
+     "en": "What's wrong?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 241,
+     "ja": "疲れてる？",
+     "en": "Are you tired?",
+     "scene": "質問・お願い"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 21,
+   "scenes": [
+    "質問・お願い"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 242,
+     "ja": "どうやって？",
+     "en": "How?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 243,
+     "ja": "何のため？",
+     "en": "What for?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 244,
+     "ja": "どれ？",
+     "en": "Which one?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 245,
+     "ja": "ねえ、わかる？",
+     "en": "You know?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 247,
+     "ja": "本当に？",
+     "en": "Are you sure?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 248,
+     "ja": "準備はいい？",
+     "en": "Are you ready?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 249,
+     "ja": "興味ある？",
+     "en": "Are you interested?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 250,
+     "ja": "気に入った？",
+     "en": "Did you like it?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 251,
+     "ja": "何してたの？",
+     "en": "What were you up to?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 252,
+     "ja": "週末はどうだった？",
+     "en": "How was your weekend?",
+     "scene": "質問・お願い"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 22,
+   "scenes": [
+    "質問・お願い"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 253,
+     "ja": "映画はどうだった？",
+     "en": "How did you like the movie?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 254,
+     "ja": "今週末は何するの？",
+     "en": "What are you gonna do this weekend?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 255,
+     "ja": "この映画、見た？",
+     "en": "Have you seen this movie?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 256,
+     "ja": "この曲の名前は何？",
+     "en": "What's the name of this song?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 257,
+     "ja": "これ、知ってる？",
+     "en": "Are you familiar with this?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 258,
+     "ja": "昨日はよく寝れた？",
+     "en": "Did you sleep well last night?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 259,
+     "ja": "ここにはよく来るの？",
+     "en": "Do you come here often?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 260,
+     "ja": "今何時？",
+     "en": "What time is it?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 261,
+     "ja": "今、時間ある？",
+     "en": "Do you have time?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 262,
+     "ja": "今日は何日？",
+     "en": "What's the date today?",
+     "scene": "質問・お願い"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 23,
+   "scenes": [
+    "質問・お願い",
+    "誘う・約束・待ち合わせ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 263,
+     "ja": "今日は何曜日？",
+     "en": "What's the day today?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 264,
+     "ja": "お願いを聞いてもらえる？",
+     "en": "Would you do me a favor?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 265,
+     "ja": "手伝ってもらえる？",
+     "en": "Could you give me a hand?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 267,
+     "ja": "塩を取ってもらえますか？",
+     "en": "Could you pass me the salt?",
+     "scene": "質問・お願い"
+    },
+    {
+     "src": "S256",
+     "ref": 269,
+     "ja": "行こう！",
+     "en": "Let's go!",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 270,
+     "ja": "パーティーをしよう！",
+     "en": "Let's have a party!",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 271,
+     "ja": "パーティーだ！",
+     "en": "Let's party!",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 272,
+     "ja": "お茶でもどう？",
+     "en": "Let's have tea or something?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 273,
+     "ja": "今夜、空いてる？",
+     "en": "Are you free tonight?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 274,
+     "ja": "今日、仕事のあと空いてる？",
+     "en": "Are you free after work today?",
+     "scene": "誘う・約束・待ち合わせ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 24,
+   "scenes": [
+    "誘う・約束・待ち合わせ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 275,
+     "ja": "飲みに行かない？",
+     "en": "Why don't we go for a drink?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 276,
+     "ja": "今夜、海岸沿いをドライブしない？",
+     "en": "Why don't we go for a drive along the coast tonight?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 277,
+     "ja": "彼女とレイトショーでも見に行ったら？",
+     "en": "Why don't you go watch the late show with your girlfriend?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 281,
+     "ja": "一杯飲みたい気分？",
+     "en": "Are you in the mood for a drink?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 282,
+     "ja": "今日はこのくらいにしよう。",
+     "en": "Let's call it a day.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 283,
+     "ja": "そんなこと言わないで。",
+     "en": "Don't say that.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 284,
+     "ja": "行きましょうか？",
+     "en": "Shall we go?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 285,
+     "ja": "明日は何したい？",
+     "en": "What do you wanna do tomorrow?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 286,
+     "ja": "彼氏はいるの？",
+     "en": "Do you have a boyfriend?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 287,
+     "ja": "はい、ぜひ。",
+     "en": "Yes, I'd love to.",
+     "scene": "誘う・約束・待ち合わせ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 25,
+   "scenes": [
+    "誘う・約束・待ち合わせ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 288,
+     "ja": "もちろん。",
+     "en": "Of course.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 291,
+     "ja": "残念ながらだめです。",
+     "en": "I'm afraid not.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 292,
+     "ja": "手が離せないんだ。",
+     "en": "I'm tied up.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 293,
+     "ja": "ほかの予定があるんだ。",
+     "en": "I have other plans.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 294,
+     "ja": "ごめん。別の約束があるんだ。",
+     "en": "I'm sorry. I have another appointment.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 295,
+     "ja": "そんな気分じゃないな。",
+     "en": "I'm not in the mood.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 296,
+     "ja": "気が向いたらね。",
+     "en": "If I feel like it.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 297,
+     "ja": "また今度ね。",
+     "en": "Maybe next time.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 298,
+     "ja": "ちょっと考えさせて。",
+     "en": "Let me think about it.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 299,
+     "ja": "行けるよう頑張るよ。",
+     "en": "I'll do my best to be there.",
+     "scene": "誘う・約束・待ち合わせ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 26,
+   "scenes": [
+    "誘う・約束・待ち合わせ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 300,
+     "ja": "ほかにだれが来るの？",
+     "en": "Who else is coming?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 301,
+     "ja": "別の日はどう？",
+     "en": "How about another day?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 304,
+     "ja": "何時が都合いい？",
+     "en": "What time is good for you?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 307,
+     "ja": "何時に会おうか？",
+     "en": "What time should we meet?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 308,
+     "ja": "何時に来られる？",
+     "en": "What time can you come?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 309,
+     "ja": "いつ来られる？",
+     "en": "When can you come over?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 310,
+     "ja": "7時はどう？",
+     "en": "How about seven?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 311,
+     "ja": "7時にしよう。",
+     "en": "Let's make it seven o'clock.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 312,
+     "ja": "8時に渋谷で会おう。",
+     "en": "Let's meet up in Shibuya at eight.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 313,
+     "ja": "急用ができた。",
+     "en": "Something has come up.",
+     "scene": "誘う・約束・待ち合わせ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 27,
+   "scenes": [
+    "誘う・約束・待ち合わせ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 314,
+     "ja": "来月でもいい？",
+     "en": "Can we do next month?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 315,
+     "ja": "どこで会おうか？",
+     "en": "Where should we meet?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 316,
+     "ja": "どこで会いたい？",
+     "en": "Where do you wanna meet?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 317,
+     "ja": "渋谷でどう？",
+     "en": "How about at Shibuya?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 318,
+     "ja": "ハチ公前でどう？",
+     "en": "How about in front of Hachiko?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 319,
+     "ja": "どこに行きたい？",
+     "en": "Where do you wanna go?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 320,
+     "ja": "買い物に行くのはどう？",
+     "en": "How about going shopping?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 322,
+     "ja": "どこでもいいよ。",
+     "en": "Anywhere you want.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 323,
+     "ja": "あなたの好きなところで。",
+     "en": "Wherever you want.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 324,
+     "ja": "どちらでもいいよ。",
+     "en": "I don't care.",
+     "scene": "誘う・約束・待ち合わせ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 28,
+   "scenes": [
+    "誘う・約束・待ち合わせ"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 325,
+     "ja": "任せるよ。",
+     "en": "It's up to you.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 326,
+     "ja": "どちらでもいいよ。",
+     "en": "Either will do.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 327,
+     "ja": "新しいレストランを見つけたよ。",
+     "en": "I found a new restaurant.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 328,
+     "ja": "会ってから決めようよ。",
+     "en": "Why don't we decide on it when we meet?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 329,
+     "ja": "出かける気分じゃないな。",
+     "en": "I don't feel like going out.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 330,
+     "ja": "もうすぐ着くよ。",
+     "en": "I'm almost there.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 331,
+     "ja": "遅れそうです。",
+     "en": "I'm running late.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 332,
+     "ja": "渋滞にはまっています。",
+     "en": "I'm stuck in a traffic jam.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 333,
+     "ja": "どこにいるの？",
+     "en": "Where are you?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 334,
+     "ja": "道に迷ったみたい。",
+     "en": "I think I'm lost.",
+     "scene": "誘う・約束・待ち合わせ"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 29,
+   "scenes": [
+    "誘う・約束・待ち合わせ",
+    "レストラン・食事"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 335,
+     "ja": "ここがどこかわからない。",
+     "en": "I don't know where we are.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 336,
+     "ja": "ごめん、どのくらい待ってた？",
+     "en": "Sorry, how long have you been waiting?",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 337,
+     "ja": "遅れてごめんなさい。",
+     "en": "I'm sorry, I'm late.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 338,
+     "ja": "埋め合わせはするよ。",
+     "en": "I'll make it up to you.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 339,
+     "ja": "待っていますよ。",
+     "en": "We are waiting for you.",
+     "scene": "誘う・約束・待ち合わせ"
+    },
+    {
+     "src": "S256",
+     "ref": 340,
+     "ja": "これをください。",
+     "en": "Can I have this one, please?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 341,
+     "ja": "ハンバーガーとポテトをください。",
+     "en": "Can I have a burger with fries?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 342,
+     "ja": "コーラのLをください。",
+     "en": "I'll have a large coke, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 344,
+     "ja": "紅茶を1杯いただけますか。",
+     "en": "I'd like to have a cup of tea, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 345,
+     "ja": "セットはありますか？",
+     "en": "Any combos?",
+     "scene": "レストラン・食事"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 30,
+   "scenes": [
+    "レストラン・食事"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 346,
+     "ja": "砂糖なしでお願いします。",
+     "en": "Without sugar, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 347,
+     "ja": "ケチャップ多めでお願いします。",
+     "en": "Extra ketchup, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 348,
+     "ja": "マスタードは少なめでお願いします。",
+     "en": "Easy on the mustard.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 349,
+     "ja": "ピクルスなしにできますか？",
+     "en": "Is it possible to get it without pickles?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 350,
+     "ja": "注文をお願いします。",
+     "en": "Order, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 351,
+     "ja": "メニューをいただけますか？",
+     "en": "Can I have the menu, please?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 352,
+     "ja": "おすすめは何ですか？",
+     "en": "What do you recommend?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 353,
+     "ja": "今日のおすすめは何ですか？",
+     "en": "What is today's special?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 354,
+     "ja": "これはどんな料理ですか？",
+     "en": "What kind of dish is this?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 355,
+     "ja": "どんな味ですか？",
+     "en": "What does it taste like?",
+     "scene": "レストラン・食事"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 31,
+   "scenes": [
+    "レストラン・食事"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 356,
+     "ja": "本日のスープは何ですか？",
+     "en": "May I ask what the soup of the day is?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 357,
+     "ja": "シンプルな食事はありますか？",
+     "en": "Do you have a plain meal?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 358,
+     "ja": "あれと同じものを。",
+     "en": "The same as that.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 359,
+     "ja": "私も同じものを。",
+     "en": "Same here.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 361,
+     "ja": "パンをもう少しいただけますか？",
+     "en": "Can I have some more bread, please?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 362,
+     "ja": "店内ですか、お持ち帰りですか？",
+     "en": "Is that for here or to go?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 363,
+     "ja": "店内で。",
+     "en": "For here.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 364,
+     "ja": "持ち帰りでお願いします。",
+     "en": "To go, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 365,
+     "ja": "けっこうです。大丈夫です。",
+     "en": "No thanks. I'm fine.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 366,
+     "ja": "2名で予約をお願いします。",
+     "en": "I'd like to make a reservation for two.",
+     "scene": "レストラン・食事"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 32,
+   "scenes": [
+    "レストラン・食事"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 368,
+     "ja": "申し訳ないのですが、予約をキャンセルしたいです。",
+     "en": "I'm sorry, but I have to cancel my reservation.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 369,
+     "ja": "4名の席はありますか？",
+     "en": "Do you have a table for four?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 370,
+     "ja": "禁煙席でお願いします。",
+     "en": "Non-smoking, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 372,
+     "ja": "今日は混んでいますね。",
+     "en": "It's crowded today.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 373,
+     "ja": "今日は空いていますね。",
+     "en": "It's empty today.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 374,
+     "ja": "ここに座ってもいいですか？",
+     "en": "Would you mind if I sit here?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 375,
+     "ja": "席を替えてもらいたいのですが。",
+     "en": "I'd like to change our tables.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 376,
+     "ja": "注文したものがまだ来ません。",
+     "en": "My order hasn't come yet.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 377,
+     "ja": "お手洗いはどこですか？",
+     "en": "Where is the restroom?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 378,
+     "ja": "トイレはどこ？",
+     "en": "Where's the John?",
+     "scene": "レストラン・食事"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 33,
+   "scenes": [
+    "レストラン・食事"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 379,
+     "ja": "たばこを吸ってもいいですか？",
+     "en": "Do you mind if I smoke?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 380,
+     "ja": "ここで吸えますか？",
+     "en": "Can I smoke here?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 381,
+     "ja": "食べよう。",
+     "en": "Let's eat.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 382,
+     "ja": "お腹ぺこぺこ。",
+     "en": "I'm starving.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 383,
+     "ja": "おいしそう。",
+     "en": "Looks delicious.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 384,
+     "ja": "おいしい！",
+     "en": "It's delicious!",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 385,
+     "ja": "おいしい！",
+     "en": "Yummy!",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 386,
+     "ja": "最高でした。",
+     "en": "It was great.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 387,
+     "ja": "いかがでしたか？",
+     "en": "How did you like it?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 388,
+     "ja": "ごちそうさま。",
+     "en": "I'm finished.",
+     "scene": "レストラン・食事"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 34,
+   "scenes": [
+    "レストラン・食事",
+    "ホテル"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 389,
+     "ja": "私には少ししょっぱいです。",
+     "en": "It's a bit too salty for me.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 390,
+     "ja": "お会計をお願いします。",
+     "en": "Check, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 391,
+     "ja": "いくらですか？",
+     "en": "How much is it?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 393,
+     "ja": "カードでお願いします。",
+     "en": "Credit, please.",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 394,
+     "ja": "お釣りは25セント硬貨でください。",
+     "en": "Can I have the change in quarters, please?",
+     "scene": "レストラン・食事"
+    },
+    {
+     "src": "S256",
+     "ref": 395,
+     "ja": "何時にチェックインできますか？",
+     "en": "What time can I check in?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 396,
+     "ja": "チェックインをお願いします。",
+     "en": "I'd like to check in.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 397,
+     "ja": "禁煙の部屋をお願いします。",
+     "en": "I'd like a non-smoking room.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 398,
+     "ja": "決める前に部屋を見られますか？",
+     "en": "Can I see the room before I decide?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 399,
+     "ja": "日本語を話せる人はいますか？",
+     "en": "Does anyone speak Japanese?",
+     "scene": "ホテル"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 35,
+   "scenes": [
+    "ホテル"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 400,
+     "ja": "荷物を運んでもらえますか？",
+     "en": "Could you carry my baggage, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 401,
+     "ja": "もう部屋に入れますか？",
+     "en": "Can I enter the room now?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 403,
+     "ja": "この料金は何ですか？",
+     "en": "What is this charge for?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 404,
+     "ja": "宿泊料金には何が含まれますか？",
+     "en": "What's included in the room rate?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 406,
+     "ja": "部屋に入れません（締め出されました）。",
+     "en": "I'm locked out.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 407,
+     "ja": "この部屋は騒がしいです。",
+     "en": "This room is noisy.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 408,
+     "ja": "部屋を替えてもらいたいです。",
+     "en": "I'd like to change my room.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 409,
+     "ja": "トイレの水が流れません。",
+     "en": "The toilet won't flush.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 410,
+     "ja": "お湯が出ません。",
+     "en": "There's no hot water.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 411,
+     "ja": "テレビがつきません。",
+     "en": "The TV doesn't work.",
+     "scene": "ホテル"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 36,
+   "scenes": [
+    "ホテル"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 412,
+     "ja": "エアコンの調子が悪いです。",
+     "en": "Something is wrong with the air conditioner.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 413,
+     "ja": "金庫の使い方がわかりません。",
+     "en": "I don't know how to use the safe.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 414,
+     "ja": "だれか来てもらえますか？",
+     "en": "Could you send someone up here, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 415,
+     "ja": "今すぐ直しに来てもらえますか？",
+     "en": "Could you come fix it now, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 416,
+     "ja": "市内の地図をいただけますか？",
+     "en": "Could I have a city map, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 418,
+     "ja": "観光におすすめの場所はどこですか？",
+     "en": "Where is a good spot for sightseeing?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 419,
+     "ja": "両替所はどこですか？",
+     "en": "Where is the money exchange?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 420,
+     "ja": "日本円を米ドルに替えてもらえますか？",
+     "en": "Could you change Japanese yen to US dollars, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 421,
+     "ja": "為替レートはいくらですか？",
+     "en": "What's the exchange rate?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 423,
+     "ja": "20ドル札でお願いします。",
+     "en": "All in twenties, please.",
+     "scene": "ホテル"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 37,
+   "scenes": [
+    "ホテル",
+    "買い物・写真"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 424,
+     "ja": "ここで写真を撮ってもいいですか？",
+     "en": "Can I take pictures here?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 425,
+     "ja": "写真を撮ってもらえますか？",
+     "en": "Can you take our picture, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 426,
+     "ja": "私たちの写真を撮ってもらえますか？",
+     "en": "Can you take a picture of us?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 427,
+     "ja": "ここから写真を撮ってもらえますか？",
+     "en": "Can you take our picture from here, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 428,
+     "ja": "一緒にポーズをとってください。",
+     "en": "Please pose with us.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 429,
+     "ja": "一緒に写真を撮ってもらえますか？",
+     "en": "Would you take a picture with us?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 430,
+     "ja": "写真を撮らせてもらってもいいですか？",
+     "en": "May I take your picture?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 431,
+     "ja": "あの建物を後ろにお願いします。",
+     "en": "With that building behind me, please?",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 432,
+     "ja": "このボタンを押すだけです。",
+     "en": "Just press this button.",
+     "scene": "ホテル"
+    },
+    {
+     "src": "S256",
+     "ref": 434,
+     "ja": "これを見てもいいですか？",
+     "en": "Can I see this?",
+     "scene": "買い物・写真"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 38,
+   "scenes": [
+    "買い物・写真"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 435,
+     "ja": "赤いTシャツを探しています。",
+     "en": "I'm looking for a red T-shirt.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 436,
+     "ja": "パーカーはありますか？",
+     "en": "Do you have hooded sweatshirts?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 437,
+     "ja": "これの青はありますか？",
+     "en": "Do you have this in blue?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 438,
+     "ja": "この中でいちばん売れているのはどれですか？",
+     "en": "Which one of these sells the best?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 439,
+     "ja": "見ているだけです。ありがとう。",
+     "en": "Just looking. Thank you.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 440,
+     "ja": "いえ、やっぱりこれにします。",
+     "en": "No. Actually, I'll go with this one.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 441,
+     "ja": "試着室はどこですか？",
+     "en": "Where is the fitting room?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 442,
+     "ja": "試着してもいいですか？",
+     "en": "May I try this on?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 443,
+     "ja": "これを試着してもいいですか？",
+     "en": "Can I try them on?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 444,
+     "ja": "きつすぎます。",
+     "en": "It's too tight.",
+     "scene": "買い物・写真"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 39,
+   "scenes": [
+    "買い物・写真"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 445,
+     "ja": "大きすぎます。",
+     "en": "It's too big.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 447,
+     "ja": "色が派手すぎます。",
+     "en": "The color is too loud.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 448,
+     "ja": "ひとつ小さいサイズを試せますか？",
+     "en": "Can I try a size smaller?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 449,
+     "ja": "これはいくらですか？",
+     "en": "How much is this?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 450,
+     "ja": "私には高すぎます。",
+     "en": "Too expensive for me.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 451,
+     "ja": "高い！",
+     "en": "Expensive!",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 452,
+     "ja": "まけてもらえますか？",
+     "en": "Can you give me a discount?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 454,
+     "ja": "これにします。",
+     "en": "I'll take it.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 455,
+     "ja": "また来ます。",
+     "en": "I'll come back later.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 457,
+     "ja": "レジはどこですか？",
+     "en": "Where is the cashier?",
+     "scene": "買い物・写真"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 40,
+   "scenes": [
+    "買い物・写真"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 459,
+     "ja": "このカードは使えますか？",
+     "en": "Do you accept this card?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 460,
+     "ja": "トラベラーズチェックは使えますか？",
+     "en": "Do you accept traveler's checks?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 461,
+     "ja": "どんなカードが使えますか？",
+     "en": "What kind of cards do you accept?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 462,
+     "ja": "日本円で払えますか？",
+     "en": "Can I pay in Japanese yen?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 463,
+     "ja": "日本円と米ドルで払えますか？",
+     "en": "Can I pay in Japanese yen and US dollars?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 464,
+     "ja": "お釣りは米ドルでもらえますか？",
+     "en": "Can I have the change in US dollars?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 465,
+     "ja": "間違いではないですか？",
+     "en": "Isn't there a mistake?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 466,
+     "ja": "もう一度確認してもらえますか？",
+     "en": "Will you check it again?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 467,
+     "ja": "私の席はどこですか？",
+     "en": "Where is my seat?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 468,
+     "ja": "ここは私の席だと思います。",
+     "en": "I think this is my seat.",
+     "scene": "買い物・写真"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 41,
+   "scenes": [
+    "買い物・写真",
+    "飛行機・タクシー・電車"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 469,
+     "ja": "通路側の席をお願いします。",
+     "en": "Aisle seat, please.",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 470,
+     "ja": "これを棚に入れてもらえますか？",
+     "en": "Can you put this in the cabinet, please?",
+     "scene": "買い物・写真"
+    },
+    {
+     "src": "S256",
+     "ref": 471,
+     "ja": "ビールをお願いします。",
+     "en": "Beer, please.",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 472,
+     "ja": "どんな飲み物がありますか？",
+     "en": "What kind of drinks do you have?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 473,
+     "ja": "アルコールは無料ですか？",
+     "en": "Is alcohol free?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 474,
+     "ja": "食事は何時に出ますか？",
+     "en": "What time do you serve meals?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 475,
+     "ja": "食事が来ていません。",
+     "en": "I didn't get my meal.",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 476,
+     "ja": "寒いです。",
+     "en": "I feel cold.",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 477,
+     "ja": "毛布をもう1枚もらえますか？",
+     "en": "Can I have another blanket?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 478,
+     "ja": "座席を倒してもいいですか？",
+     "en": "May I recline my seat?",
+     "scene": "飛行機・タクシー・電車"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 42,
+   "scenes": [
+    "飛行機・タクシー・電車"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 479,
+     "ja": "トレイを下げてもらえますか？",
+     "en": "Could you take my tray, please?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 480,
+     "ja": "食事はあとでもらえますか？",
+     "en": "Can I have my meal later?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 482,
+     "ja": "日本語を話せる人はいますか？",
+     "en": "Is there anyone who speaks Japanese?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 483,
+     "ja": "空港までお願いします。",
+     "en": "To the airport, please.",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 484,
+     "ja": "ヒルトンホテルまでいくらですか？",
+     "en": "How much to the Hilton hotel?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 485,
+     "ja": "20ドルです。お釣りはいりません。",
+     "en": "Here's a twenty. Keep the change.",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 486,
+     "ja": "急いでいます。",
+     "en": "I'm in a hurry.",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 487,
+     "ja": "このバスはどこへ行きますか？",
+     "en": "Where does this bus go?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 488,
+     "ja": "ビーチへ行くバスはどれですか？",
+     "en": "Which bus goes to the beach?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 489,
+     "ja": "5番のバスはどこで乗れますか？",
+     "en": "Where can I catch the No. 5 bus?",
+     "scene": "飛行機・タクシー・電車"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 43,
+   "scenes": [
+    "飛行機・タクシー・電車"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 490,
+     "ja": "切符はどこで買えますか？",
+     "en": "Where can I get a ticket?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 491,
+     "ja": "バスの中で切符は買えますか？",
+     "en": "Can I get a ticket on the bus?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 492,
+     "ja": "メルボルンへ行きたいです。",
+     "en": "I'd like to go to Melbourne.",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 493,
+     "ja": "この電車はワシントン・ハイツに止まりますか？",
+     "en": "Does this train stop at Washington Heights?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 495,
+     "ja": "メルボルンへはどの電車に乗ればいいですか？",
+     "en": "Which train should I take to Melbourne?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 497,
+     "ja": "どこで乗り換えますか？",
+     "en": "Where do I transfer?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 498,
+     "ja": "ワシントンD.C.までの片道運賃はいくらですか？",
+     "en": "How much is the one-way fare to Washington D.C.?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 499,
+     "ja": "往復切符はいくらですか？",
+     "en": "How much is the round-trip ticket?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 500,
+     "ja": "終電は何時ですか？",
+     "en": "When is the last train?",
+     "scene": "飛行機・タクシー・電車"
+    },
+    {
+     "src": "S256",
+     "ref": 501,
+     "ja": "路線図はどこでもらえますか？",
+     "en": "Where can I get the route map?",
+     "scene": "飛行機・タクシー・電車"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 44,
+   "scenes": [
+    "体調・緊急"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 502,
+     "ja": "気分が悪いです。",
+     "en": "I feel sick.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 503,
+     "ja": "頭がひどく痛いです。",
+     "en": "I have a bad headache.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 504,
+     "ja": "めまいがします。",
+     "en": "I feel dizzy.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 505,
+     "ja": "熱があります。",
+     "en": "I have a fever.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 506,
+     "ja": "咳が出ます。",
+     "en": "I have a cough.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 507,
+     "ja": "二日酔いです。",
+     "en": "I'm hung over.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 508,
+     "ja": "足を骨折しました。",
+     "en": "I broke my leg.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 509,
+     "ja": "料理中に手をやけどしました。",
+     "en": "I burned my hand when I was cooking.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 510,
+     "ja": "だれか助けて！",
+     "en": "Somebody, help!",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 511,
+     "ja": "緊急事態です。",
+     "en": "It's an emergency.",
+     "scene": "体調・緊急"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 45,
+   "scenes": [
+    "体調・緊急",
+    "感情・感謝"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 512,
+     "ja": "救急車を呼んでください！",
+     "en": "Please call the ambulance!",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 514,
+     "ja": "近くに病院はありますか？",
+     "en": "Is there a hospital nearby?",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 515,
+     "ja": "子どもが迷子になりました。",
+     "en": "My child is lost.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 516,
+     "ja": "パスポートをなくしました。",
+     "en": "I've lost my passport.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 517,
+     "ja": "遺失物取扱所はどこですか？",
+     "en": "Where's the lost and found?",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 518,
+     "ja": "危ない！",
+     "en": "Watch out!",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 519,
+     "ja": "それはやめてください。",
+     "en": "Please don't do that.",
+     "scene": "体調・緊急"
+    },
+    {
+     "src": "S256",
+     "ref": 520,
+     "ja": "すごくワクワクしてる。",
+     "en": "I'm so excited.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 521,
+     "ja": "感動したよ。",
+     "en": "I was moved.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 522,
+     "ja": "大好き！",
+     "en": "I love it!",
+     "scene": "感情・感謝"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 46,
+   "scenes": [
+    "感情・感謝"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 523,
+     "ja": "とても楽しいよ。",
+     "en": "This is so much fun.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 524,
+     "ja": "やった！",
+     "en": "Made it!",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 525,
+     "ja": "いいぞ！",
+     "en": "Way to go!",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 526,
+     "ja": "いいね！",
+     "en": "Sweet!",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 527,
+     "ja": "かっこいい！",
+     "en": "Cool!",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 528,
+     "ja": "すてき！",
+     "en": "How nice!",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 529,
+     "ja": "君は最高だ！",
+     "en": "You rock!",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 530,
+     "ja": "これ以上ないくらい幸せです。",
+     "en": "I couldn't be happier.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 531,
+     "ja": "信じられない。",
+     "en": "That's unbelievable.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 532,
+     "ja": "ほっとした！",
+     "en": "What a relief!",
+     "scene": "感情・感謝"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 47,
+   "scenes": [
+    "感情・感謝"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 533,
+     "ja": "お世辞でもうれしいです。",
+     "en": "I'm flattered.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 534,
+     "ja": "ありがとう。",
+     "en": "Thanks.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 535,
+     "ja": "ありがとうございます。",
+     "en": "Thank you.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 536,
+     "ja": "いろいろとありがとうございました。",
+     "en": "Thank you for everything.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 537,
+     "ja": "ありがとう、でも大丈夫です。",
+     "en": "Thanks anyway.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 538,
+     "ja": "そう言ってもらえてうれしいです。",
+     "en": "Thanks for saying so.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 539,
+     "ja": "こちらこそありがとう。",
+     "en": "Thank YOU.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 540,
+     "ja": "ご親切に感謝します。",
+     "en": "I appreciate your kindness.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 541,
+     "ja": "感謝します。",
+     "en": "I appreciate it.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 542,
+     "ja": "どういたしまして。",
+     "en": "You are welcome.",
+     "scene": "感情・感謝"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 48,
+   "scenes": [
+    "感情・感謝",
+    "道案内"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 543,
+     "ja": "どういたしまして。",
+     "en": "My pleasure.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 544,
+     "ja": "たいしたことないですよ。",
+     "en": "It's nothing.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 545,
+     "ja": "問題ないですよ。",
+     "en": "No problem.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 546,
+     "ja": "いつでもどうぞ。",
+     "en": "Anytime.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 547,
+     "ja": "それを聞いてうれしいです。",
+     "en": "I'm glad to hear that.",
+     "scene": "感情・感謝"
+    },
+    {
+     "src": "S256",
+     "ref": 548,
+     "ja": "駅はどこですか？",
+     "en": "Where is the station?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 549,
+     "ja": "ワシントン・スクエアはどこですか？",
+     "en": "Where's Washington Square?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 550,
+     "ja": "駅までの道を教えてもらえますか？",
+     "en": "Can you tell me the way to the station?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 551,
+     "ja": "ここから遠いですか？",
+     "en": "Is it far from here?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 552,
+     "ja": "そこまでどのくらいかかりますか？",
+     "en": "How long does it take to get there?",
+     "scene": "道案内"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 49,
+   "scenes": [
+    "道案内"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 553,
+     "ja": "見つけやすいですか？",
+     "en": "Is it easy to find?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 554,
+     "ja": "近道はありますか？",
+     "en": "Is there a shortcut?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 555,
+     "ja": "この地図で教えてもらえますか？",
+     "en": "Could you show me on this map, please?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 556,
+     "ja": "近くにコンビニはありますか？",
+     "en": "Are there any convenience stores close by?",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 557,
+     "ja": "こちらです。",
+     "en": "This way.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 558,
+     "ja": "図書館はあそこです。",
+     "en": "The library is over there.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 559,
+     "ja": "すぐそこです。",
+     "en": "It's right there.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 560,
+     "ja": "銀行の隣です。",
+     "en": "It's next to the bank.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 561,
+     "ja": "銀行の裏です。",
+     "en": "It's behind the bank.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 562,
+     "ja": "銀行の向かいです。",
+     "en": "It's across from the bank.",
+     "scene": "道案内"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 50,
+   "scenes": [
+    "道案内"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 563,
+     "ja": "銀行の前です。",
+     "en": "It's in front of the bank.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 564,
+     "ja": "学校と銀行の間です。",
+     "en": "It's between the school and the bank.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 565,
+     "ja": "この通りの突き当たりです。",
+     "en": "It's at the end of this street.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 566,
+     "ja": "まっすぐ行ってください。",
+     "en": "Go straight.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 567,
+     "ja": "左に曲がってください。",
+     "en": "Turn left.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 568,
+     "ja": "ずっと右です。",
+     "en": "All the way to the right.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 570,
+     "ja": "この道をずっと行って、右に曲がってください。",
+     "en": "Go all the way down this street, and take a right.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 571,
+     "ja": "左手にありますよ。",
+     "en": "You'll find it on your left.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 572,
+     "ja": "ご案内します。",
+     "en": "I'll show you the way.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 573,
+     "ja": "だれかに聞いてあげますね。",
+     "en": "Let me ask someone for you.",
+     "scene": "道案内"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 51,
+   "scenes": [
+    "道案内",
+    "日本の紹介"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 574,
+     "ja": "私もこのあたりは不案内なんです。",
+     "en": "I'm a stranger here, too.",
+     "scene": "道案内"
+    },
+    {
+     "src": "S256",
+     "ref": 575,
+     "ja": "日本での暮らしはどうですか？",
+     "en": "How do you like living in Japan?",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 576,
+     "ja": "日本の文化をどう思いますか？",
+     "en": "What do you think of Japanese culture?",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 577,
+     "ja": "カラオケに行ったことはありますか？",
+     "en": "Have you ever been to karaoke?",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 579,
+     "ja": "東京は日本の首都です。",
+     "en": "Tokyo is the capital of Japan.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 580,
+     "ja": "日本の人口は1億2800万人です。",
+     "en": "The Japanese population is 128 million.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 582,
+     "ja": "東京の朝のラッシュは本当にひどいです。",
+     "en": "The morning rush hour in Tokyo is a real nightmare.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 584,
+     "ja": "納豆を食べたことはありますか？",
+     "en": "Have you ever tried natto?",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 585,
+     "ja": "においはあるけど、おいしいですよ。",
+     "en": "It smells, but tastes good.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 587,
+     "ja": "どこか行ってみたいところはありますか？",
+     "en": "Is there anywhere you want to visit?",
+     "scene": "日本の紹介"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 52,
+   "scenes": [
+    "日本の紹介"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 588,
+     "ja": "温泉に行ったことはありますか？",
+     "en": "Have you ever been to an onsen?",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 589,
+     "ja": "日本には3000以上の温泉があります。",
+     "en": "There are over 3000 hot springs in Japan.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 590,
+     "ja": "箱根をおすすめします。",
+     "en": "I recommend Hakone.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 591,
+     "ja": "東京なら築地をおすすめします。",
+     "en": "In Tokyo, I recommend Tsukiji.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 592,
+     "ja": "夜遊びなら六本木をおすすめします。",
+     "en": "For night spots, I recommend Roppongi.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 593,
+     "ja": "観光なら京都をおすすめします。",
+     "en": "For sightseeing, I recommend Kyoto.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 594,
+     "ja": "街並みが美しいです。",
+     "en": "The townscape is beautiful.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 595,
+     "ja": "食べ物がおいしいです。",
+     "en": "The food is good.",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 596,
+     "ja": "お土産には何がほしいですか？",
+     "en": "What kind of souvenir do you want to get?",
+     "scene": "日本の紹介"
+    },
+    {
+     "src": "S256",
+     "ref": 597,
+     "ja": "外国人に人気があるんだ。",
+     "en": "It's very popular among foreigners.",
+     "scene": "日本の紹介"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 53,
+   "scenes": [
+    "電話"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 598,
+     "ja": "もしもし。",
+     "en": "Hello.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 599,
+     "ja": "太郎です。",
+     "en": "This is Taro.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 601,
+     "ja": "今、話せる？",
+     "en": "Can you talk now?",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 602,
+     "ja": "楽しそうだね。",
+     "en": "Sounds fun.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 603,
+     "ja": "スミスさんですか？",
+     "en": "Is this Mr. Smith?",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 604,
+     "ja": "あとでかけ直すね。",
+     "en": "I'll call you back later.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 605,
+     "ja": "あとでかけ直せる？",
+     "en": "Can you call me back later?",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 606,
+     "ja": "折り返し彼女に電話してくれるよう伝えてもらえますか？",
+     "en": "Could you tell her to call me back?",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 607,
+     "ja": "電話、つながらなかったよ。",
+     "en": "I couldn't reach you.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 609,
+     "ja": "番号を間違えたようです。",
+     "en": "I'm afraid I have the wrong number.",
+     "scene": "電話"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 54,
+   "scenes": [
+    "電話"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 610,
+     "ja": "私です。",
+     "en": "It's me.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 611,
+     "ja": "ケンです。",
+     "en": "This is Ken.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 612,
+     "ja": "どちらさまですか？",
+     "en": "Who's calling, please?",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 613,
+     "ja": "少々お待ちください。",
+     "en": "Just a moment, please.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 614,
+     "ja": "発信音のあとにメッセージを残してください。",
+     "en": "Please leave a message after the tone.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 615,
+     "ja": "聞こえる？",
+     "en": "Are you there?",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 616,
+     "ja": "聞こえないんだけど。",
+     "en": "I can't hear you.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 617,
+     "ja": "電波が悪いようです。",
+     "en": "I think we have bad reception.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 618,
+     "ja": "電波のいいところでかけ直すよ。",
+     "en": "I'll call again where the reception is better.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 619,
+     "ja": "もう少し大きな声で話せますか？",
+     "en": "Could you speak a little louder, please?",
+     "scene": "電話"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 55,
+   "scenes": [
+    "電話",
+    "日常の口語表現"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 620,
+     "ja": "文字化けしてる。",
+     "en": "The text is garbled.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 621,
+     "ja": "充電が切れた。",
+     "en": "The battery is dead.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 622,
+     "ja": "ここでWi-Fiは使えますか？",
+     "en": "Can I catch Wi-Fi here?",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 623,
+     "ja": "今、電車の中なんだ。",
+     "en": "I'm on the train right now.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 624,
+     "ja": "ケータイなくしちゃった。",
+     "en": "I lost my cell phone.",
+     "scene": "電話"
+    },
+    {
+     "src": "S256",
+     "ref": 625,
+     "ja": "家に帰るよ。",
+     "en": "I'm gonna go home.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 626,
+     "ja": "行かないよ。",
+     "en": "I'm not gonna go.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 628,
+     "ja": "あんなこと言うんじゃなかった。",
+     "en": "I shouldn't have said that.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 629,
+     "ja": "料理するつもりだったんだ。",
+     "en": "I was gonna cook.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 630,
+     "ja": "何も買うつもりはなかった。",
+     "en": "I wasn't gonna buy anything.",
+     "scene": "日常の口語表現"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 56,
+   "scenes": [
+    "日常の口語表現"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 631,
+     "ja": "どこか行きたいな。",
+     "en": "I wanna go somewhere.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 632,
+     "ja": "その話はしたくない。",
+     "en": "I don't wanna talk about it.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 633,
+     "ja": "今夜、飲みに行きたい？",
+     "en": "Do you wanna go drinking tonight?",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 634,
+     "ja": "手伝おうか？",
+     "en": "Do you want me to help you?",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 635,
+     "ja": "1日休んだほうがいいよ。",
+     "en": "You should take a day off.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 636,
+     "ja": "そんなに遅く出歩かないほうがいいよ。",
+     "en": "You shouldn't go out so late.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 637,
+     "ja": "これ、食べていい？",
+     "en": "Can I eat this?",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 638,
+     "ja": "あとで電話してくれる？",
+     "en": "Can you call me later?",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 639,
+     "ja": "痩せなきゃ。",
+     "en": "I have to lose weight.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 640,
+     "ja": "失礼なつもりはなかったんだ。",
+     "en": "I didn't mean to be rude.",
+     "scene": "日常の口語表現"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 57,
+   "scenes": [
+    "日常の口語表現"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 641,
+     "ja": "失礼だったかもしれない。",
+     "en": "I might've been rude.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 642,
+     "ja": "毎日料理しなくていいんだよ。",
+     "en": "You don't have to cook every day.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 643,
+     "ja": "そこに行く必要はないよ。",
+     "en": "You don't need to go there.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 644,
+     "ja": "彼女が明日来るといいな。",
+     "en": "I hope she comes tomorrow.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 645,
+     "ja": "あのときそこにいたらよかったのに。",
+     "en": "I wish I was there at the time.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 646,
+     "ja": "昔が懐かしいな。",
+     "en": "I miss the old days.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 647,
+     "ja": "すみません。",
+     "en": "Excuse me.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 648,
+     "ja": "ちょっと待って。",
+     "en": "Just a minute.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 649,
+     "ja": "待って。",
+     "en": "Wait a minute.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 650,
+     "ja": "どうぞ。",
+     "en": "Go ahead.",
+     "scene": "日常の口語表現"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 58,
+   "scenes": [
+    "日常の口語表現"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 651,
+     "ja": "はい、どうぞ。",
+     "en": "Here you are.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 652,
+     "ja": "さあ、行くよ。",
+     "en": "Here we go.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 653,
+     "ja": "はい、どうぞ。",
+     "en": "Here you go.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 654,
+     "ja": "だからなんだよ。",
+     "en": "That's why.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 655,
+     "ja": "ほんの少しだけ。",
+     "en": "Just a little bit.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 656,
+     "ja": "知らせてね。",
+     "en": "Let me know.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 657,
+     "ja": "すぐ戻るよ。",
+     "en": "I'll be back soon.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 658,
+     "ja": "すぐ戻ります。",
+     "en": "I'll be right back.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 659,
+     "ja": "本当にごめんなさい。",
+     "en": "I'm so sorry.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 661,
+     "ja": "やり方がわからない。",
+     "en": "I don't know how to do it.",
+     "scene": "日常の口語表現"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 59,
+   "scenes": [
+    "日常の口語表現"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 662,
+     "ja": "まだ決めていないんだ。",
+     "en": "I haven't decided yet.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 663,
+     "ja": "かまわないよ。",
+     "en": "I don't mind.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 670,
+     "ja": "東京ってどんなところ？",
+     "en": "What is Tokyo like?",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 671,
+     "ja": "なんてこった！",
+     "en": "Oh my God!",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 672,
+     "ja": "わあ、びっくり！",
+     "en": "Oh my gosh!",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 673,
+     "ja": "あらまあ！",
+     "en": "Oh my goodness!",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 674,
+     "ja": "ありがたい。",
+     "en": "Thank God.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 676,
+     "ja": "行かなきゃ。",
+     "en": "I gotta go.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 677,
+     "ja": "わかった。",
+     "en": "Gotcha.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 678,
+     "ja": "そこに行きたいな。",
+     "en": "I wanna go there.",
+     "scene": "日常の口語表現"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 60,
+   "scenes": [
+    "日常の口語表現",
+    "スポーツ・会話"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 679,
+     "ja": "そこに行くつもりだよ。",
+     "en": "I'm gonna go there.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 681,
+     "ja": "やった、金曜日だ！",
+     "en": "Thank God it's Friday!",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 682,
+     "ja": "いいよ、もちろん。",
+     "en": "Why not?",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 683,
+     "ja": "冗談でしょ（やめてよ）。",
+     "en": "Get out of here.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 684,
+     "ja": "最悪だ。",
+     "en": "That sucks.",
+     "scene": "日常の口語表現"
+    },
+    {
+     "src": "S256",
+     "ref": 697,
+     "ja": "それは私のスタイルじゃない。",
+     "en": "That's not my style.",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 699,
+     "ja": "そんな感じだよ。",
+     "en": "Something like that.",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 700,
+     "ja": "日本についてどう思いますか？",
+     "en": "What do you think about Japan?",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 701,
+     "ja": "観光はしましたか？",
+     "en": "Have you gone sightseeing?",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 702,
+     "ja": "アメリカの国技は何ですか？",
+     "en": "What are the national sports in America?",
+     "scene": "スポーツ・会話"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 61,
+   "scenes": [
+    "スポーツ・会話"
+   ],
+   "items": [
+    {
+     "src": "S256",
+     "ref": 703,
+     "ja": "好きな選手はだれですか？",
+     "en": "Who's your favorite player?",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 704,
+     "ja": "イチローの大ファンです。",
+     "en": "I'm a big fan of Ichiro.",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 705,
+     "ja": "昨日の試合はどうだった？",
+     "en": "How was the game yesterday?",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 706,
+     "ja": "いいシュートだった！",
+     "en": "That was a great shot!",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 707,
+     "ja": "惜しかった！",
+     "en": "That was so close!",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 708,
+     "ja": "いい試合だった。",
+     "en": "It was a good game.",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 709,
+     "ja": "バスケの試合で、みんなすごく盛り上がっていた。",
+     "en": "Everybody was really hyped at the basketball game.",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 710,
+     "ja": "写真を撮りましょうか？",
+     "en": "Shall I take a picture for you?",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 711,
+     "ja": "まずはビールから始めます。",
+     "en": "I'm going to start with a beer.",
+     "scene": "スポーツ・会話"
+    },
+    {
+     "src": "S256",
+     "ref": 712,
+     "ja": "何かつまむものでも頼みませんか？",
+     "en": "Do you want to get something to snack on?",
+     "scene": "スポーツ・会話"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 62,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-1",
+     "ja": "おはよう!",
+     "en": "Good morning",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-2",
+     "ja": "遅刻するよ!",
+     "en": "You'll be late!",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-3",
+     "ja": "もうちょい〜(もう少し寝かせて)",
+     "en": "Just a few more minutes",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-4",
+     "ja": "まだ眠いよ〜",
+     "en": "I'm still sleepy",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-5",
+     "ja": "昨日はよく寝れた?",
+     "en": "Did you sleep well last night?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-6",
+     "ja": "今日の予定は?",
+     "en": "What's your plan for today?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-7",
+     "ja": "気をつけてね!",
+     "en": "Take care!",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-8",
+     "ja": "何時に帰ってくる?",
+     "en": "What time will you be home?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-9",
+     "ja": "7時くらいに帰るよ!",
+     "en": "I'll be home around 7",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-10",
+     "ja": "きょう元気ないね",
+     "en": "You don't look well today",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 63,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-11",
+     "ja": "そろそろ家に帰ろう",
+     "en": "I'm gonna(going to) be heading home",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-12",
+     "ja": "またあとで!",
+     "en": "See you later",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-13",
+     "ja": "先に寝るね(まだ起きてる人に向けて)",
+     "en": "I'm gonna go to bed now",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-14",
+     "ja": "最近どう?",
+     "en": "What are you up to recently",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-15",
+     "ja": "週末何してたの?",
+     "en": "What did you do last weekend?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-16",
+     "ja": "なんかあったの?",
+     "en": "What happened?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-17",
+     "ja": "いま、時間ある?",
+     "en": "Do you have time right now?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-18",
+     "ja": "何してんの?",
+     "en": "What are you doing?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-19",
+     "ja": "大丈夫?",
+     "en": "Are you Okay?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-20",
+     "ja": "ねえ、聞いてよ!",
+     "en": "Hey listen!",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 64,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-21",
+     "ja": "何かいいことあった?",
+     "en": "Did something good happen?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-22",
+     "ja": "ちょっと相談したいんだけど",
+     "en": "I want to talk about something with you",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-23",
+     "ja": "久しぶりだね",
+     "en": "It's been a while",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-24",
+     "ja": "こんなところでどうしたの?",
+     "en": "What are you doing here?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-25",
+     "ja": "怪我したって聞いたよ",
+     "en": "I heard that you got an injury",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-26",
+     "ja": "すごいニュースがあるの!",
+     "en": "I have big news!",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-27",
+     "ja": "あしたテストって知ってた?",
+     "en": "Did you know that we have a test tomorrow?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-28",
+     "ja": "なるほど。",
+     "en": "I see",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-29",
+     "ja": "信じられない!",
+     "en": "I can't believe that!",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-30",
+     "ja": "知らなかったよ",
+     "en": "I didn't know that",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 65,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-31",
+     "ja": "それ、すっごくいいね",
+     "en": "That's amazing",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-32",
+     "ja": "良かったね!",
+     "en": "That's great",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-33",
+     "ja": "初めて聞いた",
+     "en": "It's the first time I've heard that",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-34",
+     "ja": "やめとくよ",
+     "en": "I'll pass",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-35",
+     "ja": "ちょっと考えさせて",
+     "en": "Let me think about it",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-36",
+     "ja": "お世話になりました",
+     "en": "Thanks for taking care of me",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-37",
+     "ja": "気にしないで",
+     "en": "Don't worry about it",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-38",
+     "ja": "君のせいじゃないよ",
+     "en": "It's not your fault",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-39",
+     "ja": "つぎから気をつけて",
+     "en": "Be careful from next time",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-40",
+     "ja": "どうしようもなかったんだよ",
+     "en": "It can't be helped",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 66,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-41",
+     "ja": "ほっとした",
+     "en": "I'm relieved",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-42",
+     "ja": "感動した",
+     "en": "That was touching",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-43",
+     "ja": "今日いい天気だね",
+     "en": "It's a nice day out today",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-44",
+     "ja": "今日は晴れ時々曇りです",
+     "en": "It's partly cloudy today",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-45",
+     "ja": "天気予報では晴れだって!",
+     "en": "The weather forecast said it's going to be sunny",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-46",
+     "ja": "雲ひとつない空だね",
+     "en": "There's not a cloud in the sky",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-47",
+     "ja": "来週までずっと晴れみたいだよ",
+     "en": "It's going to be sunny until next week",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-48",
+     "ja": "今日は洗濯物がよく乾くね",
+     "en": "The laundry will dry quickly today",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-49",
+     "ja": "今日は雨降らないで欲しいな",
+     "en": "I don't want it to rain today",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-50",
+     "ja": "小雨が降ってきたね",
+     "en": "It's starting to drizzle",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 67,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-51",
+     "ja": "ジメジメするね",
+     "en": "It's humid",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-52",
+     "ja": "いま気温何度?",
+     "en": "What's the temperature?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-53",
+     "ja": "すごく汗かいた",
+     "en": "I'm really sweaty",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-54",
+     "ja": "彼、かっこいいね",
+     "en": "He is handsome",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-55",
+     "ja": "彼女、スタイル良いね",
+     "en": "She has a nice figure",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-56",
+     "ja": "今日オシャレだね",
+     "en": "You look stylish today",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-57",
+     "ja": "お父さんによく似てるね",
+     "en": "You look just like your dad",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-58",
+     "ja": "この頃ちょっと太っちゃった",
+     "en": "I've put on some weight recently",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-59",
+     "ja": "お、髪型変えた?",
+     "en": "Oh, did you change your hairstyle?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-60",
+     "ja": "今日の服似合ってるね",
+     "en": "You look good in your outfit you're wearing today",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 68,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-61",
+     "ja": "彼女、誰に対しても優しいよね",
+     "en": "She is nice to anybody",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-62",
+     "ja": "君は正直者だね",
+     "en": "You are really honest",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-63",
+     "ja": "なんて冷たい人なんだろう",
+     "en": "What a cold person",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-64",
+     "ja": "彼は負けず嫌いだね",
+     "en": "He's competitive",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-65",
+     "ja": "ひと月前に引っ越してきました",
+     "en": "I moved here a month ago",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-66",
+     "ja": "職業はなんですか?",
+     "en": "What do you do?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-67",
+     "ja": "同い年ですね",
+     "en": "We're the same age",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-68",
+     "ja": "将来は警察官になる予定です",
+     "en": "I'm going to be a police officer in the future",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-69",
+     "ja": "最後までやると決めた。",
+     "en": "I decided to work on it until the end",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-70",
+     "ja": "彼女と付き合えたら良いのに。",
+     "en": "I wish I could go out with her",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 69,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-71",
+     "ja": "頑張ります",
+     "en": "I'll do my best",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-72",
+     "ja": "何か食べたいな",
+     "en": "I want to eat something",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-73",
+     "ja": "窓を開けても良い?",
+     "en": "Can I open the windows?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-74",
+     "ja": "ちょっと待ってて、トイレに行ってくるね",
+     "en": "One minutes, I'll be right back",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-75",
+     "ja": "時間があったら手伝って!",
+     "en": "Help me if you have time",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-76",
+     "ja": "内緒にしてね",
+     "en": "This is just between you and me",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-77",
+     "ja": "頼みごとをしても良いですか?",
+     "en": "Can I ask you a favor?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-78",
+     "ja": "ペン借りても良いですか?",
+     "en": "Can I borrow your pen?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-79",
+     "ja": "今週末遊びに行かない?",
+     "en": "Do you want to hang out this weekend?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-80",
+     "ja": "半分手伝おうか?",
+     "en": "Do you want me to help you with half of the task?",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 70,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-81",
+     "ja": "一緒に勉強しようよ",
+     "en": "Let's study together",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-82",
+     "ja": "話を最後まできいて",
+     "en": "Let me finish what I want to say",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-83",
+     "ja": "部屋を片付けなさい",
+     "en": "Clean your room",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-84",
+     "ja": "5分前には集合してください",
+     "en": "Please get together 5 minutes before",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-85",
+     "ja": "起きなさい、遅刻するよ!",
+     "en": "Wake up, you're going to be late",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-86",
+     "ja": "早くして!!",
+     "en": "Hurry up!!",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-87",
+     "ja": "気をつけた方がいいよ",
+     "en": "You should be careful",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-88",
+     "ja": "先生、今日休みだって",
+     "en": "The teacher is absent today",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-89",
+     "ja": "彼から君が落ち込んでいるって聞いたよ",
+     "en": "I heard from him that you weren't doing very well",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-90",
+     "ja": "彼、怒ってたんじゃないかな",
+     "en": "He may have been angry",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 71,
+   "scenes": [
+    "瞬間英作文（Day1）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-91",
+     "ja": "彼、きっと気に入るよ!",
+     "en": "I'm sure he'll like it.",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-92",
+     "ja": "多分、それであってると思う",
+     "en": "I think it's right",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-93",
+     "ja": "ずいぶん頑張ったんだね",
+     "en": "You must have worked really hard",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-94",
+     "ja": "さすがだなあ",
+     "en": "Just as I expected",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-95",
+     "ja": "お土産屋さんはどこ?",
+     "en": "Where is the souvenir shop?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-96",
+     "ja": "一番近くのコンビニはどこですか?",
+     "en": "Where is the closest convenience store?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-97",
+     "ja": "何時まで営業していますか?",
+     "en": "What time dose it close?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-98",
+     "ja": "チョコレートが有名なお店はどこ?",
+     "en": "Where is the shop that is famous for chocolates?",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-99",
+     "ja": "日本語が通じるお店はありますか?",
+     "en": "Are there any stores that understand Japanese",
+     "scene": "瞬間英作文（Day1）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D1-100",
+     "ja": "洋服ってどこで買えますか?",
+     "en": "Where can I buy clothes?",
+     "scene": "瞬間英作文（Day1）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 72,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-1",
+     "ja": "コーヒーを一つください",
+     "en": "Can I have a cup of coffee?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-2",
+     "ja": "あなたの兄弟について教えて。",
+     "en": "Tell me about your brother",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-3",
+     "ja": "ペン取ってくれない?",
+     "en": "Can you pass me the pen?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-4",
+     "ja": "病院がどこにあるか教えていただけませんか?(丁寧な表現)",
+     "en": "Would you mind telling me where the hospital is?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-5",
+     "ja": "週末どうだった?",
+     "en": "How was your weekend?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-6",
+     "ja": "参加しないといけないよね?",
+     "en": "I have to participate, right?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-7",
+     "ja": "どれくらい勉強してる?",
+     "en": "How often do you study?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-8",
+     "ja": "何かしようよ!",
+     "en": "Let's do something!",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-9",
+     "ja": "つまり、出かけるってこと?",
+     "en": "Do you mean going out?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-10",
+     "ja": "きみに会うことが楽しみ",
+     "en": "I'm looking forward to seeing you",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 73,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-11",
+     "ja": "あなたには関係ないわ",
+     "en": "It's none of your business",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-12",
+     "ja": "クラブに行く気分じゃないよ。",
+     "en": "I'm not in the mood for clubbing",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-13",
+     "ja": "運動する気分じゃない。",
+     "en": "I don't feel like exercising",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-14",
+     "ja": "彼にまた会いたいな",
+     "en": "I would like to meet him again",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-15",
+     "ja": "高すぎる!",
+     "en": "It cost too much!",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-16",
+     "ja": "駅に向かっているよ",
+     "en": "I'm heading to the station",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-17",
+     "ja": "最近疲れてるんだよね",
+     "en": "I've been tired",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-18",
+     "ja": "あなた、緊張してるに違いないわ",
+     "en": "You should be nervous",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-19",
+     "ja": "おもしろそうだね",
+     "en": "Sounds interesting",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-20",
+     "ja": "怖そうだ。",
+     "en": "That looks scary",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 74,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-21",
+     "ja": "恐れないで。",
+     "en": "Don't be afraid",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-22",
+     "ja": "いつ出発しなくちゃいけないの?",
+     "en": "When do I have to leave?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-23",
+     "ja": "これが私の好きな曲だよ",
+     "en": "It's my favorite song",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-24",
+     "ja": "ただの風邪だよ",
+     "en": "It is just a cold",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-25",
+     "ja": "多分彼女の本かな",
+     "en": "Maybe it's her book",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-26",
+     "ja": "少しストレスが溜まってた",
+     "en": "I was a little stressed out",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-27",
+     "ja": "雪が降りそうだね",
+     "en": "It's likely to snow",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-28",
+     "ja": "私、彼のこと好きだと思う",
+     "en": "I think I like him",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-29",
+     "ja": "間違えちゃったと思う",
+     "en": "I think I made a mistake",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-30",
+     "ja": "引っ越そうと思ってる",
+     "en": "I'm thinking about moving",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 75,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-31",
+     "ja": "時間の無駄だよ",
+     "en": "That's a waste of time",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-32",
+     "ja": "恥ずかしく思う必要はないよ",
+     "en": "There is no need to be ashamed",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-33",
+     "ja": "映画を見るのはどう?",
+     "en": "How about watching a movie?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-34",
+     "ja": "おじいちゃんに会うはずだったのに。",
+     "en": "I was supposed to meet my grandpa",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-35",
+     "ja": "ミーティングが延期された",
+     "en": "The meeting has been postponed",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-36",
+     "ja": "コンピューターが壊れてしまったようだ",
+     "en": "It looks like the computer is broken",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-37",
+     "ja": "一緒にお昼食べない?",
+     "en": "Why don't we have lunch together?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-38",
+     "ja": "10分後にまた会おう",
+     "en": "See you in ten minutes",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-39",
+     "ja": "ショッピングに行かない?",
+     "en": "Why don't we go shopping?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-40",
+     "ja": "英語を使うことに慣れています",
+     "en": "I'm used to using English",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 76,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-41",
+     "ja": "取り残されることに慣れている",
+     "en": "I'm used to being left alone",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-42",
+     "ja": "このように扱われることに慣れている",
+     "en": "I'm used to being treated like that",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-43",
+     "ja": "このような会議には慣れている",
+     "en": "I'm used to these kind of meetings",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-44",
+     "ja": "彼の家でまた会おう",
+     "en": "See you in his place",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-45",
+     "ja": "一週間後にまた会おう",
+     "en": "See you in one week",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-46",
+     "ja": "数分後にまた会おう",
+     "en": "See you in a few minutes",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-47",
+     "ja": "パーティーに行ったらどう?",
+     "en": "Why don't you go to the party",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-48",
+     "ja": "入ったら?",
+     "en": "Why don't you come in?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-49",
+     "ja": "静かにしたら?",
+     "en": "Why don't you shut your mouth?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-50",
+     "ja": "鍵をどうぞ",
+     "en": "Here is the key",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 77,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-51",
+     "ja": "お釣りをどうぞ",
+     "en": "Here is your change",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-52",
+     "ja": "電話番号教えて",
+     "en": "Can I have your number?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-53",
+     "ja": "注目してください!",
+     "en": "Can I have your attention?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-54",
+     "ja": "見せて。",
+     "en": "Let me see",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-55",
+     "ja": "私に知らせて。",
+     "en": "Let me know",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-56",
+     "ja": "試させて。",
+     "en": "Let me try",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-57",
+     "ja": "遅刻しないようにね",
+     "en": "Don't be late",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-58",
+     "ja": "彼女について教えて",
+     "en": "Tell me about her",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-59",
+     "ja": "ミカが何してるか教えて",
+     "en": "Tell me about what Mika is doing",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-60",
+     "ja": "塩を取ってくれない?",
+     "en": "Can you pass me the salt ?",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 78,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-71",
+     "ja": "授業はどうだった?",
+     "en": "How was the class?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-72",
+     "ja": "一番近いパン屋どこ?",
+     "en": "Where is the nearest baker?",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-73",
+     "ja": "ドイツ語がわかればいいのになぁ",
+     "en": "I wish I could understand German",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-74",
+     "ja": "泳げたらいいのに。",
+     "en": "I wish I could swim",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-75",
+     "ja": "お金が必要だ",
+     "en": "I need money",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-76",
+     "ja": "医者になりたいな",
+     "en": "I would like to be a doctor",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-77",
+     "ja": "いつか日本に行きたい",
+     "en": "I would like to go to Japan",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-78",
+     "ja": "ここ私のお気に入りの場所なんだ",
+     "en": "It's my favorite place",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-79",
+     "ja": "フランスに行くのが楽しみ",
+     "en": "I'm looking forward to going to France",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-80",
+     "ja": "今日1日どうだった?",
+     "en": "How was your day?",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 79,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-81",
+     "ja": "返事を楽しみにしてるよ!",
+     "en": "I'm looking forward to hearing from you!",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-82",
+     "ja": "結果が楽しみです",
+     "en": "I'm looking forward to the result",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-83",
+     "ja": "今日は料理する気分じゃない",
+     "en": "I don't feel like cooking",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-84",
+     "ja": "今君と話す気分じゃないんだ",
+     "en": "I don't feel like talking with you right now",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-85",
+     "ja": "図書館に勉強しに行く",
+     "en": "I'm going to study at the library",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-86",
+     "ja": "試験頑張ってね",
+     "en": "Good luck with your exam",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-87",
+     "ja": "最善を尽くすよ",
+     "en": "I'll do my best",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-88",
+     "ja": "スピーチ頑張ってね",
+     "en": "Good luck with your speech",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-89",
+     "ja": "締め切りに気をつけてください",
+     "en": "Be careful with the deadline",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-90",
+     "ja": "いつでしたっけ?",
+     "en": "When was it?",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 80,
+   "scenes": [
+    "瞬間英作文（Day2）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-91",
+     "ja": "協力してくれてありがとう",
+     "en": "Thanks for your help",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-92",
+     "ja": "誘ってくれてありがとう",
+     "en": "Thanks for inviting me",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-93",
+     "ja": "彼女の言ったことは気にしないで",
+     "en": "Don't worry about what she said",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-94",
+     "ja": "昨日起こったことを気にするな",
+     "en": "Don't worry about what happened yesterday",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-95",
+     "ja": "邪魔しちゃってごめんね",
+     "en": "I'm sorry to interrupt you",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-96",
+     "ja": "それはお気の毒に・・・",
+     "en": "I'm sorry to hear that",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-97",
+     "ja": "迷惑かけてごめんね",
+     "en": "I'm sorry to bother you",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-98",
+     "ja": "なんて綺麗な景色なの!",
+     "en": "What a beautiful view!",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-99",
+     "ja": "それは私たちの旅行を思い出させる",
+     "en": "It reminds me of our trip",
+     "scene": "瞬間英作文（Day2）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D2-100",
+     "ja": "絶対に忘れないよ",
+     "en": "I will never forget it",
+     "scene": "瞬間英作文（Day2）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 81,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-1",
+     "ja": "(飛行機で)私の席はどこですか?",
+     "en": "Where is my seat?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-2",
+     "ja": "席を間違えていませんか?",
+     "en": "Do you have right seat?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-3",
+     "ja": "それは棚にしまっておいて!(片付けておいて)",
+     "en": "Put it away on the shelf",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-4",
+     "ja": "荷物あげるの手伝ってくれない?",
+     "en": "Can you help me lift the luggage?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-5",
+     "ja": "飲み物は何にしますか?",
+     "en": "What would you like to drink?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-6",
+     "ja": "どんな飲み物がありますか?",
+     "en": "What kind of drinks do you have?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-7",
+     "ja": "ジュースこぼしちゃいました",
+     "en": "I spilled the juice",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-8",
+     "ja": "何か拭くものをもらえますか?",
+     "en": "Can I have something to wipe?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-9",
+     "ja": "飲み物をもう一杯いただけますか?",
+     "en": "Can I get one more drink?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-10",
+     "ja": "洋食と和食どちらになさいますか?",
+     "en": "Which woulkd you prefer, Western or Japanse food?",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 82,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-11",
+     "ja": "シートを倒してもいいですか?",
+     "en": "Can I put my seat back?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-12",
+     "ja": "お食事はお済みですか?",
+     "en": "Are you done with a meal?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-13",
+     "ja": "このトレイを下げてください",
+     "en": "Take this tray away, please",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-14",
+     "ja": "毛布をもらえますか?",
+     "en": "Can I get a blanket?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-15",
+     "ja": "気分が悪いです",
+     "en": "I'm not feeling well",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-16",
+     "ja": "ここのタッチパネルが反応しません",
+     "en": "This touch panel is not working",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-17",
+     "ja": "私の席のライトはどうやったら点きますか?",
+     "en": "How can I switch my light on?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-19",
+     "ja": "机を元に戻してください",
+     "en": "Can you push back the table?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-20",
+     "ja": "シートを起こしてください",
+     "en": "Please lift the seat",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-21",
+     "ja": "どこに並べばいいですか?",
+     "en": "Where should I line up?",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 83,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-22",
+     "ja": "パスポートを見せてください",
+     "en": "Please show me your passport",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-23",
+     "ja": "アメリカは初めてですか?",
+     "en": "Is it your first time in the U.S.?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-24",
+     "ja": "いや、2回目です!",
+     "en": "No, it is my second time",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-25",
+     "ja": "滞在の目的はなんですか?",
+     "en": "What's the purpose of your visit?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-26",
+     "ja": "どれくらい滞在する予定ですか?",
+     "en": "How long are you going to stay?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-27",
+     "ja": "今日どこに泊まるの?",
+     "en": "Where will you stay?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-28",
+     "ja": "なんの仕事をしているの?",
+     "en": "What do you do?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-29",
+     "ja": "もう少しゆっくり話してください",
+     "en": "Please talk more slowly",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-30",
+     "ja": "もう一度言ってもらえますか?",
+     "en": "Could you say it again?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-31",
+     "ja": "楽しい旅行を!",
+     "en": "Have a good trip!",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 84,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-32",
+     "ja": "このカートを使ってもいいですか?",
+     "en": "Can I use this trolley?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-33",
+     "ja": "荷物が見つかりません",
+     "en": "I can't find my luggage",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-34",
+     "ja": "いくら持ってる?",
+     "en": "How much money do you have?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-35",
+     "ja": "両替がしたい",
+     "en": "I wanna exchange money",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-36",
+     "ja": "これをドルに替えてください",
+     "en": "Please exchange this to dollars",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-37",
+     "ja": "市内までどれくらいかかりますか?",
+     "en": "How long does it take to get to the city?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-38",
+     "ja": "バスだといくらかかる?",
+     "en": "How much will it cost by bus?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-39",
+     "ja": "お久しぶり!",
+     "en": "It's been a while!",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-40",
+     "ja": "日本にはいつからいつまでいるの?",
+     "en": "From when till when are you gonna stay in Japan?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-41",
+     "ja": "泊まる場所は決まってるの?",
+     "en": "Have you decided where to stay?",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 85,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-42",
+     "ja": "まだなんだ。どこかいいところ知ってる?",
+     "en": "Not yet. Do you know any good places?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-43",
+     "ja": "よかったらうち泊まっていいよ",
+     "en": "You can stay at my place if you want to.",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-44",
+     "ja": "今まで日本にきたことはありますか?",
+     "en": "Have you ever been to Japan before?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-45",
+     "ja": "二回あるけどずっと前だね",
+     "en": "Yeah twice but long time ago",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-46",
+     "ja": "案内してあげようか?",
+     "en": "Do you want me to show you around?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-47",
+     "ja": "行きたいところある?",
+     "en": "Do you have any place you want to visit in mind?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-48",
+     "ja": "日本に着いたら連絡してね!",
+     "en": "Let me know when you arrive in Japan",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-49",
+     "ja": "会えるの楽しみ!",
+     "en": "I can't wait to see you!",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-50",
+     "ja": "クレカは使えないとこがあるから現金持ってきた方がいいよ",
+     "en": "I recommend bringing some cash cuz some shops don't accept",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-51",
+     "ja": "両替は空港でするのが楽だよ!",
+     "en": "It's easier to exchange money at the airport than anywhere else",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 86,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-52",
+     "ja": "街中でフリーWifiは飛んでないよ",
+     "en": "There's no free Wi-Fi in a city",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-53",
+     "ja": "いくらかかるかわかる?",
+     "en": "Do you know how much it'll cost?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-54",
+     "ja": "何時着の飛行機?",
+     "en": "What time does your plane arrive?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-55",
+     "ja": "到着時間が変わったら連絡して!",
+     "en": "Let me know if your arriveal time changes",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-56",
+     "ja": "なるべくそうするけど、インターネットないかも",
+     "en": "I'll try but maybe I won't have an Internet",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-57",
+     "ja": "ターミナルの外で待ってるね",
+     "en": "I'll be waiting outside the terminal",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-58",
+     "ja": "成田空港から新宿まで電車で2時間かかるよ",
+     "en": "It takes 2 hours by train from Narita airport to Shinjuku",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-59",
+     "ja": "電車使うならスイカ買うと便利だよ",
+     "en": "It's convenient to buy SUICA to use trains",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-60",
+     "ja": "カードがあれば切符を毎回買う必要ないんだぜ",
+     "en": "You don't have to buy a ticket every time if you have the card",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-61",
+     "ja": "販売機は改札の隣にあるよ!",
+     "en": "Ticket machines are right next to the gates",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 87,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-62",
+     "ja": "それは日本語しか対応してません",
+     "en": "It's available only in Japanese",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-63",
+     "ja": "慣れるまでは難しいかもしれない",
+     "en": "It might be confusing until you get used to it",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-64",
+     "ja": "ここから歩いて20分くらいかかるよ",
+     "en": "It takes 20 minutes on foot from here",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-65",
+     "ja": "2つ目の信号を曲がると東京駅が見えます",
+     "en": "You can find Tokyo station when you turn right at the second",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-66",
+     "ja": "迷っちゃったかもしれない",
+     "en": "I think we are lost",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-67",
+     "ja": "ごめんなさい、この場所あんまり知らないの",
+     "en": "Sorry I'm stranger here",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-68",
+     "ja": "一番都合のいい日はいつ?",
+     "en": "Which dates is most convenient for you?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-69",
+     "ja": "今週末なら空いてるよ!",
+     "en": "I'm free this weekend",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-70",
+     "ja": "一日の予算はいくらですか?",
+     "en": "How much are you willing to spend for one day?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-71",
+     "ja": "今まで行ったことあるとこ教えて!",
+     "en": "Tell me where you've been to before!",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 88,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-72",
+     "ja": "奈良は全部見るのに3日かかるよ",
+     "en": "It takes 3 days to see everything in Nara",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-73",
+     "ja": "あんまり長い時間電車にかけたくないな",
+     "en": "I don't wanna spend too much time in a train",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-74",
+     "ja": "土曜日の10時に迎えにいくね",
+     "en": "I'll pick you up on Saturday at 10",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-75",
+     "ja": "11時に東口の改札の外で待ち合わせね!",
+     "en": "I'll see you outside of east ticket gate at 11",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-76",
+     "ja": "ここで降りるよ!",
+     "en": "We are getting off here",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-77",
+     "ja": "ここから歩いて30分です",
+     "en": "It's half an hour walk from here",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-78",
+     "ja": "(私たちの)写真撮ってもらってもいいですか?",
+     "en": "Would you mind take a picture for us?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-79",
+     "ja": "少し休憩しようか?",
+     "en": "Do you wanna take a break?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-80",
+     "ja": "お土産はここで買うのがおすすめだよ",
+     "en": "I think this is the best place to buy souvenirs",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-81",
+     "ja": "どこ探しても携帯がないの",
+     "en": "I can't find my phone anywhere",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 89,
+   "scenes": [
+    "瞬間英作文（Day3）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-82",
+     "ja": "最後に携帯を見たのはいつだか覚えてる?",
+     "en": "Do you remember when was the last time you saw your phone?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-83",
+     "ja": "見つかってよかったね!",
+     "en": "I'm glad you find it",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-84",
+     "ja": "このバスは前払いだよ",
+     "en": "You have to pay when getting on for this bus",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-85",
+     "ja": "室内では靴を脱いでください",
+     "en": "You have to take off your shoes indoors",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-86",
+     "ja": "A,最近どう? B,変わりないよ!そっちは?",
+     "en": "A,What's new? B,Same old, what about you?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-87",
+     "ja": "月曜日は雨かな?",
+     "en": "Is it going to be rainy on Monday?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-88",
+     "ja": "台風のせいで最近雨が多いね",
+     "en": "It has been raining lately because of the typhoon",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-89",
+     "ja": "寒くなってきたね。ブーツ買わなきゃ",
+     "en": "It's getting cold. I have to buy some boots",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-90",
+     "ja": "今日めっちゃいい天気じゃね",
+     "en": "It's a very good outside, right?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-91",
+     "ja": "先生なんて言ってた?",
+     "en": "What did the teacher say?",
+     "scene": "瞬間英作文（Day3）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 90,
+   "scenes": [
+    "瞬間英作文（Day3）",
+    "瞬間英作文（Day4）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-92",
+     "ja": "何してるの?",
+     "en": "What are you doing?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-93",
+     "ja": "学校いつから始まるか知ってる?",
+     "en": "Do you know when school starts?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-94",
+     "ja": "先生が誰か知ってる?",
+     "en": "Do you know who the teacher is?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-95",
+     "ja": "教科書忘れたんだけど、君のを見せてくれない?",
+     "en": "I forgot my textbook, can you show me yours?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-96",
+     "ja": "隣座ってもいい?",
+     "en": "Do you mind if I sit next to you?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-97",
+     "ja": "この授業で今日終わり?",
+     "en": "Is it your last class for today?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-98",
+     "ja": "いつも何で学校来てるの?",
+     "en": "How do you usually get to school?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-99",
+     "ja": "次の授業は何時から?",
+     "en": "What time does the next class start?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D3-100",
+     "ja": "放課後何するの?",
+     "en": "What are you gonna do after school?",
+     "scene": "瞬間英作文（Day3）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-1",
+     "ja": "トラブルにあった",
+     "en": "I ran into trouble",
+     "scene": "瞬間英作文（Day4）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 91,
+   "scenes": [
+    "瞬間英作文（Day4）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-2",
+     "ja": "スピーチするはずだったのに。",
+     "en": "I was supposed to give a speech",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-3",
+     "ja": "街の真ん中にいる。",
+     "en": "I'm in the middle of the town",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-4",
+     "ja": "水曜日まで戻りません",
+     "en": "I won't back until Wednesday",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-5",
+     "ja": "私にはユーモアがない",
+     "en": "I have no sense of humor",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-6",
+     "ja": "また会えるかどうかわからない",
+     "en": "I'm not sure if we can meet again",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-7",
+     "ja": "私を家に連れてく必要はない",
+     "en": "There is no need to take me home",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-8",
+     "ja": "留学で来ました",
+     "en": "I'm here to study",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-9",
+     "ja": "サンフランシスコのホストファミリーの家に滞在します",
+     "en": "I'm staying with my host family in San Francisco",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-10",
+     "ja": "(滞在期間を聞かれて)6ヶ月間です",
+     "en": "For six months",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-11",
+     "ja": "これがアメリカでの住所です",
+     "en": "This is my address in the States",
+     "scene": "瞬間英作文（Day4）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 92,
+   "scenes": [
+    "瞬間英作文（Day4）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-12",
+     "ja": "英語を学びに来ました",
+     "en": "I'm here to learn English",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-13",
+     "ja": "迎えに来てくれてありがとうございます",
+     "en": "Thank you for picking me up",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-14",
+     "ja": "スーツケースを見つけるのに時間がかかってしまいました",
+     "en": "It took me a long time to find my suitcase",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-15",
+     "ja": "会うのを楽しみにしていました",
+     "en": "I've been looking forward to meeting you",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-16",
+     "ja": "ちょっと時差ボケです",
+     "en": "I'm just a little jet-lagged",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-17",
+     "ja": "トイレに行きたいのですが",
+     "en": "I'd like to go to the bathroom?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-18",
+     "ja": "家に向かう前に両替していいですか?",
+     "en": "Is it okay if I exchange my money before we leave?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-19",
+     "ja": "フライトが遅れてしまいました",
+     "en": "Our flight was delayed",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-20",
+     "ja": "機内で眠りました",
+     "en": "I slept on the plane",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-21",
+     "ja": "とても素敵なおうちですね",
+     "en": "The house is very nice",
+     "scene": "瞬間英作文（Day4）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 93,
+   "scenes": [
+    "瞬間英作文（Day4）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-22",
+     "ja": "(部屋を案内されて)とても気に入りました",
+     "en": "I like it very much",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-23",
+     "ja": "なんて呼んだらいいですか?",
+     "en": "How can I call you?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-24",
+     "ja": "このこ可愛い!私犬が大好きなの。",
+     "en": "He's so cute! I love dogs",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-25",
+     "ja": "ここでの生活にワクワクしています",
+     "en": "I'm very exited about my staying here",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-26",
+     "ja": "(自己紹介で)みんなにエリと呼ばれています",
+     "en": "People call me Eri",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-27",
+     "ja": "みんなと一緒に3週間滞在します",
+     "en": "I'm going to stay for 3 weeks with everyone",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-28",
+     "ja": "18歳の高校生です",
+     "en": "I'm 18 years old and a high school student",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-29",
+     "ja": "お会いできて嬉しいです",
+     "en": "I'm glad to meet you",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-30",
+     "ja": "日本ではバスケ部に入っています",
+     "en": "In Japan, I belong to the basketball club",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-31",
+     "ja": "兄弟が二人います",
+     "en": "I have two brothers",
+     "scene": "瞬間英作文（Day4）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 94,
+   "scenes": [
+    "瞬間英作文（Day4）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-32",
+     "ja": "海外に行くのはこれが初めてです",
+     "en": "This is first time going abroad",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-33",
+     "ja": "私は朝型人間です",
+     "en": "I'm a morning person",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-34",
+     "ja": "(お土産を渡しながら)これはあなたに。",
+     "en": "This is for you",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-35",
+     "ja": "皆さんに渡したいものがあります",
+     "en": "I have something for you",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-36",
+     "ja": "東京で買ったものです",
+     "en": "I bought It in Tokyo",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-37",
+     "ja": "気に入ってくれるといいけど",
+     "en": "I hope you like it",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-38",
+     "ja": "ちょっとした物なのですが",
+     "en": "I have got a little something for you",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-39",
+     "ja": "これは日本の伝統的なお菓子です",
+     "en": "These are traditional Japanese sweets",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-40",
+     "ja": "気に入った?",
+     "en": "Do you like it?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-51",
+     "ja": "ブラインドの引きかたを教えてください",
+     "en": "Please show me how to draw the blind?",
+     "scene": "瞬間英作文（Day4）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 95,
+   "scenes": [
+    "瞬間英作文（Day4）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-52",
+     "ja": "ハンガーをもう少しもらってもいいですか?",
+     "en": "Can I have more hangers?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-53",
+     "ja": "何か家のルールはありますか?",
+     "en": "Are there some house rules I should know",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-54",
+     "ja": "どれくらい遅く家に帰ってきてもいいですか?",
+     "en": "How late can I come home?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-55",
+     "ja": "家事でお手伝いできることはありますか",
+     "en": "Do you need any help with the household",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-56",
+     "ja": "冷蔵庫は使っていいですか?",
+     "en": "Can I put some things in the reflrigelater?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-57",
+     "ja": "門限はありますか?",
+     "en": "Do I have a curfew?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-58",
+     "ja": "友達を家に呼んでもいいですか?",
+     "en": "Am I arrowed to bring my friends ?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-59",
+     "ja": "電話を使っても大丈夫ですか?",
+     "en": "Can I use your phone?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-60",
+     "ja": "朝ごはんはどうしてますか?",
+     "en": "What do you usually eat for breakfast?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-61",
+     "ja": "なんでもお手伝いするので言ってください。",
+     "en": "Let me know if I can help with anything",
+     "scene": "瞬間英作文（Day4）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 96,
+   "scenes": [
+    "瞬間英作文（Day4）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-62",
+     "ja": "いいにおい(美味しそう)",
+     "en": "It smells delicious",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-63",
+     "ja": "わあ、全部作ったんですか",
+     "en": "Wow! Did you make all of this?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-64",
+     "ja": "もう一つもらっていいですか?",
+     "en": "Can I have another one?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-65",
+     "ja": "日本ではお米を食べることが多かったです。",
+     "en": "In Japan, I usually eat rice",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-66",
+     "ja": "大抵なんでも好き",
+     "en": "I mostly eat everything",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-67",
+     "ja": "醤油をとってください",
+     "en": "Can you pass me the soy sauce?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-68",
+     "ja": "(料理を見て)どうやって作るの?",
+     "en": "How do you make them?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-69",
+     "ja": "これ辛い?",
+     "en": "Is it spicy?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-70",
+     "ja": "これは食べたことがないな",
+     "en": "I've never eaten this",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-91",
+     "ja": "もう少しゆっくり話してもらっていいですか?",
+     "en": "Can you speak more slowly?",
+     "scene": "瞬間英作文（Day4）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 97,
+   "scenes": [
+    "瞬間英作文（Day4）",
+    "瞬間英作文（Day5）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-92",
+     "ja": "(掃除機を使いながら)どうやってモードを変えますか?",
+     "en": "How do I change the mode?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-93",
+     "ja": "アイロン借りてもいい?",
+     "en": "Can I borrow the iron?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-94",
+     "ja": "スタートボタンどこ?",
+     "en": "Where is the start button?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-95",
+     "ja": "洗濯機はどこですか?",
+     "en": "Where can I find the laundry machine?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-96",
+     "ja": "洗濯機を使いたいんですが",
+     "en": "I'd like to use the washing machine",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-97",
+     "ja": "洗濯物がたくさんあるんですが",
+     "en": "My laundry is piling up",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-98",
+     "ja": "いつ洗濯機を使っていいですか?",
+     "en": "When can I use the washing machine?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-99",
+     "ja": "これらは自分で洗いたいです",
+     "en": "I'd like to wash it myself",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D4-100",
+     "ja": "近くにクリーニング店はありますか?",
+     "en": "Is there any dry cleaner nearby?",
+     "scene": "瞬間英作文（Day4）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-1",
+     "ja": "使い終わったらドアを開けっ放しにしておく?",
+     "en": "Do I have to leave the door open when I'm finished?",
+     "scene": "瞬間英作文（Day5）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 98,
+   "scenes": [
+    "瞬間英作文（Day5）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-2",
+     "ja": "濡れたタオルはどうすればいいですか?",
+     "en": "What should I do with my damp towel?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-3",
+     "ja": "ボディソープを切らしてしまいました",
+     "en": "I run out the body soap",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-4",
+     "ja": "明日は7時半に起きるつもりです",
+     "en": "I'm planning to get up at 7:30",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-5",
+     "ja": "朝ごはんは8時ごろに食べたいです",
+     "en": "I'd like to eat my breakfast around 8:00",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-6",
+     "ja": "明日は朝食いらないよ",
+     "en": "I won't need breakfast tomorrow",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-7",
+     "ja": "9時に家を出るつもりです",
+     "en": "I'll leave home at 9:00",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-8",
+     "ja": "オリエンテーションは4時に終わる予定だ",
+     "en": "The orientation should be finished at 4:00",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-9",
+     "ja": "もう寝たほうがよさそう",
+     "en": "I better go to bed now",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-10",
+     "ja": "少し疲れたから寝ます",
+     "en": "I'm a little tired, so I'm going to bed now",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-21",
+     "ja": "ちょっと眠くなりました",
+     "en": "I'm a little sleepy now",
+     "scene": "瞬間英作文（Day5）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 99,
+   "scenes": [
+    "瞬間英作文（Day5）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-22",
+     "ja": "今日はたくさん運動をしたのでもう寝ます",
+     "en": "I did a lot of exercises today, so I'm going to bed now",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-23",
+     "ja": "明日は早く起きなければいけません",
+     "en": "I have to get up early tomorrow",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-24",
+     "ja": "私は寝起きが悪いです",
+     "en": "I'm not a morning person",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-25",
+     "ja": "私は寝起きがいいです",
+     "en": "I'm an early riser",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-26",
+     "ja": "じゃあまた明日",
+     "en": "I'll see you tomorrow",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-27",
+     "ja": "7時に起こしてもらえますか",
+     "en": "Can you wake me up at 7:00?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-28",
+     "ja": "寝坊しちゃった",
+     "en": "I overslept!",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-29",
+     "ja": "昨日はぐっすり寝れた?",
+     "en": "Did you sleep well last night?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-30",
+     "ja": "夜中に何度も目が覚めた",
+     "en": "I kept waking up at night",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-31",
+     "ja": "よく眠れなかった",
+     "en": "I couldn't sleep well",
+     "scene": "瞬間英作文（Day5）"
+    }
+   ],
+   "anchors": []
+  },
+  {
+   "day": 100,
+   "scenes": [
+    "瞬間英作文（Day5）"
+   ],
+   "items": [
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-32",
+     "ja": "いつもより帰りが遅くなるよ",
+     "en": "I'll be home later than usual",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-33",
+     "ja": "エレベーターはどこですか?",
+     "en": "Where is the elevator?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-34",
+     "ja": "近くにトイレはありますか?",
+     "en": "Is there a bathroom around here?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-35",
+     "ja": "教室はどこか教えて!",
+     "en": "Can you tell me where the classroom 314 is?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-36",
+     "ja": "南棟にはどうやって行けますか?",
+     "en": "How can I get to the south building?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-37",
+     "ja": "あの、ちょっと聞いてもいいですか?",
+     "en": "Excuse me, can I ask you a question?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-38",
+     "ja": "下の階にはどうやったら行けるの?",
+     "en": "How can I go downstairs?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-39",
+     "ja": "どこに座ればいいですか?",
+     "en": "Where should I sit?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-40",
+     "ja": "ここが理科室だよね?",
+     "en": "This is the chemistry lab, right?",
+     "scene": "瞬間英作文（Day5）"
+    },
+    {
+     "src": "瞬間英作文",
+     "ref": "D5-41",
+     "ja": "学生オフィスはどこですか?",
+     "en": "Where is the student affairs?",
+     "scene": "瞬間英作文（Day5）"
+    }
+   ],
+   "anchors": []
+  }
+ ]
+}
