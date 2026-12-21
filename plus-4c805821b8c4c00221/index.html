@@ -53,7 +53,21 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const wk='日月火水木金土';
 const mdw=s=>{const[y,m,d]=s.split('-').map(Number);return m+'/'+d+'('+wk[new Date(y,m-1,d).getDay()]+')'};
 let ft=null;function flash(m){let el=document.getElementById('flash');if(!el){el=document.createElement('div');el.id='flash';el.className='flash';document.body.appendChild(el)}el.textContent=m;el.style.display='block';clearTimeout(ft);ft=setTimeout(()=>el.style.display='none',2600)}
-function say(t,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=rate||0.95;speechSynthesis.speak(u)}catch(e){flash('この端末では音声が使えません')}}
+/* ===== 読み上げの声（女性の声をおすすめ）===== */
+const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|rjs|\bman\b/i;
+function enVoices(){try{return (speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang))}catch(e){return[]}}
+function bestVoice(){const vs=enVoices();if(!vs.length)return null;const pick=store.get('voice','auto');
+ if(pick==='male'){const m=(vs.filter(v=>/^en[-_]US/i.test(v.lang)).length?vs.filter(v=>/^en[-_]US/i.test(v.lang)):vs).find(v=>MALERE.test(v.name+' '+v.voiceURI));if(m)return m}
+ if(pick&&pick!=='auto'&&pick!=='male'){const f=vs.find(v=>v.voiceURI===pick);if(f)return f}
+ const us=vs.filter(v=>/^en[-_]US/i.test(v.lang)),pool=us.length?us:vs;
+ return pool.find(v=>FEMRE.test(v.name+' '+v.voiceURI)&&!MALERE.test(v.name+' '+v.voiceURI))||pool.find(v=>!MALERE.test(v.name+' '+v.voiceURI))||pool[0]}
+function applyVoice(u){const v=bestVoice();if(v){u.voice=v;u.lang=v.lang}
+ const pick=store.get('voice','auto');if(!v||(pick==='auto'&&!FEMRE.test(v.name+' '+v.voiceURI)))u.pitch=1.25;else if(pick==='male'&&v&&!MALERE.test(v.name+' '+v.voiceURI))u.pitch=0.8}
+function setVoice(x){store.set('voice',x);flash('声を変えました');try{say('Hello. This is my new voice.')}catch(e){}}
+function voiceUI(){const vs=enVoices(),pick=store.get('voice','auto');
+ return '<div class="card" style="margin:8px 0"><b>🔊 読み上げの声</b><div class="sub" style="margin:6px 0">ボタンで、女性の声と男性の声を切り替えられます。細かく選びたいときは、下のリストから選びます。</div><div class="row" style="margin-bottom:8px"><button class="btn sm '+(pick==='auto'?'on':'')+'" onclick="setVoice(\'auto\')">👩 女性の声</button><button class="btn sm '+(pick==='male'?'on':'')+'" onclick="setVoice(\'male\')">👨 男性の声</button></div><select onchange="setVoice(this.value)" style="width:100%;padding:10px;border-radius:10px;font:inherit"><option value="auto"'+(pick==='auto'?' selected':'')+'>おすすめ（女性の声）</option>'+vs.map(v=>'<option value="'+esc(v.voiceURI)+'"'+(pick===v.voiceURI?' selected':'')+'>'+esc(v.name+'（'+v.lang+'）')+'</option>').join('')+'</select><div class="row" style="margin-top:8px"><button class="btn sm" onclick="say(\'Hello. I want to share my dream with people around the world.\')">🔊 試し聞き</button></div></div>'}
+try{speechSynthesis.onvoiceschanged=()=>{const a=document.activeElement&&document.activeElement.tagName;if((S.tab==='other'||S.tab==='set')&&a!=='INPUT'&&a!=='TEXTAREA'&&a!=='SELECT')render()}}catch(e){}
+function say(t,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';applyVoice(u);u.rate=rate||0.95;speechSynthesis.speak(u)}catch(e){flash('この端末では音声が使えません')}}
 function sayEl(b,r){say(b.dataset.t,r)}
 const spk=t=>'<button class="btn sm" data-t="'+esc(t)+'" onclick="sayEl(this)">🔊</button><button class="btn sm" data-t="'+esc(t)+'" onclick="sayEl(this,0.6)">🐢</button>';
 /* ===== 状態 ===== */
@@ -110,7 +124,7 @@ function vRecord(){const m=doneMap();let h='<h2 style="margin:8px 0">学習の�
 function exportAll(){const o={app:'speakup-english-plus',ver:1,storage:{}};for(const k of ['ptr','done','pick'])o.storage[k]=store.get(k,null);
  const b=new Blob([JSON.stringify(o)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='speakup-plus-backup-'+T()+'.json';a.click()}
 function importAll(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(o.app!=='speakup-english-plus')throw Error('このアプリの記録ではありません');for(const k of ['ptr','done','pick'])if(o.storage[k]!=null)store.set(k,o.storage[k]);flash('記録を読み込みました');render()}catch(e){flash('失敗：'+e.message)}};r.readAsText(f)}
-function vSet(){return '<h2 style="margin:8px 0">設定</h2><div class="card"><b>記録の書き出し・読み込み</b><div class="sub" style="margin:6px 0">機種変更や別の端末に移すときに使います。</div><div class="row"><button class="btn" onclick="exportAll()">書き出す</button></div>'+photoBackupUI+'<label class="f">読み込む</label><input type="file" accept=".json,application/json" onchange="importAll(this)"></div><div class="card"><b>このアプリについて</b><div class="sub">版：2年目あり（Day101〜120）・場所法の写真</div><div class="sub" style="margin-top:6px">1日10文×100日を3周して、基礎の英語を体に入れます。すべて新しく書き下ろした文です。</div></div>'}
+function vSet(){return '<h2 style="margin:8px 0">設定</h2><div class="card"><b>記録の書き出し・読み込み</b><div class="sub" style="margin:6px 0">機種変更や別の端末に移すときに使います。</div><div class="row"><button class="btn" onclick="exportAll()">書き出す</button></div>'+voiceUI()+photoBackupUI+'<label class="f">読み込む</label><input type="file" accept=".json,application/json" onchange="importAll(this)"></div><div class="card"><b>このアプリについて</b><div class="sub">版：2年目あり（Day101〜120）・場所法の写真</div><div class="sub" style="margin-top:6px">1日10文×100日を3周して、基礎の英語を体に入れます。すべて新しく書き下ろした文です。</div></div>'}
 function nav(){const t=[['today','🏠','今日'],['pick','📍','場所法'],['record','📈','記録'],['set','⚙️','設定']];return '<nav><div>'+t.map(x=>'<button class="'+(S.tab===x[0]?'on':'')+'" onclick="go(\''+x[0]+'\')"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div></nav>'}
 function render(){const y=window.scrollY;const b={today:vToday,pick:vPick,record:vRecord,set:vSet}[S.tab]();document.getElementById('app').innerHTML=head()+'<div class="wrap">'+b+'</div>'+nav();window.scrollTo(0,y);hydrate()}
 render();
