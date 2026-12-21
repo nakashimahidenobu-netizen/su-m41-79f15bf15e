@@ -252,19 +252,26 @@ function cascade(from,keepToday){const s=S.sel,t=T();
  if(from==='m'){const ws=weeksOfMonth(s.p,s.m);if(!ws.includes(s.w))s.w=ws.includes(weekN(t))?weekN(t):ws[0];from='w'}
  if(from==='w'){const ds=daysOfWeek(s.w,s.p);if(!ds.includes(s.d))s.d=ds.includes(t)?t:ds[0]}}
 /* ---- 音声 ---- */
-/* ===== 読み上げの声（女性の声をおすすめ）===== */
-const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|rjs|\bman\b/i;
-function enVoices(){try{return (speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang))}catch(e){return[]}}
-function bestVoice(){const vs=enVoices();if(!vs.length)return null;const pick=store.get('voice','auto');
- if(pick==='male'){const m=(vs.filter(v=>/^en[-_]US/i.test(v.lang)).length?vs.filter(v=>/^en[-_]US/i.test(v.lang)):vs).find(v=>MALERE.test(v.name+' '+v.voiceURI));if(m)return m}
- if(pick&&pick!=='auto'&&pick!=='male'){const f=vs.find(v=>v.voiceURI===pick);if(f)return f}
- const us=vs.filter(v=>/^en[-_]US/i.test(v.lang)),pool=us.length?us:vs;
- return pool.find(v=>FEMRE.test(v.name+' '+v.voiceURI)&&!MALERE.test(v.name+' '+v.voiceURI))||pool.find(v=>!MALERE.test(v.name+' '+v.voiceURI))||pool[0]}
-function applyVoice(u){const v=bestVoice();if(v){u.voice=v;u.lang=v.lang}
- const pick=store.get('voice','auto');if(!v||(pick==='auto'&&!FEMRE.test(v.name+' '+v.voiceURI)))u.pitch=1.25;else if(pick==='male'&&v&&!MALERE.test(v.name+' '+v.voiceURI))u.pitch=0.8}
-function setVoice(x){store.set('voice',x);flash('声を変えました');try{say('Hello. This is my new voice.')}catch(e){}}
-function voiceUI(){const vs=enVoices(),pick=store.get('voice','auto');
- return '<div class="card" style="margin:8px 0"><b>🔊 読み上げの声</b><div class="sub" style="margin:6px 0">ボタンで、女性の声と男性の声を切り替えられます。細かく選びたいときは、下のリストから選びます。</div><div class="row" style="margin-bottom:8px"><button class="btn sm '+(pick==='auto'?'on':'')+'" onclick="setVoice(\'auto\')">👩 女性の声</button><button class="btn sm '+(pick==='male'?'on':'')+'" onclick="setVoice(\'male\')">👨 男性の声</button></div><select onchange="setVoice(this.value)" style="width:100%;padding:10px;border-radius:10px;font:inherit"><option value="auto"'+(pick==='auto'?' selected':'')+'>おすすめ（女性の声）</option>'+vs.map(v=>'<option value="'+esc(v.voiceURI)+'"'+(pick===v.voiceURI?' selected':'')+'>'+esc(v.name+'（'+v.lang+'）')+'</option>').join('')+'</select><div class="row" style="margin-top:8px"><button class="btn sm" onclick="say(\'Hello. I want to share my dream with people around the world.\')">🔊 試し聞き</button></div></div>'}
+/* ===== 読み上げの声（女性／男性の切り替え。声は端末に入っているものから選ぶ）===== */
+const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|iom|rjs|\bman\b/i;
+function enVoices(){try{const vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang));const us=vs.filter(v=>/^en[-_]US/i.test(v.lang));return us.length?us:vs}catch(e){return[]}}
+const vtxt=v=>v.name+' '+v.voiceURI;
+function voiceFor(g){const vs=enVoices();if(!vs.length)return null;const key=g==='m'?'vm':'vf',a=store.get(key,'');
+ if(a){const f=vs.find(v=>v.voiceURI===a);if(f)return f}
+ const re=g==='m'?MALERE:FEMRE,other=g==='m'?FEMRE:MALERE;
+ return vs.find(v=>re.test(vtxt(v))&&!other.test(vtxt(v)))||null}
+function applyVoice(u){const g=store.get('vg','f'),vs=enVoices(),f=voiceFor('f'),m=voiceFor('m');let v=g==='m'?m:f;
+ if(!v&&vs.length){v=vs.find(x=>x!==(g==='m'?f:m)&&!(g==='m'?FEMRE:MALERE).test(vtxt(x)))||vs[0]}
+ if(v){u.voice=v;u.lang=v.lang}
+ const same=!f||!m||f.voiceURI===m.voiceURI,unsure=!voiceFor(g);
+ if(!v||same||unsure)u.pitch=g==='m'?0.7:1.35}
+function setGender(g){store.set('vg',g);flash(g==='m'?'男性の声にしました':'女性の声にしました');try{say('Hello. I want to share my dream with people around the world.')}catch(e){}render()}
+function assignVoice(uri,g){store.set(g==='m'?'vm':'vf',uri);store.set('vg',g);flash((g==='m'?'男性':'女性')+'の声に設定しました');render()}
+function tryVoice(uri){try{speechSynthesis.cancel();const v=enVoices().find(x=>x.voiceURI===uri),u=new SpeechSynthesisUtterance('Hello. I want to share my dream with people around the world.');if(v){u.voice=v;u.lang=v.lang}speechSynthesis.speak(u)}catch(e){flash('再生できません')}}
+function voiceUI(){const vs=enVoices(),g=store.get('vg','f'),fa=store.get('vf',''),ma=store.get('vm','');
+ return '<div class="card" style="margin:8px 0"><b>🔊 読み上げの声（英語）</b><div class="sub" style="margin:6px 0">ボタンで、女性の声と男性の声を切り替えます。</div><div class="row" style="margin-bottom:8px"><button class="btn sm '+(g==='f'?'on':'')+'" onclick="setGender(\'f\')">👩 女性の声</button><button class="btn sm '+(g==='m'?'on':'')+'" onclick="setGender(\'m\')">👨 男性の声</button></div>'
+ +'<details><summary class="sub">声を選びなおす（切り替わらないときはここ）</summary><div class="sub" style="margin:6px 0">この端末に入っている声です。▶で聞いて、「女性に」「男性に」を押すと、ボタンの声が決まります。</div>'
+ +(vs.length?vs.map((v,i)=>'<div class="row" style="margin:6px 0;border-top:1px solid var(--line);padding-top:6px"><span class="sub" style="flex:1 1 100%">声'+(i+1)+'：'+esc(v.name)+(v.voiceURI===fa?' ［女性に設定中］':'')+(v.voiceURI===ma?' ［男性に設定中］':'')+'</span><button class="btn sm" onclick="tryVoice(\''+esc(v.voiceURI)+'\')">▶ 聞く</button><button class="btn sm" onclick="assignVoice(\''+esc(v.voiceURI)+'\',\'f\')">女性に</button><button class="btn sm" onclick="assignVoice(\''+esc(v.voiceURI)+'\',\'m\')">男性に</button></div>').join(''):'<div class="sub">この端末では、声の一覧を取り出せません。上のボタンは、声の高さで切り替わります。</div>')+'</details></div>'}
 try{speechSynthesis.onvoiceschanged=()=>{const a=document.activeElement&&document.activeElement.tagName;if((S.tab==='other'||S.tab==='set')&&a!=='INPUT'&&a!=='TEXTAREA'&&a!=='SELECT')render()}}catch(e){}
 function say(text,lang,rate){try{if(!window.speechSynthesis)return flash('この端末は音声読み上げに未対応です');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang||'en-US';applyVoice(u);u.rate=rate||0.9;speechSynthesis.speak(u)}catch(e){flash('音声を再生できません')}}
 const sayEl=(el,rate)=>say(el.dataset.t,el.dataset.l||'en-US',rate);
@@ -318,10 +325,10 @@ function dayGoal(date){const n=WDI[date]||0,items=n?itemsOfDay(n):[],vis=items.f
  h+='<div><div class="k">③ 継続 <span class="sub">続けられたか</span></div><div class="row sp" style="margin:6px 0"><span>🔥 <b>'+sk+'</b> 日つづいています</span><button class="btn sm '+(d.kept?'on':'')+'" onclick="toggleKept(\''+date+'\')">'+(d.kept?'✓ 今日も続けた':'今日も続けた')+'</button></div>'+weekDots(date)+'<div class="sub" style="margin-top:6px">ノートを書いた日・英語を練習した日も「続けた」になります。</div></div></div>';
  return h}
 /* ---- 夢 ---- */
-function dreamCard(){const dr=dream();return '<div class="card dream"><div class="lbl">★ 私の夢</div><div class="t">'+esc(dr.ja)+'</div><div class="en">'+esc(dr.en)+'</div><div class="row" style="margin-top:8px">'+spk(dr.en)+'<button class="btn sm" data-t="'+esc(dr.ja)+'" data-l="ja-JP" onclick="sayEl(this)">🔊 日本語</button>'+(D.seen[T()]?'<span class="tag">今日は確認済み ✓</span>':'<button class="btn sm sun" onclick="confirmDream()">声に出して確認した</button>')+'</div></div>'}
+function dreamCard(){const dr=dream();return '<div class="card dream"><div class="lbl">★ 私の夢</div><div class="t">'+esc(dr.ja)+'</div><div class="en">'+esc(dr.en)+'</div><div class="row" style="margin-top:8px">'+spk(dr.en)+''+(D.seen[T()]?'<span class="tag">今日は確認済み ✓</span>':'<button class="btn sm sun" onclick="confirmDream()">声に出して確認した</button>')+'</div></div>'}
 function showDream(){const dr=dream(),first=!D.dream.set;let h='<div class="ov" id="ov"><div class="card dream"><div class="lbl">★ 今日の夢</div>';
  if(first){h+='<div class="sub" style="margin:6px 0">はじめに、あなたの夢を書いてください。毎日ここに出ます（あとで変えられます）。下は仮の文です。</div><label class="f">夢（日本語）</label>'+ta('od1','dream','','ja',dr.ja,'',3)+'<label class="f">夢（英語・わからなければそのままでOK）</label>'+ta('od2','dream','','en',dr.en,'',3)+'<div class="row" style="margin-top:12px"><button class="btn pri" onclick="saveDreamFirst()">この夢で始める</button></div>'}
- else h+='<div class="big" style="margin:8px 0">'+esc(dr.ja)+'</div><div class="en">'+esc(dr.en)+'</div><div class="row" style="margin:12px 0 4px">'+spk(dr.en)+'<button class="btn sm" data-t="'+esc(dr.ja)+'" data-l="ja-JP" onclick="sayEl(this)">🔊 日本語</button></div><div class="sub">声に出して、今日も夢を確認しましょう。</div><div class="row" style="margin-top:12px"><button class="btn sun" onclick="confirmDream()">確認した ✓ 今日を始める</button></div>';
+ else h+='<div class="big" style="margin:8px 0">'+esc(dr.ja)+'</div><div class="en">'+esc(dr.en)+'</div><div class="row" style="margin:12px 0 4px">'+spk(dr.en)+'</div><div class="sub">声に出して、今日も夢を確認しましょう。</div><div class="row" style="margin-top:12px"><button class="btn sun" onclick="confirmDream()">確認した ✓ 今日を始める</button></div>';
  document.body.insertAdjacentHTML('beforeend',h+'</div></div>')}
 function confirmDream(){D.seen[T()]=true;persist();const o=document.getElementById('ov');if(o)o.remove();render()}
 function saveDreamFirst(){D.dream.set=true;if(!D.dream.ja)D.dream.ja=DREAM_DEFAULT.ja;if(!D.dream.en)D.dream.en=DREAM_DEFAULT.en;persist();const o=document.getElementById('ov');if(o)o.remove();showDream()}
