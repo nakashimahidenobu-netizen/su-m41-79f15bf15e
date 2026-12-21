@@ -94,6 +94,17 @@ const REG=[],COMPANY_OFF=[],MEET_T={},Y_DEF={},Y_REF={},P_REF={},M_DEF={},W_OLD=
 const NS='stu_',ED='student';const store={get(k,d=null){try{const v=localStorage.getItem(NS+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(NS+k,JSON.stringify(v));return true}catch(e){return false}}};
 const rawGet=k=>{try{return localStorage.getItem(NS+k)||''}catch(e){return ''}};
 const rawSet=(k,v)=>{try{localStorage.setItem(NS+k,v);return true}catch(e){return false}};
+/* ===== 場所法の写真（この端末のIndexedDBだけに保存） ===== */
+const PDB=()=>new Promise((ok,ng)=>{const q=indexedDB.open('stu_photos',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>ok(q.result);q.onerror=()=>ng(q.error)});
+async function pPut(id,v){const d=await PDB();return new Promise((ok,ng)=>{const t=d.transaction('p','readwrite');t.objectStore('p').put(v,id);t.oncomplete=ok;t.onerror=()=>ng(t.error)})}
+async function pGet(id){const d=await PDB();return new Promise(ok=>{const r=d.transaction('p').objectStore('p').get(id);r.onsuccess=()=>ok(r.result||null);r.onerror=()=>ok(null)})}
+async function pDel(id){try{const d=await PDB();d.transaction('p','readwrite').objectStore('p').delete(id)}catch(e){}}
+function shrink(file,max){return new Promise((ok,ng)=>{const im=new Image(),u=URL.createObjectURL(file);im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',0.78))};im.onerror=()=>ng(Error('画像を読めませんでした'));im.src=u})}
+async function addPhoto(id,inp){const f=inp.files&&inp.files[0];if(!f)return;try{await pPut(id,await shrink(f,960));render()}catch(e){alert('写真の保存に失敗：'+e.message)}}
+async function rmPhoto(id){await pDel(id);render()}
+async function hydrate(){for(const el of document.querySelectorAll('img[data-pid]')){const v=await pGet(el.dataset.pid);if(v){el.src=v;el.style.display='block'}}}
+function bigPhoto(el){if(!el.src)return;const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;display:flex;align-items:center;justify-content:center';o.onclick=()=>o.remove();o.innerHTML='<img src="'+el.src+'" style="max-width:100%;max-height:100%">';document.body.appendChild(o)}
+const photoUI=id=>'<img data-pid="'+id+'" onclick="bigPhoto(this)" style="display:none;width:100%;max-height:220px;object-fit:cover;border-radius:10px;margin-top:8px" alt="場所の写真">';
 const pad=n=>String(n).padStart(2,'0');
 const LD=s=>{const p=String(s).split('-').map(Number);return new Date(p[0],p[1]-1,p[2])};
 const FD=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -346,11 +357,12 @@ function pLearn(){const cd=curDay();if(S.pday==null||S.pday>cd)S.pday=cd;const n
   if(x.sound)h+='<div class="sub">音のつながり：'+esc(x.sound)+(x.sound_note?'（'+esc(x.sound_note)+'）':'')+'</div>';
   h+='<div class="row" style="margin-top:8px">'+spk(x.en)+spkSlow(x.en)+'<button class="btn sm" data-lbl="🎤 言ってみる" onclick="sayTry(this,\''+x.id+'\')">🎤 言ってみる</button><button class="btn sm '+(done?'on':'')+'" onclick="passItem(\''+x.id+'\')">'+(done?'✓ 言えた':'言えた')+'</button></div><div class="say" id="said-'+x.id+'" '+(S.said[x.id]?'':'style="display:none"')+'>'+(S.said[x.id]?'あなた：'+esc(S.said[x.id].t)+'<br>一致 '+S.said[x.id].sc+'%':'')+'</div></div>'});
  return h}
+const locPh=id=>photoUI('L'+id)+'<div class="row" style="margin-top:6px"><label class="btn sm" style="display:inline-flex;align-items:center">📷 場所の写真<input type="file" accept="image/*" style="display:none" onchange="addPhoto(\'L'+id+'\',this)"></label><button class="btn sm" onclick="rmPhoto(\'L'+id+'\')">写真を消す</button></div>';
 const hasLoc=x=>{const l=locOf(x);return l&&!/未設定|確認待ち/.test(l)};
 function nextLocCand(){const m=locMap();let best=null;allItems().forEach(x=>{const l=m[x.id]||x.location||'';const r=/(PLACEHOLDER)\s*No\.?\s*(\d+)/.exec(l);if(r){const k=Number(x.day)*10000+x.no;if(!best||Number(x.day)>best.day||(Number(x.day)===best.day&&(x.no||0)>=best.no))best={day:Number(x.day),no:x.no||0,ser:r[1].replace(/\s+/g,''),n:+r[2]}}});
  if(!best)return'';return best.n<10?best.ser+' No.'+(best.n+1):best.ser.replace(/\d+/,v=>(+v+10))+' No.1'}
-function locUI(x){if(hasLoc(x))return'<div class="loc">📍 '+esc(locOf(x))+' <button class="btn sm" onclick="S.locEdit=\''+x.id+'\';render()">直す</button></div>';
- if(S.locEdit!==x.id)return'<div class="loc">📍 場所は未登録 <button class="btn sm" onclick="S.locEdit=\''+x.id+'\';render()">場所を登録</button></div>';
+function locUI(x){if(hasLoc(x))return'<div class="loc">📍 '+esc(locOf(x))+' <button class="btn sm" onclick="S.locEdit=\''+x.id+'\';render()">直す</button>'+locPh(x.id)+'</div>';
+ if(S.locEdit!==x.id)return'<div class="loc">📍 場所は未登録 <button class="btn sm" onclick="S.locEdit=\''+x.id+'\';render()">場所を登録</button>'+locPh(x.id)+'</div>';
  const c=nextLocCand();
  return'<div class="loc"><label class="f">場所（例：玄関・キッチン）</label><input type="text" id="loc-'+x.id+'" value="" placeholder="'+(c?'候補の番号：'+c+'（地点名は原動画で確認）':'場所名を入力')+'">'+(c?'<div class="sub">次の番号の候補は「'+c+'」です。<b>未確認</b>の仮置きなので、地点名を確かめて入力してください。</div>':'')+'<div class="row" style="margin-top:6px"><button class="btn pri sm" onclick="saveLoc(\''+x.id+'\')">保存</button><button class="btn sm" onclick="S.locEdit=null;render()">やめる</button></div></div>'}
 function saveLoc(id){const v=(document.getElementById('loc-'+id)||{}).value;if(!v||!v.trim())return flash('場所を入力してください');const m=locMap();m[id]=v.trim();store.set('su31_loc',m);S.locEdit=null;flash('場所を登録しました');render()}
@@ -473,7 +485,7 @@ function render(){const y=window.scrollY;if(rec){try{rec.stop()}catch(e){}rec=nu
  const body={today:vToday,goals:vGoals,note:vNote,practice:vPractice,other:vOther}[S.tab]();
  document.getElementById('app').innerHTML=header()+'<div class="wrap">'+body+'</div>'+nav();
  if(S.tab==='other')listSentences();
- window.scrollTo(0,y)}
+ window.scrollTo(0,y);hydrate()}
 function go(t){S.tab=t;if(t==='goals'&&!S.sel.p)initSel();if(t==='note'&&!S.noteDate)S.noteDate=T();render();scrollTo(0,0)}
 
 /* ================= v49 アプリ化（ホーム画面・オフライン・保存の保護・バックアップの声かけ） ================= */
