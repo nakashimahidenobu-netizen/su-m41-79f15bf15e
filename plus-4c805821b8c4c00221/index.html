@@ -32,6 +32,17 @@ const DATA={"days":[{"day":1,"scenes":["あいさつ"],"items":[{"ja":"おはよ
 /* ===== 基本 ===== */
 const NS='sp_';
 const store={get(k,d){try{const v=localStorage.getItem(NS+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(NS+k,JSON.stringify(v));return true}catch(e){return false}}};
+/* ===== 写真（この端末のIndexedDBに保存。外へは送らない） ===== */
+const PDB=()=>new Promise((ok,ng)=>{const q=indexedDB.open('sp_photos',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>ok(q.result);q.onerror=()=>ng(q.error)});
+async function pPut(id,v){const d=await PDB();return new Promise((ok,ng)=>{const t=d.transaction('p','readwrite');t.objectStore('p').put(v,id);t.oncomplete=ok;t.onerror=()=>ng(t.error)})}
+async function pGet(id){const d=await PDB();return new Promise(ok=>{const r=d.transaction('p').objectStore('p').get(id);r.onsuccess=()=>ok(r.result||null);r.onerror=()=>ok(null)})}
+async function pDel(id){try{const d=await PDB();d.transaction('p','readwrite').objectStore('p').delete(id)}catch(e){}}
+function shrink(file,max){return new Promise((ok,ng)=>{const im=new Image(),u=URL.createObjectURL(file);im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',0.78))};im.onerror=()=>ng(Error('画像を読めませんでした'));im.src=u})}
+async function addPhoto(id,inp){const f=inp.files&&inp.files[0];if(!f)return;try{await pPut(id,await shrink(f,960));flash('写真を保存しました');render()}catch(e){flash('写真の保存に失敗：'+e.message)}}
+async function rmPhoto(id){await pDel(id);render()}
+async function hydrate(){const im=document.querySelectorAll('img[data-pid]');for(const el of im){const v=await pGet(el.dataset.pid);if(v){el.src=v;el.style.display='block'}}}
+function bigPhoto(el){if(!el.src)return;const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:20;display:flex;align-items:center;justify-content:center';o.onclick=()=>o.remove();o.innerHTML='<img src="'+el.src+'" style="max-width:100%;max-height:100%">';document.body.appendChild(o)}
+const photoUI=id=>'<img data-pid="'+id+'" onclick="bigPhoto(this)" style="display:none;width:100%;max-height:220px;object-fit:cover;border-radius:10px;margin-top:8px" alt="場所の写真">';
 const pad=n=>String(n).padStart(2,'0');
 const T=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -69,7 +80,7 @@ function addPick(){const g=id=>document.getElementById(id).value.trim(),ja=g('pj
  if(!ja||!en)return flash('日本語と英語を入れてください');if(a.filter(p=>p.date===t).length>=3)return flash('今日の場所法は3文までです');
  a.push({id:'P'+Date.now(),date:t,ref:'',ja,en,loc});store.set('pick',a);render()}
 function setLoc(id,v){const a=picks(),p=a.find(x=>x.id===id);if(p){p.loc=v.trim();store.set('pick',a)}}
-function delPick(id){store.set('pick',picks().filter(p=>p.id!==id));render()}
+function delPick(id){store.set('pick',picks().filter(p=>p.id!==id));pDel(id);render()}
 function go(t){S.tab=t;render();scrollTo(0,0)}
 /* ===== 画面 ===== */
 function head(){const p=ptr();return '<header><div class="in"><b>SpeakUp 英語プラス</b><span class="pill">'+p.round+'周目 ・ Day'+absDay(p)+'</span></div></header>'}
@@ -80,13 +91,13 @@ function vToday(){const p=ptr(),d=DATA.days[absDay(p)-1],t=T(),pk=picksOn(t),dn=
  d.items.forEach((x,i)=>{const ref=absDay(p)+':'+i,on=pk.some(q=>q.ref===ref);
   h+='<div class="card"><div class="sub">'+(i+1)+' / 10</div><div class="ja">'+esc(x.ja)+'</div><div class="en">'+esc(x.en)+'</div><div class="row" style="margin-top:8px">'+spk(x.en)+'<button class="btn sm '+(on?'on':'')+'" onclick="togglePick(\''+ref+'\')">'+(on?'★ 場所法に選んだ':'☆ 場所法に選ぶ')+'</button></div></div>'});
  h+='<button class="btn pri" style="width:100%;margin-top:6px" onclick="finishDay()">'+(dn?'✓ 今日の10文を終えた（取り消す）':'今日の10文を終えた → 次の日へ')+'</button>';return h}
-function pkItem(p){return '<div class="card hl"><div class="sub">📍 場所法</div><div class="ja">'+esc(p.ja)+'</div><div class="en">'+esc(p.en)+'</div><label class="f">貼った場所（例：玄関のドア）</label><input type="text" value="'+esc(p.loc||'')+'" onchange="setLoc(\''+p.id+'\',this.value)" placeholder="どこに貼ったか"><div class="row" style="margin-top:8px">'+spk(p.en)+'<button class="btn sm" onclick="delPick(\''+p.id+'\')">外す</button></div></div>'}
+function pkItem(p){return '<div class="card hl"><div class="sub">📍 場所法</div><div class="ja">'+esc(p.ja)+'</div><div class="en">'+esc(p.en)+'</div><label class="f">貼った場所（例：玄関のドア）</label><input type="text" value="'+esc(p.loc||'')+'" onchange="setLoc(\''+p.id+'\',this.value)" placeholder="どこに貼ったか">'+photoUI(p.id)+'<div class="row" style="margin-top:8px">'+spk(p.en)+'<label class="btn sm" style="display:inline-flex;align-items:center">📷 写真<input type="file" accept="image/*" style="display:none" onchange="addPhoto(\''+p.id+'\',this)"></label><button class="btn sm" onclick="rmPhoto(\''+p.id+'\')">写真を消す</button><button class="btn sm" onclick="delPick(\''+p.id+'\')">外す</button></div></div>'}
 function vPick(){const t=T(),a=picksOn(t);
  let h='<div class="card"><div class="row sp"><b>📍 今日の場所法3文</b><span class="sub">'+mdw(t)+' ・ '+a.length+' / 3</span></div><div class="sub" style="margin-top:6px">10文の中から、特に覚えたい3文を選びます。頭の中の「場所」に貼って、あとで場所を辿って思い出します。</div></div>';
  if(!a.length)h+='<div class="card sub">まだ選んでいません。「今日」の画面で ☆ を押します。</div>';a.forEach(p=>h+=pkItem(p));
  h+='<details class="card"><summary>➕ 自由に足す</summary><label class="f">日本語</label><input type="text" id="pja"><label class="f">英語</label><input type="text" id="pen"><label class="f">場所（任意）</label><input type="text" id="ploc"><button class="btn pri" style="margin-top:8px" onclick="addPick()">今日の場所法に入れる</button></details>';
  const all=picks().filter(p=>p.date!==t),ds=[...new Set(all.map(p=>p.date))].sort().reverse().slice(0,30);
- if(ds.length){h+='<details class="card"><summary>これまでの場所法（'+all.length+'文）</summary>';ds.forEach(dd=>{h+='<div class="sub" style="margin-top:8px"><b>'+esc(mdw(dd))+'</b></div>';all.filter(p=>p.date===dd).forEach(p=>{h+='<div style="margin:4px 0"><div class="en" style="font-size:1rem">'+esc(p.en)+'</div><div class="sub">'+esc(p.ja)+(p.loc?' ・ 📍'+esc(p.loc):'')+'</div></div>'})});h+='</details>'}
+ if(ds.length){h+='<details class="card"><summary>これまでの場所法（'+all.length+'文）</summary>';ds.forEach(dd=>{h+='<div class="sub" style="margin-top:8px"><b>'+esc(mdw(dd))+'</b></div>';all.filter(p=>p.date===dd).forEach(p=>{h+='<div style="margin:4px 0"><div class="en" style="font-size:1rem">'+esc(p.en)+'</div><div class="sub">'+esc(p.ja)+(p.loc?' ・ 📍'+esc(p.loc):'')+'</div>'+photoUI(p.id)+'</div>'})});h+='</details>'}
  return h}
 function vRecord(){const m=doneMap();let h='<h2 style="margin:8px 0">学習の記録</h2>';
  [1,2,3].filter(y=>yMax(y)>0).forEach(y=>[1,2,3].forEach(r=>{const pre=y>1?'y'+y+'-':'',n=Object.keys(m).filter(k=>y>1?k.startsWith(pre+r+'-'):/^\d-/.test(k)&&k.startsWith(r+'-')).length;h+='<div class="card"><div class="row sp"><b>'+y+'年目 '+r+'周目</b><span class="sub">'+n+' / 100日</span></div><div class="bar"><i style="width:'+n+'%"></i></div></div>'}));
@@ -95,9 +106,9 @@ function vRecord(){const m=doneMap();let h='<h2 style="margin:8px 0">学習の�
 function exportAll(){const o={app:'speakup-english-plus',ver:1,storage:{}};for(const k of ['ptr','done','pick'])o.storage[k]=store.get(k,null);
  const b=new Blob([JSON.stringify(o)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='speakup-plus-backup-'+T()+'.json';a.click()}
 function importAll(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(o.app!=='speakup-english-plus')throw Error('このアプリの記録ではありません');for(const k of ['ptr','done','pick'])if(o.storage[k]!=null)store.set(k,o.storage[k]);flash('記録を読み込みました');render()}catch(e){flash('失敗：'+e.message)}};r.readAsText(f)}
-function vSet(){return '<h2 style="margin:8px 0">設定</h2><div class="card"><b>記録の書き出し・読み込み</b><div class="sub" style="margin:6px 0">機種変更や別の端末に移すときに使います。</div><div class="row"><button class="btn" onclick="exportAll()">書き出す</button></div><label class="f">読み込む</label><input type="file" accept=".json,application/json" onchange="importAll(this)"></div><div class="card"><b>このアプリについて</b><div class="sub">版：2年目あり（Day101〜120）</div><div class="sub" style="margin-top:6px">1日10文×100日を3周して、基礎の英語を体に入れます。すべて新しく書き下ろした文です。</div></div>'}
+function vSet(){return '<h2 style="margin:8px 0">設定</h2><div class="card"><b>記録の書き出し・読み込み</b><div class="sub" style="margin:6px 0">機種変更や別の端末に移すときに使います。</div><div class="row"><button class="btn" onclick="exportAll()">書き出す</button></div><label class="f">読み込む</label><input type="file" accept=".json,application/json" onchange="importAll(this)"></div><div class="card"><b>このアプリについて</b><div class="sub">版：2年目あり（Day101〜120）・場所法の写真</div><div class="sub" style="margin-top:6px">1日10文×100日を3周して、基礎の英語を体に入れます。すべて新しく書き下ろした文です。</div></div>'}
 function nav(){const t=[['today','🏠','今日'],['pick','📍','場所法'],['record','📈','記録'],['set','⚙️','設定']];return '<nav><div>'+t.map(x=>'<button class="'+(S.tab===x[0]?'on':'')+'" onclick="go(\''+x[0]+'\')"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div></nav>'}
-function render(){const y=window.scrollY;const b={today:vToday,pick:vPick,record:vRecord,set:vSet}[S.tab]();document.getElementById('app').innerHTML=head()+'<div class="wrap">'+b+'</div>'+nav();window.scrollTo(0,y)}
+function render(){const y=window.scrollY;const b={today:vToday,pick:vPick,record:vRecord,set:vSet}[S.tab]();document.getElementById('app').innerHTML=head()+'<div class="wrap">'+b+'</div>'+nav();window.scrollTo(0,y);hydrate()}
 render();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
