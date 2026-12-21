@@ -254,7 +254,8 @@ function cascade(from,keepToday){const s=S.sel,t=T();
 /* ---- 音声 ---- */
 /* ===== 読み上げの声（女性／男性の切り替え。声は端末に入っているものから選ぶ）===== */
 const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|iom|rjs|\bman\b/i;
-function enVoices(){try{const vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang));const us=vs.filter(v=>/^en[-_]US/i.test(v.lang));return us.length?us:vs}catch(e){return[]}}
+const VERTAG='個人用 v13';
+function enVoices(){try{const vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang));return vs.filter(v=>/^en[-_]US/i.test(v.lang)).concat(vs.filter(v=>!/^en[-_]US/i.test(v.lang)))}catch(e){return[]}}
 const vtxt=v=>v.name+' '+v.voiceURI;
 function voiceFor(g){const vs=enVoices();if(!vs.length)return null;const key=g==='m'?'vm':'vf',a=store.get(key,'');
  if(a){const f=vs.find(v=>v.voiceURI===a);if(f)return f}
@@ -265,12 +266,12 @@ function applyVoice(u){const g=store.get('vg','f'),vs=enVoices(),f=voiceFor('f')
  if(v){u.voice=v;u.lang=v.lang}
  const same=!f||!m||f.voiceURI===m.voiceURI,unsure=!voiceFor(g);
  if(!v||same||unsure)u.pitch=g==='m'?0.7:1.35}
-function setGender(g){store.set('vg',g);flash(g==='m'?'男性の声にしました':'女性の声にしました');try{say('Hello. I want to share my dream with people around the world.')}catch(e){}render()}
+function setGender(g){store.set('vg',g);const f=voiceFor('f'),m=voiceFor('m');if(!f||!m||f.voiceURI===m.voiceURI){S.vopen=true;flash('この端末は男女の声を自動で見分けられません。「声を選びなおす」で、聞いて決めてください')}else flash(g==='m'?'男性の声にしました':'女性の声にしました');try{say('Hello. I want to share my dream with people around the world.')}catch(e){}render()}
 function assignVoice(uri,g){store.set(g==='m'?'vm':'vf',uri);store.set('vg',g);flash((g==='m'?'男性':'女性')+'の声に設定しました');render()}
 function tryVoice(uri){try{speechSynthesis.cancel();const v=enVoices().find(x=>x.voiceURI===uri),u=new SpeechSynthesisUtterance('Hello. I want to share my dream with people around the world.');if(v){u.voice=v;u.lang=v.lang}speechSynthesis.speak(u)}catch(e){flash('再生できません')}}
 function voiceUI(){const vs=enVoices(),g=store.get('vg','f'),fa=store.get('vf',''),ma=store.get('vm','');
- return '<div class="card" style="margin:8px 0"><b>🔊 読み上げの声（英語）</b><div class="sub" style="margin:6px 0">ボタンで、女性の声と男性の声を切り替えます。</div><div class="row" style="margin-bottom:8px"><button class="btn sm '+(g==='f'?'on':'')+'" onclick="setGender(\'f\')">👩 女性の声</button><button class="btn sm '+(g==='m'?'on':'')+'" onclick="setGender(\'m\')">👨 男性の声</button></div>'
- +'<details><summary class="sub">声を選びなおす（切り替わらないときはここ）</summary><div class="sub" style="margin:6px 0">この端末に入っている声です。▶で聞いて、「女性に」「男性に」を押すと、ボタンの声が決まります。</div>'
+ return '<div class="card" style="margin:8px 0"><b>🔊 読み上げの声（英語）</b><div class="sub" style="margin:6px 0">ボタンで、女性の声と男性の声を切り替えます。（この端末の英語の声：'+vs.length+'種類 ・ 画面の版：'+VERTAG+'）</div><div class="row" style="margin-bottom:8px"><button class="btn sm '+(g==='f'?'on':'')+'" onclick="setGender(\'f\')">👩 女性の声</button><button class="btn sm '+(g==='m'?'on':'')+'" onclick="setGender(\'m\')">👨 男性の声</button></div>'
+ +'<details '+(S.vopen?'open':'')+' ontoggle="S.vopen=this.open"><summary class="sub">声を選びなおす（切り替わらないときはここ）</summary><div class="sub" style="margin:6px 0">この端末に入っている声です。▶で聞いて、「女性に」「男性に」を押すと、ボタンの声が決まります。</div>'
  +(vs.length?vs.map((v,i)=>'<div class="row" style="margin:6px 0;border-top:1px solid var(--line);padding-top:6px"><span class="sub" style="flex:1 1 100%">声'+(i+1)+'：'+esc(v.name)+(v.voiceURI===fa?' ［女性に設定中］':'')+(v.voiceURI===ma?' ［男性に設定中］':'')+'</span><button class="btn sm" onclick="tryVoice(\''+esc(v.voiceURI)+'\')">▶ 聞く</button><button class="btn sm" onclick="assignVoice(\''+esc(v.voiceURI)+'\',\'f\')">女性に</button><button class="btn sm" onclick="assignVoice(\''+esc(v.voiceURI)+'\',\'m\')">男性に</button></div>').join(''):'<div class="sub">この端末では、声の一覧を取り出せません。上のボタンは、声の高さで切り替わります。</div>')+'</details></div>'}
 try{speechSynthesis.onvoiceschanged=()=>{const a=document.activeElement&&document.activeElement.tagName;if((S.tab==='other'||S.tab==='set')&&a!=='INPUT'&&a!=='TEXTAREA'&&a!=='SELECT')render()}}catch(e){}
 function say(text,lang,rate){try{if(!window.speechSynthesis)return flash('この端末は音声読み上げに未対応です');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang||'en-US';applyVoice(u);u.rate=rate||0.9;speechSynthesis.speak(u)}catch(e){flash('音声を再生できません')}}
