@@ -2,7 +2,7 @@
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#06101f">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>SpeakUp E-Plus+</title>
+<title>SpeakUp E-Plus+♡</title>
 <style>
 :root{--bg:#06101f;--card:#0d1d35;--line:#1d3555;--tx:#eaf1fb;--sub:#8fa6c4;--sun:#f0b84b;--ok:#3ecf8e;--ac:#4aa8ff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;line-height:1.6;padding-bottom:80px}
@@ -55,7 +55,7 @@ const mdw=s=>{const[y,m,d]=s.split('-').map(Number);return m+'/'+d+'('+wk[new Da
 let ft=null;function flash(m){let el=document.getElementById('flash');if(!el){el=document.createElement('div');el.id='flash';el.className='flash';document.body.appendChild(el)}el.textContent=m;el.style.display='block';clearTimeout(ft);ft=setTimeout(()=>el.style.display='none',2600)}
 /* ===== 読み上げの声（女性／男性の切り替え。声は端末に入っているものから選ぶ）===== */
 const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|iom|rjs|\bman\b/i;
-const VERTAG='E-Plus+ v9';
+const VERTAG='E-Plus+♡ v9';
 function enVoices(){try{const vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang));return vs.filter(v=>/^en[-_]US/i.test(v.lang)).concat(vs.filter(v=>!/^en[-_]US/i.test(v.lang)))}catch(e){return[]}}
 const vtxt=v=>v.name+' '+v.voiceURI;
 function voiceFor(g){const vs=enVoices();if(!vs.length)return null;const key=g==='m'?'vm':'vf',a=store.get(key,'');
@@ -109,7 +109,7 @@ function setLoc(id,v){const a=picks(),p=a.find(x=>x.id===id);if(p){p.loc=v.trim(
 function delPick(id){store.set('pick',picks().filter(p=>p.id!==id));pDel(id);render()}
 function go(t){S.tab=t;render();scrollTo(0,0)}
 /* ===== 画面 ===== */
-function head(){const p=ptr();return '<header><div class="in"><b>SpeakUp E-Plus+</b><span class="pill">'+p.round+'周目 ・ Day'+absDay(p)+'</span></div></header>'}
+function head(){const p=ptr();return '<header><div class="in"><b>SpeakUp E-Plus+♡</b><span class="pill">'+p.round+'周目 ・ Day'+absDay(p)+'</span></div></header>'}
 function chips(){const p=ptr();let y='';if(DATA.days.length>100)y='<div class="chips">'+[1,2,3].filter(v=>yMax(v)>0).map(v=>'<button class="chip '+(p.year===v?'on':'')+'" onclick="year('+v+')">'+v+'年目</button>').join('')+'</div>';return y+'<div class="chips">'+[1,2,3].map(r=>'<button class="chip '+(p.round===r?'on':'')+'" onclick="round('+r+')">'+r+'周目</button>').join('')+'</div>'}
 function voiceMini(){const g=store.get('vg','f');return '<div class="row" style="justify-content:flex-end;margin:2px 0 6px"><span class="sub">読み上げの声</span><button class="btn sm '+(g==='f'?'on':'')+'" onclick="setGender(\'f\')">👩 女性</button><button class="btn sm '+(g==='m'?'on':'')+'" onclick="setGender(\'m\')">👨 男性</button></div>'}
 function vToday(){const p=ptr(),d=DATA.days[absDay(p)-1],t=T(),pk=picksOn(t),dn=!!doneMap()[dk(p,p.day)];
