@@ -510,7 +510,7 @@ function nav(){const t=[['today','🏠','今日'],['goals','🧭','目標'],['no
 /* ===== 基礎英文10文（1年目）・場所法3文 ===== */
 let Y1=null;
 function y1load(){try{const r=localStorage.getItem(NS+'su60_y1plan');if(r){Y1=JSON.parse(r);return}}catch(e){}
- fetch('y1.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&j.days){Y1=j;render()}}).catch(()=>{})}
+ fetch('y1.json?v=2',{cache:'reload'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&j.days){Y1=j;render()}}).catch(()=>{})}
 function y1import(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);if(!j.days||!j.days.length)throw Error('基礎英文の形式ではありません');localStorage.setItem(NS+'su60_y1plan',JSON.stringify(j));Y1=j;flash('基礎英文 '+j.days.reduce((a,d)=>a+d.items.length,0)+'文を読み込みました');render()}catch(e){flash('失敗：'+e.message)}};r.readAsText(f)}
 const y1ptr=()=>Object.assign({day:1,round:1},store.get('su31_y1ptr',{}));
 function y1set(o){store.set('su31_y1ptr',Object.assign(y1ptr(),o));render()}
