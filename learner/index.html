@@ -255,12 +255,12 @@ function dayGoal(date){const n=WDI[date]||0,items=n?itemsOfDay(n):[],vis=items.f
  h+='<div><div class="k">② 手順 <span class="sub">今日やること</span></div>';
  if(steps.length){h+='<div class="sub">声に出せたらチェック（詳しい練習は「練習」タブ）</div>';steps.forEach(x=>{h+='<label class="chk"><input type="checkbox" '+((d.items||{})[x.id]?'checked ':'')+'onchange="toggleItem(\''+date+'\',\''+x.id+'\')"><div style="flex:1"><div>'+esc(x.ja)+'</div><div class="en">'+chunks(x)+'</div></div>'+spk(x.en)+'</label>'})}
  else if(!n)h+='<div class="sub">この日は休息日です。英文は出しません。</div>';
- else h+='<div class="sub">この日の言葉はまだ用意されていません。</div>';
+ else h+='<div class="sub">この日の手順は、下に自分の言葉で書きます。</div>';
  h+='<label class="f">今日やること（自分の言葉で）</label>'+ta('ds'+date,'dayf',date,'steps',d.steps,'例：朝に夢を声に出す／2文を言う／感謝を1つ書く',3)+'</div>';
  h+='<div><div class="k">③ 継続 <span class="sub">続けられたか</span></div><div class="row sp" style="margin:6px 0"><span>🔥 <b>'+sk+'</b> 日つづいています</span><button class="btn sm '+(d.kept?'on':'')+'" onclick="toggleKept(\''+date+'\')">'+(d.kept?'✓ 今日も続けた':'今日も続けた')+'</button></div>'+weekDots(date)+'<div class="sub" style="margin-top:6px">ノートを書いた日・英語を練習した日も「続けた」になります。</div></div></div>';
  return h}
 /* ---- 夢 ---- */
-function dreamCard(){const dr=dream();return '<div class="card dream"><div class="lbl">★ 私の夢</div><div class="t">'+esc(dr.ja)+'</div><div class="en">'+esc(dr.en)+'</div><div class="row" style="margin-top:8px">'+spk(dr.en)+''+(D.seen[T()]?'<span class="tag">今日は確認済み ✓</span>':'<button class="btn sm sun" onclick="confirmDream()">声に出して確認した</button>')+'</div></div>'}
+function dreamCard(){const dr=dream();return '<div class="card dream"><div class="lbl">★ 私の夢</div><div class="t">'+esc(dr.ja)+'</div><div class="en">'+esc(dr.en)+'</div><div class="row" style="margin-top:8px">'+(String(dr.en||'').trim()?spk(dr.en):'')+''+(D.seen[T()]?'<span class="tag">今日は確認済み ✓</span>':'<button class="btn sm sun" onclick="confirmDream()">声に出して確認した</button>')+'</div></div>'}
 function showDream(){const dr=dream(),first=!D.dream.set;let h='<div class="ov" id="ov"><div class="card dream"><div class="lbl">★ 今日の夢</div>';
  if(first){h+='<div class="sub" style="margin:6px 0">はじめに、あなたの夢を書いてください。毎日ここに出ます（あとで変えられます）。</div><label class="f">夢（日本語）</label>'+ta('od1','dream','','ja',dr.ja,'',3)+'<label class="f">夢（英語・わからなければそのままでOK）</label>'+ta('od2','dream','','en',dr.en,'',3)+'<div class="row" style="margin-top:12px"><button class="btn pri" onclick="saveDreamFirst()">この夢で始める</button></div>'}
  else h+='<div class="big" style="margin:8px 0">'+esc(dr.ja)+'</div><div class="en">'+esc(dr.en)+'</div><div class="row" style="margin:12px 0 4px">'+spk(dr.en)+'</div><div class="sub">声に出して、今日も夢を確認しましょう。</div><div class="row" style="margin-top:12px"><button class="btn sun" onclick="confirmDream()">確認した ✓ 今日を始める</button></div>';
