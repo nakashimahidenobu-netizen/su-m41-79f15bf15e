@@ -113,7 +113,7 @@ function head(){const p=ptr();return '<header><div class="in"><b>SpeakUp 英語�
 function chips(){const p=ptr();let y='';if(DATA.days.length>100)y='<div class="chips">'+[1,2,3].filter(v=>yMax(v)>0).map(v=>'<button class="chip '+(p.year===v?'on':'')+'" onclick="year('+v+')">'+v+'年目</button>').join('')+'</div>';return y+'<div class="chips">'+[1,2,3].map(r=>'<button class="chip '+(p.round===r?'on':'')+'" onclick="round('+r+')">'+r+'周目</button>').join('')+'</div>'}
 function voiceMini(){const g=store.get('vg','f');return '<div class="row" style="justify-content:flex-end;margin:2px 0 6px"><span class="sub">読み上げの声</span><button class="btn sm '+(g==='f'?'on':'')+'" onclick="setGender(\'f\')">👩 女性</button><button class="btn sm '+(g==='m'?'on':'')+'" onclick="setGender(\'m\')">👨 男性</button></div>'}
 function vToday(){const p=ptr(),d=DATA.days[absDay(p)-1],t=T(),pk=picksOn(t),dn=!!doneMap()[dk(p,p.day)];
- let h=voiceMini()+chips();
+ let h=chips();
  h+='<div class="card"><div class="row sp"><button class="btn sm" onclick="step(-1)">◀</button><b>基礎10文 Day'+absDay(p)+' / '+(p.year*100)+'</b><button class="btn sm" onclick="step(1)">▶</button></div><div class="sub" style="text-align:center;margin-top:4px">'+esc(d.scenes.join(' ・ '))+'</div><div class="sub" style="text-align:center">声に出して読もう。☆で「場所法」に貼る3文を選びます（今日 '+pk.length+' / 3）</div></div>';
  d.items.forEach((x,i)=>{const ref=absDay(p)+':'+i,on=pk.some(q=>q.ref===ref);
   h+='<div class="card"><div class="sub">'+(i+1)+' / 10</div><div class="ja">'+esc(x.ja)+'</div><div class="en">'+esc(x.en)+'</div><div class="row" style="margin-top:8px">'+spk(x.en)+'<button class="btn sm '+(on?'on':'')+'" onclick="togglePick(\''+ref+'\')">'+(on?'★ 場所法に選んだ':'☆ 場所法に選ぶ')+'</button></div></div>'});

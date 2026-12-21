@@ -368,7 +368,7 @@ function queue(kind){const t=T(),lim=(kind==='recall'?settings().dailyReview:5)+
 function pm(m){S.pm=m;S.rq=null;S.tq=null;S.show=false;S.tshow=false;if(m==='speak'&&!S.sp.ja&&S.sp.topic==='dream')S.sp.ja=dream().ja;render()}
 function voiceMini(){const g=store.get('vg','f');return '<div class="row" style="justify-content:flex-end;margin:2px 0 6px"><span class="sub">読み上げの声</span><button class="btn sm '+(g==='f'?'on':'')+'" onclick="setGender(\'f\')">👩 女性</button><button class="btn sm '+(g==='m'?'on':'')+'" onclick="setGender(\'m\')">👨 男性</button></div>'}
 function vPractice(){const modes=[['learn','今日の言葉'],['review','復習'],['talk','会話'],['speak','話す']];
- let h=chipsRow(modes,S.pm,'pm')+voiceMini();
+ let h=chipsRow(modes,S.pm,'pm');
  if(S.pm==='learn')h+=pLearn();else if(S.pm==='review')h+=pReview();else if(S.pm==='talk')h+=pTalk();else h+=pSpeak();
  return h}
 function pLearn(){const cd=curDay();if(S.pday==null||S.pday>cd)S.pday=cd;const n=S.pday,items=itemsOfDay(n);
