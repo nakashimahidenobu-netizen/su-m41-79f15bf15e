@@ -234,7 +234,7 @@ function dayGoal(date){const n=WDI[date]||0,items=n?itemsOfDay(n):[],vis=items.f
  h+='<div><div class="k">② 手順 <span class="sub">今日やること</span></div>';
  if(steps.length){h+='<div class="sub">声に出せたらチェック（詳しい練習は「練習」タブ）</div>';steps.forEach(x=>{h+='<label class="chk"><input type="checkbox" '+((d.items||{})[x.id]?'checked ':'')+'onchange="toggleItem(\''+date+'\',\''+x.id+'\')"><div style="flex:1"><div>'+esc(x.ja)+'</div><div class="en">'+chunks(x)+'</div></div>'+spk(x.en)+'</label>'})}
  else if(!n)h+='<div class="sub">この日は休息日です。英文は出しません。</div>';
- else h+='<div class="sub">この日の英文はまだ用意されていません。</div>';
+ else h+='<div class="sub">この日の言葉はまだ用意されていません。</div>';
  h+='<label class="f">今日やること（自分の言葉で）</label>'+ta('ds'+date,'dayf',date,'steps',d.steps,'例：朝に夢を声に出す／2文を言う／感謝を1つ書く',3)+'</div>';
  h+='<div><div class="k">③ 継続 <span class="sub">続けられたか</span></div><div class="row sp" style="margin:6px 0"><span>🔥 <b>'+sk+'</b> 日つづいています</span><button class="btn sm '+(d.kept?'on':'')+'" onclick="toggleKept(\''+date+'\')">'+(d.kept?'✓ 今日も続けた':'今日も続けた')+'</button></div>'+weekDots(date)+'<div class="sub" style="margin-top:6px">ノートを書いた日・英語を練習した日も「続けた」になります。</div></div></div>';
  return h}
@@ -250,11 +250,11 @@ function saveDreamFirst(){if(!(D.dream.ja||'').trim())return flash('夢を日本
 function vToday(){const t=T(),n=curDay(),w=weekN(t),p=projOfDay(n),rest=!isWork(t);
  let h=installCard()+backupRemind()+dreamCard();
  h+='<div class="card"><div class="row sp"><h3 style="margin:0">今日の目標</h3><span class="sub">'+mdw(t)+(rest?'':' ・ Day'+n)+' ・ 第'+w+'週</span></div>';
- if(rest)h+='<div class="say">今日は休息日（稼働日ではありません）。英文はお休みです。感謝ノートだけ書けます。</div>';
+ if(rest)h+='<div class="say">今日は休息日（稼働日ではありません）。練習はお休みです。感謝ノートだけ書けます。</div>';
  const g=goalOf('W:'+w);
  if(g)h+='<div class="sub" style="margin-top:8px">今週の目標：'+esc(g)+'</div>';
  h+=dayGoal(t)+'</div>';
- h+='<div class="row"><button class="btn pri" style="flex:1" onclick="go(\'practice\')">🗣 英語を練習する</button><button class="btn pri" style="flex:1" onclick="go(\'note\')">📓 ノートを書く</button></div>';
+ h+='<div class="row"><button class="btn pri" style="flex:1" onclick="go(\'practice\')">🗣 言葉を場所に置いて話す</button><button class="btn pri" style="flex:1" onclick="go(\'note\')">📓 ノートを書く</button></div>';
  h+='<div class="row" style="margin-top:8px"><button class="btn" style="flex:1" onclick="goalAt(\''+t+'\')">🧭 目標の流れを見る</button></div>';
  return h}
 /* ================= 目標 ================= */
@@ -315,7 +315,7 @@ function vGoals(){const s=S.sel;if(!s.p)initSel();const t=T(),n=curDay();
  return h}
 const pickY=v=>pick('y',v),pickP=v=>pick('p',v),pickM=v=>pick('m',v),pickW=v=>pick('w',v),pickD=v=>pick('d',v);
 /* ================= 感謝ノート ================= */
-const NF=[['did','🌱 今日やったこと','例：和白干潟を歩いた／英文を2つ言えた'],['thanks','🙏 今日のありがとう（感謝の一言）','例：朝の潮風と、話を聞いてくれた家族にありがとう'],['praise','🌟 自分を褒める言葉','例：忙しい中でも続けられた自分、えらい'],['idea','💡 思いついたこと・ひらめき','例：夢の言葉を玄関に貼ったら、毎朝思い出せそう'],['good','👍 振り返って良かった点','うまくいったこと・続けられたこと'],['bad','🔧 振り返って悪かった点（次に活かすこと）','うまくいかなかったこと・次に変えること']];
+const NF=[['did','🌱 今日やったこと','例：和白干潟を歩いた／夢を人に1分話せた'],['thanks','🙏 今日のありがとう（感謝の一言）','例：朝の潮風と、話を聞いてくれた家族にありがとう'],['praise','🌟 自分を褒める言葉','例：忙しい中でも続けられた自分、えらい'],['idea','💡 思いついたこと・ひらめき','例：夢の言葉を玄関に貼ったら、毎朝思い出せそう'],['good','👍 振り返って良かった点','うまくいったこと・続けられたこと'],['bad','🔧 振り返って悪かった点（次に活かすこと）','うまくいかなかったこと・次に変えること']];
 const NF3=[['mem_feel','🧠 記憶術を使った感想','例：夢の言葉を場所に置いたら、思い出しやすくなった'],['mem_use','🛠 記憶術をどう活用したか','例：朝の散歩道に、今日の目標を3つ置いて歩いた'],['mem_grow','🌱 記憶術で自分がどう成長したか','例：人前で、自分の夢をメモなしで話せた']];
 const NFALL=NF.concat(NF3);
 function legacyNote(date){const out=[];const raw=rawGet('gratitude_note:'+date);if(raw&&!(D.notes[date]||{}).thanks)out.push(['旧：感謝ノート',raw]);
@@ -336,7 +336,7 @@ function vNote(){const d=S.noteDate,t=T(),n=(D.notes[d]||{});
  h+=keys.length?keys.map(k=>'<button class="hist" onclick="S.noteDate=\''+k+'\';render();scrollTo(0,0)"><b>'+mdw(k)+'</b> <small>'+esc((D.notes[k].thanks||D.notes[k].did||D.notes[k].praise||D.notes[k].idea||D.notes[k].mem_feel||D.notes[k].mem_use||D.notes[k].mem_grow||'').slice(0,40))+'</small></button>').join(''):'<div class="sub" style="padding:12px 0">まだ記録がありません。まず1行、今日のありがとうを書いてみましょう。</div>';
  return h+'</div>'}
 function noteMove(k){let d=addD(S.noteDate,k);if(d>T())return;S.noteDate=d;render()}
-function fillDid(){const d=S.noteDate,dd=D.day[d]||{},its=itemsOfDay(WDI[d]).filter(x=>!isVisionCat(x)&&(dd.items||{})[x.id]);const lines=its.map(x=>'英文を声に出した：'+x.en);if(dd.steps)lines.push(dd.steps);const n=(D.notes[d]=D.notes[d]||{});n.did=(n.did?n.did+'\n':'')+lines.join('\n');persist();render()}
+function fillDid(){const d=S.noteDate,dd=D.day[d]||{},its=itemsOfDay(WDI[d]).filter(x=>!isVisionCat(x)&&(dd.items||{})[x.id]);const lines=its.map(x=>'言葉を声に出した：'+x.en);if(dd.steps)lines.push(dd.steps);const n=(D.notes[d]=D.notes[d]||{});n.did=(n.did?n.did+'\n':'')+lines.join('\n');persist();render()}
 /* ================= 練習 ================= */
 const POOL=kind=>{const lim=curDay();return allItems().filter(x=>Number(x.day)<=lim&&x.day>=1&&(kind==='resp'?!!x.prompt_en:true)).map(x=>({x,s:srsOf(kind,x.id)}))};
 function queue(kind){const t=T(),lim=(kind==='recall'?settings().dailyReview:5)+S.extra[kind],rest=Math.max(0,lim-todayDone(kind)),pool=POOL(kind);
@@ -344,14 +344,14 @@ function queue(kind){const t=T(),lim=(kind==='recall'?settings().dailyReview:5)+
  const fresh=pool.filter(o=>!o.s).sort((a,b)=>b.x.day-a.x.day||a.x.no-b.x.no);
  return due.concat(fresh).slice(0,rest).map(o=>o.x.id)}
 function pm(m){S.pm=m;S.rq=null;S.tq=null;S.show=false;S.tshow=false;if(m==='speak'&&!S.sp.ja&&S.sp.topic==='dream')S.sp.ja=dream().ja;render()}
-function vPractice(){const modes=[['learn','今日の英文'],['review','復習'],['talk','会話'],['speak','話す']];
+function vPractice(){const modes=[['learn','今日の言葉'],['review','復習'],['talk','会話'],['speak','話す']];
  let h=chipsRow(modes,S.pm,'pm');
  if(S.pm==='learn')h+=pLearn();else if(S.pm==='review')h+=pReview();else if(S.pm==='talk')h+=pTalk();else h+=pSpeak();
  return h}
 function pLearn(){const cd=curDay();if(S.pday==null||S.pday>cd)S.pday=cd;const n=S.pday,items=itemsOfDay(n);
  let h='<div class="card"><div class="row sp"><button class="btn sm" onclick="S.pday=Math.max(1,S.pday-1);render()">◀</button><b>Day'+n+' ・ '+mdw(dateOfDay(n))+'</b><button class="btn sm" onclick="S.pday=Math.min(curDay(),S.pday+1);render()" '+(n>=cd?'disabled style="opacity:.4"':'')+'>▶</button></div><div class="sub" style="text-align:center">声に出して → 言えたら「言えた」</div></div>';
- if(!isWork(T())&&n===cd)h+='<div class="say">今日は休息日です。直近の稼働日の英文を表示しています。</div>';
- if(!items.length)h+='<div class="card sub">この日の英文はまだ用意されていません。</div>';
+ if(!isWork(T())&&n===cd)h+='<div class="say">今日は休息日です。直近の稼働日の言葉を表示しています。</div>';
+ if(!items.length)h+='<div class="card sub">この日の言葉はまだ用意されていません。</div>';
  items.forEach(x=>{const s=srsOf('recall',x.id),done=s&&s.last===T();
   h+='<div class="card"><div class="sub">'+(x.category==='DAILY LIFE'?'日常会話':x.category==='BUSINESS／文化'?'仕事・文化':'ビジョン')+(locOf(x)&&!/未設定|確認待ち/.test(locOf(x))?' ・ 📍'+esc(locOf(x)):'')+'</div>';
   h+=locUI(x);
@@ -474,8 +474,8 @@ function legacyView(){let h='';const jn=store.get('su30_journal',{}),ks=Object.k
 function vOther(){const dr=dream();const cs=custom();
  let h='<h2>その他</h2>';
  h+='<details class="card" open><summary>★ 私の夢を書きかえる</summary><label class="f">夢（日本語）</label>'+ta('ed1','dream','','ja',dr.ja,'',3)+'<label class="f">夢（英語）</label>'+ta('ed2','dream','','en',dr.en,'',3)+'<label class="f">🧠 記憶術メモ：この夢を、記憶術でどう覚え、行動につなげるか</label>'+ta('ed3','dream','','mem',D.dream.mem,'例：夢の言葉を、毎朝の散歩道（場所法）に置いて、歩きながら思い出す',3)+'<div class="sub" style="margin-top:6px">入力すると自動で保存され、毎日の最初に表示されます。'+(D.dream.set?'':'（いまは仮の文です）')+'</div></details>';
- h+='<details class="card"><summary>🔎 英文を探す</summary><input type="text" id="sq" placeholder="日本語・英語・Day42 などで検索" oninput="listSentences()"><div id="slist" style="margin-top:8px"></div></details>';
- h+='<details class="card"><summary>➕ 自分の英文を足す</summary><label class="f">種類</label><select id="ccat"><option value="VISION">ビジョン</option><option value="BUSINESS／文化">仕事・文化</option><option value="DAILY LIFE">日常会話</option></select><label class="f">日本語</label><input type="text" id="cja"><label class="f">英語</label><input type="text" id="cen"><label class="f">場所（任意）</label><input type="text" id="cloc"><label class="f">会話の相手の英語・日本語（任意）</label><input type="text" id="cpe"><input type="text" id="cpj"><label class="f">Day</label><input type="number" id="cday" value="'+curDay()+'"><div class="row" style="margin-top:8px"><button class="btn pri" onclick="addCustom()">追加</button></div>'+cs.map(c=>'<div class="chk"><div style="flex:1"><div>'+esc(c.ja)+'</div><div class="en">'+esc(c.en)+'</div></div><button class="btn sm" onclick="delCustom(\''+c.id+'\')">削除</button></div>').join('')+'</details>';
+ h+='<details class="card"><summary>🔎 言葉を探す</summary><input type="text" id="sq" placeholder="日本語・英語・Day42 などで検索" oninput="listSentences()"><div id="slist" style="margin-top:8px"></div></details>';
+ h+='<details class="card"><summary>➕ 自分の言葉を足す</summary><label class="f">種類</label><select id="ccat"><option value="VISION">ビジョン</option><option value="BUSINESS／文化">仕事・文化</option><option value="DAILY LIFE">日常会話</option></select><label class="f">日本語</label><input type="text" id="cja"><label class="f">英語</label><input type="text" id="cen"><label class="f">場所（任意）</label><input type="text" id="cloc"><label class="f">会話の相手の英語・日本語（任意）</label><input type="text" id="cpe"><input type="text" id="cpj"><label class="f">Day</label><input type="number" id="cday" value="'+curDay()+'"><div class="row" style="margin-top:8px"><button class="btn pri" onclick="addCustom()">追加</button></div>'+cs.map(c=>'<div class="chk"><div style="flex:1"><div>'+esc(c.ja)+'</div><div class="en">'+esc(c.en)+'</div></div><button class="btn sm" onclick="delCustom(\''+c.id+'\')">削除</button></div>').join('')+'</details>';
  h+=ctxCard();h+=voiceCard();
  h+='<details class="card"><summary>⚙ 設定</summary><label class="f">1日の復習の数</label><input type="number" id="setrev" value="'+settings().dailyReview+'" min="1" max="50"><div class="row" style="margin-top:8px"><button class="btn" onclick="saveSetting()">保存</button></div><label class="f">開始日（Day1にする日）</label><input type="date" id="setstart" value="'+START+'"><div class="row" style="margin-top:6px"><button class="btn sm" onclick="saveStart()">開始日を保存</button></div><div class="sub" style="margin-top:8px">稼働日＝月〜土（日曜は休息日）。</div></details>';
  h+='<details class="card"><summary>💾 バックアップと復元</summary><div class="sub">記録はこの端末のブラウザの中にあります。機種変更や削除の前に書き出してください。</div><div class="row" style="margin:8px 0"><button class="btn pri" onclick="doBackup()">書き出す</button></div>'+photoBackupUI+'<label class="chk"><input type="checkbox" id="rsow"><span class="sub">同じ項目も上書きする（チェックなし＝今の端末の値を残す）</span></label><input type="file" accept=".json,application/json" onchange="doRestore(this)"><div class="sub" id="rsmsg" style="margin-top:6px">v45までのバックアップも読み込めます。</div></details>';
