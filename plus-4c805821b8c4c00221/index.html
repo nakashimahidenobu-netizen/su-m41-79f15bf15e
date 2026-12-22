@@ -57,7 +57,7 @@ const mdw=s=>{const[y,m,d]=s.split('-').map(Number);return m+'/'+d+'('+wk[new Da
 let ft=null;function flash(m){let el=document.getElementById('flash');if(!el){el=document.createElement('div');el.id='flash';el.className='flash';document.body.appendChild(el)}el.textContent=m;el.style.display='block';clearTimeout(ft);ft=setTimeout(()=>el.style.display='none',2600)}
 /* ===== 読み上げの声（女性／男性の切り替え。声は端末に入っているものから選ぶ）===== */
 const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|iom|rjs|\bman\b/i;
-const VERTAG='E-Plus+♡ v10';
+const VERTAG='E-Plus+♡ v11';
 function enVoices(){try{const vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang));return vs.filter(v=>/^en[-_]US/i.test(v.lang)).concat(vs.filter(v=>!/^en[-_]US/i.test(v.lang)))}catch(e){return[]}}
 const vtxt=v=>v.name+' '+v.voiceURI;
 function voiceFor(g){const vs=enVoices();if(!vs.length)return null;const key=g==='m'?'vm':'vf',a=store.get(key,'');
@@ -140,4 +140,21 @@ function nav(){const t=[['today','🏠','今日'],['pick','📍','場所法'],['
 function render(){const y=window.scrollY;const b={today:vToday,pick:vPick,record:vRecord,set:vSet}[S.tab]();document.getElementById('app').innerHTML=head()+'<div class="wrap">'+b+'</div>'+nav();window.scrollTo(0,y);hydrate()}
 render();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-</script></body></html>
+</script><script>/* 入れ直し用：ブラウザで開いたときだけ、上に「インストール」ボタンを出す */
+(function(){
+ const alone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;if(alone)return;
+ const NAME='E-Plus+♡',and=/Android/i.test(navigator.userAgent),ios=/iPhone|iPad/i.test(navigator.userAgent);let ev=null;
+ const bar=document.createElement('div');bar.id='instbar';bar.style.cssText='position:relative;z-index:2147483000;padding:14px 16px;background:#fff;color:#10233f;text-align:center;font-size:15px;line-height:1.6';
+ const btn='display:block;width:100%;padding:14px;border:0;border-radius:12px;background:#0b6fd6;color:#fff;font-size:18px;font-weight:700;text-decoration:none;box-sizing:border-box';
+ function draw(){
+  if(ev)bar.innerHTML='<button id="instgo" style="'+btn+'">📲 '+NAME+' をインストール</button>';
+  else if(and)bar.innerHTML='<a id="instch" style="'+btn+'" href="intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;end">Chromeで開く</a><div style="font-size:13px;margin-top:6px">Chromeで開いてもこの表示のままなら、古いアイコンを消してから開き直してください。</div>';
+  else if(ios)bar.innerHTML='Safariの共有ボタン（□に↑）→「ホーム画面に追加」';
+  else{bar.remove();return}
+  if(!bar.isConnected)document.body.prepend(bar);
+  const g=document.getElementById('instgo');if(g)g.onclick=async()=>{const e=ev;if(!e)return;ev=null;e.prompt();try{await e.userChoice}catch(x){}draw()}}
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;draw()});
+ window.addEventListener('appinstalled',()=>{ev=null;bar.innerHTML='<b>✅ インストールできました。</b><br>ホーム画面のアイコンから開いてください。'});
+ draw()})();
+</script>
+</body></html>
