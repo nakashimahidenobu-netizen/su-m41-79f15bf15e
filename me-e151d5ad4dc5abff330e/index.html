@@ -77,6 +77,31 @@ pre.ctx{white-space:pre-wrap;background:#081322;border:1px solid var(--line);bor
 .ref b{color:var(--soft)}
 .loc{font-size:.8rem;color:var(--sun)}
 @media(max-width:480px){header img.mark{height:50px}header small{display:none}header .in{gap:10px}}
+/* ---- 着せ替え（見え方だけ。機能と記録は共通） ---- */
+:root[data-skin=pop],:root[data-skin=simple]{color-scheme:light;--ok:#08734d;--warn:#b42318;--ac:#07628f;--sun:#0B4FAF;--teal:#0a7f6c;--grad:linear-gradient(90deg,#0B4FAF,#0a7fb8)}
+:root[data-skin=pop]{--bg:#dff4fd;--card:#fff;--card2:#fff;--line:#b5dcee;--ink:#12243d;--sub:#4a627c;--soft:#1d3c61;--ac2:#e9f7fe;--sun2:#fff3d6;--btn:#fff6e0;--in:#f7fcff;--hd:#fff;--dream:linear-gradient(145deg,#fff,#fff0cb);--dl:#F5B642;--act:linear-gradient(135deg,#0B4FAF,#0a7fb8)}
+:root[data-skin=simple]{--bg:#fff;--card:#fff;--card2:#fff;--line:#d5dbe3;--ink:#1b2430;--sub:#566373;--soft:#2f3d4e;--ac2:#f2f5f8;--sun2:#eef4fc;--btn:#f2f5f8;--in:#fff;--hd:#fff;--dream:#f2f5f8;--dl:#d5dbe3;--act:#1b2430}
+[data-skin=pop] body{font-family:"Hiragino Maru Gothic ProN","Zen Maru Gothic",system-ui,"Noto Sans JP",sans-serif}
+[data-skin=pop] .card{border-radius:24px;border-width:2px}[data-skin=pop] .btn{border-radius:99px}
+:is([data-skin=pop],[data-skin=simple]) :is(header,nav.tabs){background:var(--hd)}
+:is([data-skin=pop],[data-skin=simple]) .dream{background:var(--dream);border-color:var(--dl)}
+:is([data-skin=pop],[data-skin=simple]) .en{color:var(--ac)}
+:is([data-skin=pop],[data-skin=simple]) :is(.btn,.chip,.dots i){background:var(--btn)}
+:is([data-skin=pop],[data-skin=simple]) .btn.pri{background:#F5B642;color:#071C36}
+:is([data-skin=pop],[data-skin=simple]) :is(.btn.sun,.chip.on,.crumb button.on){background:var(--act);color:#fff;border-color:transparent}
+:is([data-skin=pop],[data-skin=simple]) .btn.on{background:#dff6ec;color:var(--ok)}
+:is([data-skin=pop],[data-skin=simple]) .btn.listening{background:#fde8e6;color:var(--warn)}
+:is([data-skin=pop],[data-skin=simple]) .dots i.on{background:var(--teal);color:#fff}
+:is([data-skin=pop],[data-skin=simple]) :is(textarea,input[type=text],input[type=number],select,pre.ctx){background:var(--in)}
+:is([data-skin=pop],[data-skin=simple]) .bar{background:var(--ac2)}
+:is([data-skin=pop],[data-skin=simple]) .flash{background:#071C36;color:#fff}
+.pal{display:flex;align-items:flex-end;gap:10px;margin:2px 4px 12px}.pal img{height:92px;width:auto;flex:none}.pal img+img{margin-left:-14px}
+.pal p{margin:0 0 18px;background:var(--card);border:2px solid var(--line);border-radius:20px 20px 20px 4px;padding:10px 14px;font-weight:700;font-size:.92rem}
+.flash img{height:34px;vertical-align:middle;margin:-6px 8px -6px -4px}
+.skins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}.skins.p4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.skins button{font:inherit;font-size:.78rem;font-weight:800;line-height:1.3;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:16px;padding:6px 4px 8px;cursor:pointer;min-height:44px}
+.skins button[aria-pressed=true]{border-color:var(--sun);box-shadow:0 0 0 2px var(--sun)}
+.skins i{display:flex;align-items:flex-end;justify-content:center;height:54px;border-radius:10px;margin-bottom:6px;overflow:hidden}.skins i img{height:46px;width:auto}
 </style><meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#06101f">
 <link rel="manifest" href="manifest.webmanifest">
@@ -254,7 +279,24 @@ function cascade(from,keepToday){const s=S.sel,t=T();
 /* ---- 音声 ---- */
 /* ===== 読み上げの声（女性／男性の切り替え。声は端末に入っているものから選ぶ）===== */
 const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|iom|rjs|\bman\b/i;
-const VERTAG='個人用 v21';
+const VERTAG='個人用 v22';
+/* ---- 着せ替え：見え方と相棒だけを変える ---- */
+const SKINS=[['cool','かっこいい','#06101f'],['pop','かわいい','#dff4fd'],['simple','シンプル','#ffffff']],PALS=[['both','ふたり'],['mind','ワンマインドくん'],['wave','ワンウェーブちゃん'],['none','なし']];
+const skin=()=>{const v=store.get('su46_skin','cool');return SKINS.some(x=>x[0]===v)?v:'cool'},pal=()=>{const v=store.get('su46_pal','');return PALS.some(x=>x[0]===v)?v:(skin()==='pop'?'both':'none')};
+function applySkin(){document.documentElement.dataset.skin=skin();const m=document.querySelector('meta[name=theme-color]');if(m)m.content=SKINS.find(x=>x[0]===skin())[2]}
+if(!store.get('su46_skin',null))store.set('su46_skin',store.get('su46',null)?'cool':'pop'); /* はじめての方はかわいい、使用中の方は今のまま */
+applySkin();
+const palImg=(p=pal())=>(p==='both'?['mind','wave']:p==='none'?[]:[p]).map(x=>'<img src="img/'+x+'.webp" alt="">').join('');
+function setSkin(v){store.set('su46_skin',v);applySkin();render();skinRefresh()}
+function setPal(v){store.set('su46_pal',v);render();skinRefresh()}
+function skinRefresh(){document.querySelectorAll('.skinbox').forEach(e=>{e.innerHTML=skinUI(e.dataset.full==='1')})}
+function skinUI(full){const bg={cool:'linear-gradient(135deg,#06101f 55%,#2563eb)',pop:'linear-gradient(180deg,#1EC8F2,#dff4fd)',simple:'linear-gradient(180deg,#fff 60%,#d5dbe3)'};
+ return '<div class="skins">'+SKINS.map(x=>'<button type="button" aria-pressed="'+(skin()===x[0])+'" onclick="setSkin(\''+x[0]+'\')"><i style="background:'+bg[x[0]]+'">'+(x[0]==='pop'?palImg('both'):'')+'</i>'+x[1]+'</button>').join('')+'</div>'
+ +(full?'<div class="sub">いっしょに進む相棒</div><div class="skins p4">'+PALS.map(x=>'<button type="button" aria-pressed="'+(pal()===x[0])+'" onclick="setPal(\''+x[0]+'\')"><i>'+palImg(x[0])+'</i>'+x[1]+'</button>').join('')+'</div>':'')}
+function palCard(){if(pal()==='none')return '';const t=T(),d=D.day[t]||{};
+ const m=!isWork(t)?'今日はお休み。ゆっくりしてね。':!D.seen[t]?'今日の夢、声に出してみよう。':d.kept?'今日もできたね。':String(d.steps||'').trim()?'書けたね。ひとつずつ、いこう。':'今日やることを、ひとつ書いてみよう。';
+ return '<div class="pal">'+palImg()+'<p>'+m+'</p></div>'}
+
 function enVoices(){try{const vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang));return vs.filter(v=>/^en[-_]US/i.test(v.lang)).concat(vs.filter(v=>!/^en[-_]US/i.test(v.lang)))}catch(e){return[]}}
 const vtxt=v=>v.name+' '+v.voiceURI;
 function voiceFor(g){const vs=enVoices();if(!vs.length)return null;const key=g==='m'?'vm':'vf',a=store.get(key,'');
@@ -288,7 +330,7 @@ function listen(lang,onText,btn){const SR=window.SpeechRecognition||window.webki
  try{r.start()}catch(e){rec=null;flash('音声入力を開始できません')}}
 function mic(btn,id,lang){const ta=document.getElementById(id);listen(lang||'ja-JP',t=>{ta.value=(ta.value?ta.value.replace(/\s*$/,'')+'\n':'')+t;ta.dispatchEvent(new Event('input',{bubbles:true}))},btn)}
 function sayTry(btn,id){const x=allItems().find(i=>i.id===id);if(!x)return;listen('en-US',t=>{const sc=match(x.en,t);S.said[id]={t,sc};const box=document.getElementById('said-'+id);if(box)box.innerHTML='あなた：'+esc(t)+'<br>一致 '+sc+'%（発音の採点ではなく、聞き取れた言葉の一致度です）'},btn)}
-let ft=null;function flash(m){let el=document.getElementById('flash');if(!el){el=document.createElement('div');el.id='flash';el.className='flash';document.body.appendChild(el)}el.textContent=m;el.classList.add('show');clearTimeout(ft);ft=setTimeout(()=>el.classList.remove('show'),1600)}
+let ft=null;function flash(m){let el=document.getElementById('flash');if(!el){el=document.createElement('div');el.id='flash';el.className='flash';document.body.appendChild(el)}el.textContent=m;if(pal()!=='none')el.insertAdjacentHTML('afterbegin',palImg(pal()==='both'?'mind':pal()));el.classList.add('show');clearTimeout(ft);ft=setTimeout(()=>el.classList.remove('show'),1600)}
 /* ---- 入力の自動保存 ---- */
 let sf=null;const savedNote=()=>{clearTimeout(sf);sf=setTimeout(()=>flash('保存しました ✓'),500)};
 document.addEventListener('input',e=>{const t=e.target,k=t.dataset&&t.dataset.sv;if(!k)return;const key=t.dataset.key,f=t.dataset.f;
@@ -335,7 +377,7 @@ function confirmDream(){D.seen[T()]=true;persist();const o=document.getElementBy
 function saveDreamFirst(){D.dream.set=true;if(!D.dream.ja)D.dream.ja=DREAM_DEFAULT.ja;if(!D.dream.en)D.dream.en=DREAM_DEFAULT.en;persist();const o=document.getElementById('ov');if(o)o.remove();showDream()}
 /* ================= 今日 ================= */
 function vToday(){const t=T(),n=curDay(),w=weekN(t),p=projOfDay(n),rest=!isWork(t);
- let h=dreamCard();
+ let h=dreamCard()+palCard();
  h+='<div class="card"><div class="row sp"><h3 style="margin:0">今日の目標</h3><span class="sub">'+mdw(t)+(rest?'':' ・ Day'+n)+' ・ 第'+w+'週</span></div>';
  if(rest)h+='<div class="say">今日は休息日（稼働日ではありません）。英文はお休みです。感謝ノートだけ書けます。</div>';
  const g=goalOf('W:'+w);
@@ -531,7 +573,7 @@ function legacyView(){let h='';const jn=store.get('su30_journal',{}),ks=Object.k
  const os=store.get('su43_os',null);if(os){const p=os.profiles&&os.profiles[os.active];if(p){const g=(p.goals||[]).map(x=>'・'+(x.title||x.name||x.id||'')+(x.text?'：'+x.text:'')).join('\n');if(g)h+='<div class="chk"><div style="flex:1"><b>v45 OS：目標</b><div class="sub" style="white-space:pre-wrap">'+esc(g)+'</div></div></div>';const jj=Object.keys(p.journals||{});if(jj.length)h+='<div class="chk"><div style="flex:1"><b>v45 OS：日記 '+jj.length+'件</b><div class="sub" style="white-space:pre-wrap">'+esc(JSON.stringify(p.journals).slice(0,3000))+'</div></div></div>'}}
  return h||'<div class="sub">以前の記録はこの端末にありません。</div>'}
 function vOther(){const dr=dream();const cs=custom();
- let h='<h2>その他</h2>';
+ let h='<h2>その他</h2><details class="card" open><summary>🎨 着せ替え</summary><div class="skinbox" data-full="1">'+skinUI(true)+'</div></details>';
  h+='<details class="card" open><summary>★ 私の夢を書きかえる</summary><label class="f">夢（日本語）</label>'+ta('ed1','dream','','ja',dr.ja,'',3)+'<label class="f">夢（英語）</label>'+ta('ed2','dream','','en',dr.en,'',3)+'<label class="f">🧠 記憶術メモ：この夢を、記憶術でどう覚え、行動につなげるか</label>'+ta('ed3','dream','','mem',D.dream.mem,'例：夢の言葉を、毎朝の散歩道（場所法）に置いて、歩きながら思い出す',3)+'<div class="sub" style="margin-top:6px">入力すると自動で保存され、毎日の最初に表示されます。'+(D.dream.set?'':'（いまは仮の文です）')+'</div></details>';
  h+='<details class="card"><summary>📚 基礎英文を読み込む（1年目1,000文）</summary><div class="sub" style="margin:6px 0">Driveの「1年目基礎英文1000」のJSONを選びます。'+(Y1?'<b>いま入っている：'+Y1.days.reduce((a,d)=>a+d.items.length,0)+'文</b>':'まだ入っていません。')+'</div><input type="file" accept=".json,application/json" onchange="y1import(this)"></details>';
  h+='<details class="card"><summary>🔎 英文を探す</summary><input type="text" id="sq" placeholder="日本語・英語・Day42 などで検索" oninput="listSentences()"><div id="slist" style="margin-top:8px"></div></details>';
@@ -543,7 +585,7 @@ function vOther(){const dr=dream();const cs=custom();
  h+='<div class="sub" style="text-align:center;margin:16px 0">SpeakUp Memory OS v57 ・ 個人版</div>';
  return h}
 /* ================= 描画 ================= */
-function header(){const n=curDay();return '<header><div class="in">'+(window.LOGO||'')+'<div class="tt"><b>SpeakUp</b><small>夢 → 目標 → 毎日 → 英語</small></div><span class="day">'+(isWork(T())?'Day '+n:'休息日')+'</span></div></header>'}
+function header(){const n=curDay();return '<header><div class="in">'+(skin()==='cool'?(window.LOGO||''):'<img class="mark" src="img/logo.webp" alt="ONE MIND ONE WAVE">')+'<div class="tt"><b>SpeakUp</b><small>夢 → 目標 → 毎日 → 英語</small></div><span class="day">'+(isWork(T())?'Day '+n:'休息日')+'</span></div></header>'}
 function nav(){const t=[['today','🏠','今日'],['goals','🧭','目標'],['note','📓','ノート'],['practice','🗣','練習'],['other','☰','その他']];return '<nav class="tabs"><div>'+t.map(x=>'<button class="'+(S.tab===x[0]?'on':'')+'" onclick="go(\''+x[0]+'\')"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div></nav>'}
 
 /* ===== 基礎英文10文（1年目）・場所法3文 ===== */
