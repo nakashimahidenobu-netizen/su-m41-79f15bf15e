@@ -219,6 +219,7 @@ const VERTAG='受講生版 v62';
 const SKINS=[['cool','かっこいい','#06101f'],['pop','かわいい','#dff4fd'],['simple','シンプル','#ffffff']],PALS=[['both','ふたり'],['mind','ワンマインドくん'],['wave','ワンウェーブちゃん'],['none','なし']];
 const skin=()=>{const v=store.get('su46_skin','cool');return SKINS.some(x=>x[0]===v)?v:'cool'},pal=()=>{const v=store.get('su46_pal','');return PALS.some(x=>x[0]===v)?v:(skin()==='pop'?'both':'none')};
 function applySkin(){document.documentElement.dataset.skin=skin();const m=document.querySelector('meta[name=theme-color]');if(m)m.content=SKINS.find(x=>x[0]===skin())[2]}
+if(!store.get('su46_skin',null))store.set('su46_skin',store.get('su46',null)?'cool':'pop'); /* はじめての方はかわいい、使用中の方は今のまま */
 applySkin();
 const palImg=(p=pal())=>(p==='both'?['mind','wave']:p==='none'?[]:[p]).map(x=>'<img src="img/'+x+'.webp" alt="">').join('');
 function setSkin(v){store.set('su46_skin',v);applySkin();render();skinRefresh()}
