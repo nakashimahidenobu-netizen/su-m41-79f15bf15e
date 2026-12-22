@@ -189,7 +189,7 @@ function cascade(from,keepToday){const s=S.sel,t=T();
 /* ---- 音声 ---- */
 /* ===== 読み上げの声（女性／男性の切り替え。声は端末に入っているものから選ぶ）===== */
 const FEMRE=/female|woman|samantha|karen|zira|susan|victoria|serena|allison|joanna|kendra|kimberly|salli|emma|amy|moira|tessa|fiona|hazel|jenny|aria|ava|nicky|tpf|sfg|iog|iob/i,MALERE=/(^|[^e])male\b|david|mark|daniel|george|guy|tpd|iol|iom|rjs|\bman\b/i;
-const VERTAG='受講生版 v58';
+const VERTAG='受講生版 v61';
 function enVoices(){try{const vs=(speechSynthesis.getVoices()||[]).filter(v=>/^en/i.test(v.lang));return vs.filter(v=>/^en[-_]US/i.test(v.lang)).concat(vs.filter(v=>!/^en[-_]US/i.test(v.lang)))}catch(e){return[]}}
 const vtxt=v=>v.name+' '+v.voiceURI;
 function voiceFor(g){const vs=enVoices();if(!vs.length)return null;const key=g==='m'?'vm':'vf',a=store.get(key,'');
@@ -524,7 +524,7 @@ window.addEventListener('appinstalled',()=>{PWA.standalone=true;store.set('su46_
 function isIOS(){return /iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
 function doInstall(){if(!PWA.prompt)return;PWA.prompt.prompt();PWA.prompt.userChoice.finally(()=>{PWA.prompt=null;render()})}
 function hideInstall(){store.set('su46_installhide',true);render()}
-function installCard(){if(PWA.standalone||store.get('su46_installhide',false))return '';
+function installCard(){return ''; /* 上のインストールボタンに一本化 */ if(PWA.standalone||store.get('su46_installhide',false))return '';
  let h='<div class="card"><h3>📲 ホーム画面に追加しましょう</h3><div class="sub">アプリのように開けて、電波がなくても使えます。記録も消えにくくなります。</div>';
  if(PWA.prompt)h+='<div class="row" style="margin-top:10px"><button class="btn pri" onclick="doInstall()">ホーム画面に追加する</button></div>';
  else if(isIOS())h+='<div class="sub" style="margin-top:8px">iPhone：Safariで開き、画面下の <b>共有ボタン（□に↑）</b> →「<b>ホーム画面に追加</b>」</div>';
@@ -541,4 +541,23 @@ if(!D.seen[T()])showDream();
 
 function saveStart(){const v=document.getElementById('setstart').value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return flash('日付を選んでください');rawSet('su46_start',v);location.reload()}
 
-</script></body></html>
+</script><script>/* 入れ方を1ボタンに：ブラウザで開いたときだけ、上に「インストール」ボタンを出す */
+(function(){
+ const alone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;if(alone)return;
+ const NAME='SpeakUp',ua=navigator.userAgent,and=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),inapp=/; wv\)|\bLine\/|FBAN|FBAV|Instagram/i.test(ua);let ev=null,wait=and&&!inapp,off=false;
+ const bar=document.createElement('div');bar.id='instbar';bar.style.cssText='position:relative;z-index:2147483000;padding:14px 16px;background:#fff;color:#10233f;text-align:center;font-size:15px;line-height:1.6';
+ const btn='display:block;width:100%;padding:14px;border:0;border-radius:12px;background:#0b6fd6;color:#fff;font-size:18px;font-weight:700;text-decoration:none;box-sizing:border-box';
+ function draw(){if(off)return;
+  if(ev)bar.innerHTML='<button id="instgo" style="'+btn+'">📲 '+NAME+' をインストール</button>';
+  else if(wait)bar.innerHTML='インストールの準備をしています…';
+  else if(and)bar.innerHTML='<a id="instch" style="'+btn+'" href="intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;end">Chromeで開く</a><div style="font-size:13px;margin-top:6px">もう入っている方は、ホーム画面のアイコンから開いてください。</div>';
+  else if(ios)bar.innerHTML='<b>📲 '+NAME+' をホーム画面に入れる</b><br>共有ボタン（□に↑）→「ホーム画面に追加」';
+  else{bar.remove();return}
+  if(!bar.isConnected)document.body.prepend(bar);
+  const g=document.getElementById('instgo');if(g)g.onclick=async()=>{const e=ev;if(!e)return;ev=null;wait=true;e.prompt();try{const r=await e.userChoice;if(r&&r.outcome==='accepted'){bar.innerHTML='インストールしています…';return}}catch(x){}wait=false;off=true;bar.remove()}}
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;draw()});
+ window.addEventListener('appinstalled',()=>{off=true;bar.innerHTML='<b>✅ インストールできました。</b><br>ホーム画面のアイコンから開いてください。'});
+ if(wait)setTimeout(()=>{wait=false;if(!ev)draw()},6000);
+ draw()})();
+</script>
+</body></html>
