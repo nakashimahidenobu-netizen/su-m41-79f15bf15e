@@ -1,0 +1,54 @@
+:root{--ocean:#0B4FAF;--aqua:#1EC8F2;--gold:#F5B642;--navy:#071C36;--sky:#E3F6FD;--ink:#12243d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:500 16px/1.85 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Noto Sans JP",sans-serif;font-weight:900;line-height:1.35;text-wrap:balance;word-break:auto-phrase}
+img{max-width:100%;height:auto;display:block}a{color:var(--ocean)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}.doc{max-width:760px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:60px;padding:12px 28px;border-radius:99px;background:var(--gold);color:var(--navy);font:900 1.12rem/1.4 "Zen Maru Gothic",sans-serif;text-decoration:none;box-shadow:0 6px 0 #c98a17;max-width:420px}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c98a17}.btn.line{background:#06C755;color:#fff;box-shadow:0 6px 0 #04933f}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* 先頭 */
+.hero{background:linear-gradient(180deg,#0B4FAF 0%,#1583d3 58%,#1EC8F2 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{position:relative;padding-top:20px;padding-bottom:0;z-index:1}
+.hero .logo{width:150px;background:#fff;border-radius:99px;padding:8px 18px}
+.hero h1{font-size:clamp(2.3rem,10.4vw,4.2rem);margin:28px 0 12px;line-height:1.25}
+.hero p{font-size:1.06rem;max-width:30em;margin:0 0 24px}
+.stage{position:relative;height:430px;margin-top:34px;max-width:400px;margin-inline:auto}
+.stage .phone{position:absolute;left:50%;top:0;width:250px;transform:translateX(-50%) rotate(-4deg)}
+.stage .l{position:absolute;left:-14px;bottom:34px;width:128px}.stage .r{position:absolute;right:-14px;bottom:44px;width:122px}
+.wave{display:block;width:100%;height:auto;position:absolute;left:0;bottom:-1px;z-index:2}
+.phone{border:9px solid var(--navy);border-radius:36px;overflow:hidden;background:var(--navy);box-shadow:0 22px 50px rgba(7,28,54,.32)}.phone img{width:100%}
+@media(min-width:820px){.hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.hero h1{font-size:3.9rem}.stage{height:500px;width:100%}.stage .phone{width:285px}}
+/* 帯 */
+.band{padding:56px 0}.band.sky{background:var(--sky)}.band.navy{background:var(--navy);color:#fff}.band.gold{background:var(--gold);color:var(--navy)}
+.band h2{font-size:clamp(1.7rem,7vw,2.6rem);margin:0 0 14px}.lead{font-size:1.05rem;max-width:36em;margin:0 0 26px}
+.feat{display:grid;gap:26px;align-items:center;margin:44px 0}.feat h3{font-size:1.5rem;margin:0 0 8px;color:var(--ocean)}.feat p{margin:0}
+.feat .phone{width:240px;margin:0 auto;height:330px}.feat .phone img{height:100%;object-fit:cover;object-position:top}.feat .phone.dream img{object-position:0 58%}.feat .phone.ai img{object-position:0 62%}.feat .phone.place img{object-position:0 24%}
+@media(min-width:760px){.feat{grid-template-columns:1fr 1fr}.feat:nth-of-type(even) .pic{order:-1}}
+.route{width:100%;height:auto;display:block}
+.day{list-style:none;margin:0;padding:0;display:grid;gap:0;max-width:640px}.day li{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:18px 0;border-bottom:2px dotted rgba(255,255,255,.35)}.day b{color:var(--gold);font:900 1.15rem/1.6 "Zen Maru Gothic",sans-serif}
+.cards{display:grid;gap:14px}.cards a{display:block;background:#fff;border-radius:22px;padding:20px 24px;text-decoration:none;color:var(--ink);box-shadow:0 4px 18px rgba(11,79,175,.12)}.cards b{display:block;font:900 1.2rem/1.5 "Zen Maru Gothic",sans-serif;color:var(--ocean)}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+/* 読みもの（入れ方・マニュアル・写真ガイド） */
+.top{background:linear-gradient(120deg,#0B4FAF,#1EC8F2);color:#fff;position:relative;overflow:hidden}.top .wrap{padding-top:18px;padding-bottom:58px;position:relative;z-index:3}
+.top a{color:#fff}.top h1{font-size:clamp(1.75rem,7.4vw,2.7rem);margin:18px 96px 6px 0}.top .chara{position:absolute;right:14px;bottom:30px;width:98px}.top .small{color:#fff;margin:0}
+.doc{padding-bottom:70px}
+.doc h2{font-size:1.45rem;color:var(--ocean);margin:58px 0 14px;padding-bottom:10px;border-bottom:4px solid var(--gold)}
+.doc h3{font-size:1.14rem;margin:32px 0 8px;color:var(--navy)}
+.doc ul,.doc ol{padding-left:1.35em}.doc li{margin:7px 0}.doc li::marker{color:var(--aqua);font-weight:900}
+.doc .box{background:var(--sky);border-radius:20px;padding:18px 22px;margin:20px 0}.doc .warn{background:#FFF3D6}
+.doc .step{display:flex;gap:14px;margin:16px 0}.doc .step b.n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--gold);color:var(--navy);text-align:center;font:900 1.1rem/38px "Zen Maru Gothic",sans-serif}
+.doc table{border-collapse:collapse;width:100%;margin:16px 0;font-size:.95rem;line-height:1.7}.doc th{background:var(--ocean);color:#fff;text-align:left;padding:10px 12px;font-weight:700}.doc th:first-child{border-radius:12px 0 0 0}.doc th:last-child{border-radius:0 12px 0 0}
+.doc td{padding:12px;border-bottom:1px solid #cfe3f1;vertical-align:top}.doc td:first-child{font-weight:700;word-break:auto-phrase}
+.small{font-size:.86rem;opacity:.85}.doc .btn{margin:26px auto}
+.shot{display:flex;gap:18px;justify-content:center;margin:26px 0}.shot .phone{width:210px;border-width:7px;border-radius:28px}
+footer{background:var(--navy);color:#fff;padding:34px 0;text-align:center}footer p{margin:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.band{break-inside:avoid}}
+
+/* プレゼント案内 */
+.gift{display:inline-block;background:var(--gold);color:var(--navy);border-radius:99px;padding:6px 18px;font:900 1rem/1.6 "Zen Maru Gothic",sans-serif;margin-top:26px}.gift+h1{margin-top:12px}
+.flow{list-style:none;padding:0;margin:0;display:grid;gap:18px}.flow li{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start}.flow b.n{width:54px;height:54px;border-radius:50%;background:var(--ocean);color:#fff;font:900 1.4rem/54px "Zen Maru Gothic",sans-serif;text-align:center}.flow strong{display:block;font:900 1.2rem/1.5 "Zen Maru Gothic",sans-serif}
+.note{font-size:.88rem;margin:18px 0 0}details{border-bottom:2px dotted #9cc7e0;padding:16px 0}summary{cursor:pointer;font-weight:700;font-size:1.05rem}details p{margin:8px 0 0}
+.band.navy h2+.lead{color:#dcecfa}
