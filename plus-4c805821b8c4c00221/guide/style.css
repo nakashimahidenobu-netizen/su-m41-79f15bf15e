@@ -52,3 +52,5 @@ footer{background:var(--navy);color:#fff;padding:34px 0;text-align:center}footer
 .flow{list-style:none;padding:0;margin:0;display:grid;gap:18px}.flow li{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start}.flow b.n{width:54px;height:54px;border-radius:50%;background:var(--ocean);color:#fff;font:900 1.4rem/54px "Zen Maru Gothic",sans-serif;text-align:center}.flow strong{display:block;font:900 1.2rem/1.5 "Zen Maru Gothic",sans-serif}
 .note{font-size:.88rem;margin:18px 0 0}details{border-bottom:2px dotted #9cc7e0;padding:16px 0}summary{cursor:pointer;font-weight:700;font-size:1.05rem}details p{margin:8px 0 0}
 .band.navy h2+.lead{color:#dcecfa}
+
+.toc a{display:inline-block;padding:5px 0;font-weight:700}.doc>.box:first-child{margin-top:34px}
