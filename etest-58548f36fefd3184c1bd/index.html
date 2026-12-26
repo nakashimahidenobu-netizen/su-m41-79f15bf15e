@@ -319,14 +319,14 @@ async function login(){const k=document.getElementById('lkey').value.trim();if(!
 async function logout(){try{store.set('auth',null)}finally{ACC.me=null;await lock('login');render()}}
 async function subscribe(){try{const r=await api('/billing/checkout',{});location.href=r.url}
  catch(e){ACC.msg=e.message==='on_hold'?'ご利用が停止中です。LINEでお問い合わせください。':'申込画面を開けませんでした。時間をおいてお試しください。';render()}}
-async function cancelPlan(){if(!confirm('解約しますか？支払済の期間の終わりまで使えます。学習記録は残ります。'))return;
+async function cancelPlan(){if(!confirm((ACC.me&&ACC.me.split?'受講料とE-Plus+♡の、両方の自動支払いを止めます。':'')+'解約しますか？支払済の期間の終わりまで使えます。学習記録は残ります。'))return;
  try{await api('/billing/cancel',{});flash('解約を受け付けました');await boot()}catch(e){flash(e.status===404?'カードの自動支払いはありません':'解約できませんでした。時間をおいてお試しください')}}
 function vLock(){const b=(f,t)=>'<button class="chip on" style="width:100%;margin-top:10px;min-height:48px" onclick="'+f+'">'+t+'</button>';let h='<div class="card"><b>E-Plus+♡ 会員ページ</b>';
  if(ACC.state==='loading')h+='<div class="sub">確認しています…</div>';
  else if(ACC.state==='preparing')h+='<div class="sub">会員ページは準備中です。</div>';
  else if(ACC.state==='offline')h+='<div class="sub">電波のある場所で開いて、ご利用を確認してください。</div>'+b('boot()','もう一度確認する');
  else if(ACC.state==='login')h+='<div class="sub">お渡しした会員キーを貼ってください。</div><input id="lkey" type="password" autocomplete="off" aria-label="会員キー" style="width:100%;font:inherit;padding:12px;margin-top:8px;box-sizing:border-box">'+b('login()','ログイン');
- else{const m=ACC.me;h+='<div class="sub">ご利用には、お支払いの確認が必要です。月額 '+(m?m.price.toLocaleString('ja-JP'):'')+'円（税込）</div>'+b('subscribe()','カードで申し込む')+b('boot()','支払い後：もう一度確認する')+b('logout()','ログアウト')}
+ else{const m=ACC.me;h+='<div class="sub">ご利用には、お支払いの確認が必要です。月額 '+(m?m.price.toLocaleString('ja-JP'):'')+'円（税込）'+(m&&m.split?'<br>内訳：受講料 '+m.split.speakup.toLocaleString('ja-JP')+'円 ＋ E-Plus+♡ '+m.split.eplus.toLocaleString('ja-JP')+'円':'')+'<br>毎月、同じ日に自動でお支払いになります。</div>'+b('subscribe()','カードで申し込む')+b('boot()','支払い後：もう一度確認する')+b('logout()','ログアウト')}
  h+='<div class="sub" role="alert">'+esc0(ACC.msg)+'</div></div><div class="card"><b>学習記録</b><div class="sub">記録はこの端末に残っています。</div>'+b('exportAll()','記録を書き出す')+'</div>';return h}
 const esc0=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 function nav(){const t=[['today','🏠','今日'],['pick','📍','場所法'],['record','📈','記録'],['set','⚙️','設定']];return '<nav><div>'+t.map(x=>'<button class="'+(S.tab===x[0]?'on':'')+'" onclick="go(\''+x[0]+'\')"><span>'+x[1]+'</span>'+x[2]+'</button>').join('')+'</div></nav>'}
